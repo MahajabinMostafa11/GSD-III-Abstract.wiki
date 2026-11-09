@@ -240,6 +240,21 @@ with affinity tracking how much of that sequence each retains.
   (GLC-MS, MS, 1H NMR) and a quantitative affinity method, but only one
   type III patient.
 
+**C16.** Mass isotopomer analysis of plasma glucose shows a
+distinctive isotopomer-distribution change specific to GSD III
+(matching controls), absent in GSD I and II, consistent with glucose
+release by amylo-1,6-glucosidase activity as the type III mechanism
+and against a gluconeogenic mechanism for GSD I.
+- Subtype scope: unspecified
+- Supported by: [Lapidot 1990](Lapidot-1990-Inherited-Disorders-Carbohydrate-Metabolism-NMR)
+  — the same investigator as C14's 1989 glucose-recycling report, now
+  using a new method (mass isotopomer/¹³C NMR analysis)
+- Contradicted or complicated by: none ingested; consistent with and
+  extending C14
+- Evidence: B — a qualitative but mechanistically specific result,
+  methodologically independent of C14's infused-labeled-glucose
+  approach; no patient counts per disease group are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record above distinguishes a

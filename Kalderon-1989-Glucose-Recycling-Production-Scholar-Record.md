@@ -119,7 +119,7 @@ test for type I and related defects.
   — the same glucose-recycling contrast the companion record supports.
 - [GSD I](GSD-I) · [GSD III](GSD-III) · [Theme — Hepatic
   Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically
+- Later papers in this wiki: [Lapidot 1990](Lapidot-1990-Inherited-Disorders-Carbohydrate-Metabolism-NMR)
   (later papers on this topic link to the PubMed/WoS companion record
   instead).
 

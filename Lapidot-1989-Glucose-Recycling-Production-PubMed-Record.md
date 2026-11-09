@@ -128,7 +128,7 @@ related glucose-production defects.
   — the same paper's other corpus record, from Google Scholar.
 - [GSD I](GSD-I) · [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
   · [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Lapidot 1990](Lapidot-1990-Inherited-Disorders-Carbohydrate-Metabolism-NMR).
 
 ## Ontology terms
 
