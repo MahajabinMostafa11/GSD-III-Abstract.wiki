@@ -399,5 +399,10 @@ subtype distinction and treat type III as one group.
   enzyme defect
 - [Rozenfeld 1980](Rozenfeld-1980-Differential-Diagnosis-Glycogenoses) —
   a further broad review spanning types I-VIII
+- [Farmer 1982](Farmer-1982-Laboratory-Diagnosis-Neuromuscular-GSD) —
+  groups type III with type IV (Andersen's disease) on
+  structural-glycogen-abnormality grounds
+- [Greene 1982](Greene-1982-Glycogen-Storage-Disease-Review) — a further
+  broad review, metadata-only
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

@@ -6,7 +6,7 @@ up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/hepatic, population/adult, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811", "10.1002/ana.410050504", "PMID:288318", "10.1111/j.1651-2227.1979.tb18448.x", "PMID:294125"]
+sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811", "10.1002/ana.410050504", "PMID:288318", "10.1111/j.1651-2227.1979.tb18448.x", "PMID:294125", "10.1007/BF00441207", "PMID:6749505", "PMID:6300490"]
 updated: 2026-11-09
 ---
 
@@ -150,6 +150,30 @@ distal wasting in 2, hepatomegaly in 3, and congestive heart failure in 2.
   multi-technique enzyme and histopathological confirmation, though still
   a small series (n=5) with one internally discordant enzyme result.
 
+**C11.** Growth retardation in hepatic glycogen storage disease,
+including type III, correlates with a hormonal pattern (low somatomedin;
+high glucose-insulin ratio, cortisol and growth hormone) that improves
+with treatment, and is best explained as an adaptation to impaired
+glucose homeostasis rather than an independent growth-hormone defect.
+- Subtype scope: mixed-reported — 3 type III patients within a
+  13-patient, four-subtype series
+- Supported by: [Dunger 1982](Dunger-1982-Growth-Endocrine-Changes-Hepatic-Glycogenoses)
+- Contradicted or complicated by: none ingested; it substantially
+  extends [Inui 1979](Inui-1979-Insulin-Glucagon-Secretion-Hepatic-Glycogenoses)'s
+  simpler hypoinsulinism-dwarfism hypothesis with a fuller hormone panel
+- Evidence: B — the best-powered growth/endocrine study in the corpus,
+  though type III's 3 patients are not individually broken out.
+
+**C12.** An adult type III patient has been reported with hepatocellular
+carcinoma and liver cirrhosis.
+- Subtype scope: unspecified
+- Supported by: [Shimizu 1982](Shimizu-1982-Adult-Type-III-Liver-Cancer-Cirrhosis)
+- Contradicted or complicated by: none ingested
+- Evidence: D — metadata-only, one patient; whether this reflects a
+  genuine type III complication or coincidence cannot be determined
+  without an abstract. The corpus's first record of hepatic malignancy
+  in an adult type III patient.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -195,6 +219,10 @@ apply to any of them.
 - [Inui 1979](Inui-1979-Insulin-Glucagon-Secretion-Hepatic-Glycogenoses) —
   a proposed endocrine mechanism (persistent hypoinsulinism) for
   nutritional dwarfism, pooled with type I
+- [Dunger 1982](Dunger-1982-Growth-Endocrine-Changes-Hepatic-Glycogenoses)
+  — a fuller hormonal panel corroborating and extending Inui 1979
+- [Shimizu 1982](Shimizu-1982-Adult-Type-III-Liver-Cancer-Cirrhosis) —
+  the corpus's first adult type III hepatic malignancy report
 - [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease) — a type III paper
   indexed for **Prognosis**, whose content the corpus does not carry
 - [Diabetes mellitus](Diabetes-Mellitus) — the pregnant patient of C8
