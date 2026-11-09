@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/hepatic, intervention/diet, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590", "PMID:6813261", "WOS:A1982PG27800001", "10.1002/ana.410110417", "PMID:7049057"]
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590", "PMID:6813261", "WOS:A1982PG27800001", "10.1002/ana.410110417", "PMID:7049057", "PMID:6409953"]
 updated: 2026-11-09
 ---
 
@@ -132,6 +132,18 @@ alanine fall with fasting, glucose rise with protein ingestion).
   management) of a debrancher deficiency complication, in one patient,
   with no quantified values for any outcome measure.
 
+**C9.** A combined regimen of frequent daytime feedings plus continuous
+nocturnal enteral drip feeding produced a significant increase in arm
+muscle area and a relative decrease in triceps skinfold thickness in
+type I and III patients, alongside previously reported accelerated
+growth and biochemical improvement.
+- Subtype scope: mixed-pooled — pooled with type I, not broken down
+- Supported by: [Janick 1983](Janick-1983-Diet-Growth-Children-GSD-I-III)
+- Contradicted or complicated by: none ingested
+- Evidence: C — a stated, quantified-in-kind (though not in numbers)
+  body-composition shift, corroborating this page's existing nocturnal-
+  feeding material, though no type-III-specific breakdown is given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
@@ -179,6 +191,9 @@ pooling with type I.
   and nocturnal intragastric infusion for life-threatening hepatomegaly
 - [Burr 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition)
   — high-protein nocturnal intragastric therapy reversing myopathy
+- [Janick 1983](Janick-1983-Diet-Growth-Children-GSD-I-III) — quantified
+  body-composition shift (arm muscle area up, skinfold thickness down)
+  from combined daytime/nocturnal feeding
 - [Leont'ev 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III) —
   intravenous glucose plus cholestyramine in a confirmed type III patient
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — the

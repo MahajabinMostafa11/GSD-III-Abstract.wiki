@@ -124,6 +124,11 @@ rather than enzyme kinetics.
 
 ## Connections
 
+- [Iwamasa 1983](Iwamasa-1983-Myopathy-Glycogenosome-Formation) — a later
+  record extending this fibroblast finding to muscle: glycogenosomes in
+  type III myopathy, formed by deposition of structurally abnormal
+  glycogen, corroborate a lysosomal/autophagic pathway in a second
+  tissue.
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
   — direct mechanistic support and extension: this record shows that even
   the debrancher-resistant "limit dextrin" core is not permanently inert,
