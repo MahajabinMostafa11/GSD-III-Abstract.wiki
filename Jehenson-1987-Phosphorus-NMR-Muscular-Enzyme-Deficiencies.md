@@ -107,7 +107,7 @@ myopathies.
   rather than the Pm peak.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Murase et al. 1988](Murase-1988-31P-NMR-Studies-Type-III-Case).
 
 ## Ontology terms
 

@@ -100,7 +100,7 @@ disease among them.
   spectroscopy, with no type-III-specific value recoverable.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
-- Later papers in this wiki: [Jehenson et al. 1987](Jehenson-1987-Phosphorus-NMR-Muscular-Enzyme-Deficiencies).
+- Later papers in this wiki: [Jehenson et al. 1987](Jehenson-1987-Phosphorus-NMR-Muscular-Enzyme-Deficiencies), [Murase et al. 1988](Murase-1988-31P-NMR-Studies-Type-III-Case).
 
 ## Ontology terms
 
