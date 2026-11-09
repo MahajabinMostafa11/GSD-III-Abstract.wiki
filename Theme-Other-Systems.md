@@ -22,6 +22,7 @@ Growth and endocrine changes; bone and dental findings; renal involvement; repro
 
 ### Concepts
 
+- [Hematologic findings in GSD III](Hematologic-Findings-In-GSD-III) — Blood coagulation and platelet-function findings reported in the corpus touching GSD III, as distinct from type I's better-characterized bleeding diathesis.
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — Raised blood lipids reported in glycogen storage disease, and what the corpus does and does not establish about them in GSD III.
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement) — Raised serum uric acid, uric acid calculi and other renal findings reported in the glycogenoses.
 
@@ -41,6 +42,7 @@ Growth and endocrine changes; bone and dental findings; renal involvement; repro
 - [Kalbitzer & Rössler 1978 — [Special problems in hypophyseal tumors. 7 selected observations II]](Kalbitzer-1978-Special-Problems-Hypophyseal-Tumors) — Metadata-only German pituitary-tumor case series (craniopharyngioma, adenoma, hamartoma, hypopituitarism, diabetes insipidus); glycogen storage disease type III appears as a single incidental etiology-type MeSH heading with no other connection to this wiki's subject, closely paralleling the earlier Landolt 1975 pituitary-tumor record.
 - [Leont'ev, Karmanskii, Rozenfel'd, Sheliapina & Chibisov 1978 — [Serum lipoproteins in the generalized form of type III glycogenosis]](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III) — One biopsy-confirmed patient with generalized type III disease (absent amylo-1,6-glucosidase in liver and muscle, abnormal glycogen also found in erythrocytes): serum LDL and VLDL were elevated, and the lipoprotein spectrum trended toward normal alongside clinical improvement after intravenous glucose plus oral cholestyramine.
 - [Cohen & Friedman 1979 — Renal tubular acidosis associated with type III glycogenosis](Cohen-1979-Renal-Tubular-Acidosis-Type-III-Glycogenosis) — Two children presenting with severe failure to thrive were found to have type III glycogen storage disease; both also had defects of tubular acidification, an association the authors state had not previously been described.
+- [Kao, Coleman & Pizzo 1980 — The bleeding diathesis in human glycogen storage disease type I: in vitro identification of a naturally occurring inhibitor of ristocetin-induced platelet aggregation](Kao-1980-Bleeding-Diathesis-GSD-I-Platelet-Aggregation) — A type I platelet-function study (impaired ristocetin-induced aggregation, traced to a plasma inhibitor, possibly fibrinogen) that also tested four type III patients' plasma and found no evidence of a similar inhibitor — the corpus's first coagulation/platelet finding touching type III, and a negative one.
 
 ## See also
 

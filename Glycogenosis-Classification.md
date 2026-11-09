@@ -394,5 +394,8 @@ subtype distinction and treat type III as one group.
 - [Bosch 1979](Bosch-1979-Metabolic-Myopathies) — a closely parallel
   metadata-only review two years later, grouping type III with types II, V
   and VII
+- [Schaub 1979](Schaub-1979-Hereditary-Storage-Diseases-Liver) — classifies
+  hepatic storage diseases by clinical symptom pattern rather than by
+  enzyme defect
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
