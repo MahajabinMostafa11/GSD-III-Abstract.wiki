@@ -167,6 +167,19 @@ seen in the other types; type VI and IX(X) showed HLP type 2a.
   signature; individual concentration values are not given, and possible
   patient overlap with this group's earlier (1978) report is unresolved.
 
+**C11.** Substitutive human growth hormone (hGH) treatment, in a type
+III patient with total GH deficiency, caused an extreme elevation of
+blood lipids that resolved to near-baseline one month after the hGH was
+discontinued.
+- Subtype scope: unspecified
+- Supported by: [Maghnie et al. 1986](Maghnie-1986-Difficult-hGH-Treatment-Type-III)
+- Contradicted or complicated by: none ingested. This is a **drug-induced**
+  hyperlipidemia, distinct from every other hyperlipidemia finding on
+  this page, all of which are reported as disease-intrinsic.
+- Evidence: D — one patient, no numeric lipid values or hGH dose given,
+  though the temporal association with treatment onset and reversal on
+  discontinuation is explicit.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. **Type III as a whole:** C9
