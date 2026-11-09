@@ -82,6 +82,7 @@ identity anchor and the hub of hubs. Current entry points:
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)

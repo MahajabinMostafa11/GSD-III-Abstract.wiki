@@ -47,6 +47,11 @@ claims live on the pages of the papers that made them.
   is wrong.
 - [McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review) — the same year's
   review of the muscle glycogenoses by the clinician this disease is named for.
+- [Özand 1967](Ozand-1967-Combined-Glycogenosis-Myopathy) — a boy whose clinical symptoms resembled McArdle's syndrome but who
+  had **normal muscle phosphorylase** with an amylo-1,6-glucosidase deficiency
+  instead; distinguished also by early onset and by the **absence** of sustained
+  muscle contracture after prolonged exercise. (The same patient appears in a
+  [second corpus record](Ozand-1967-Deficient-Hepatic-G6Pase-Severe-Myopathy).)
 
 ## See also
 

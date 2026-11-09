@@ -35,6 +35,7 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 
 - [AGL gene](AGL-Gene) — The gene encoding the glycogen debranching enzyme; biallelic loss-of-function causes GSD III.
 - [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort) — The patient series and investigator group behind a run of 1966-1968 glycogen storage disease papers from Israeli centres.
 
 ### Source summaries
 
@@ -48,6 +49,8 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 - [Moses, Levin, Chayoth & Steinitz 1966 — Enzyme induction in a case of glycogen storage disease](Moses-1966-Enzyme-Induction-Triamcinolone) — In a patient with amylo-1,6-glucosidase type A and exceedingly low liver glucose-6-phosphatase, triamcinolone produced a fourfold rise in glucose-6-phosphatase, arguing the low activity was a regulatory rather than a structural gene defect.
 - [Steinitz, Moses, Chayoth & Levin 1966 — Glucose-6-phosphatase induction by triamcinolone in human liver](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — Markedly subnormal liver glucose-6-phosphatase in two cases of type III disease, inducible by triamcinolone, which the authors read as a regulatory rather than a structural defect.
 - [Wallis, Sidbury & Harris 1966 — Hepatic phosphorylase defect: studies on peripheral blood](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood) — Introduction to a peripheral blood study of hepatic phosphorylase defect, which records high erythrocyte glycogen in limit dextrinosis with demonstrably abnormal chain structure, and a postulated sex-linked dominant inheritance for the phosphorylase defect.
+- [Chayoth, Moses & Steinitz 1967 — Debrancher enzyme activity in blood cells of families with type III GSD: a method for diagnosis of heterozygotes](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes) — Debranching enzyme measured in leukocytes and erythrocytes of families with type III disease; carrier activity averaged about 50% of normal, and leukocytes with the U-C14-glucose method separated carriers best.
+- [Levin, Moses, Chayoth, Jagoda & Steinitz 1967 — Glycogen storage disease in Israel: a clinical, biochemical and genetic study](Levin-1967-GSD-In-Israel) — Metadata-only: a clinical, biochemical and genetic study of glycogen storage disease in Israel covering types I, II and III, indexed for ethnology, Israel and Jews across all ages from newborn to adolescent.
 
 ## See also
 

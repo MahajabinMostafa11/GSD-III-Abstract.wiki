@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/genetics, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)"]
+sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008"]
 updated: 2026-11-09
 ---
 
@@ -144,6 +144,38 @@ abnormally short **and** long chain structure.
 - Evidence: D — secondhand, no method, no values, and which abnormality belongs
   to which disease is not stated
 
+**C10.** Leukocytes are the better blood fraction for this purpose: separation
+of type III carriers from normals by debranching enzyme activity was **more
+complete in leukocytes than in erythrocytes**.
+- Subtype scope: unspecified
+- Supported by: [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes)
+  — a direct within-study comparison of the two fractions
+- Contradicted or complicated by: none ingested
+- Evidence: C — **this settles the tissue question the earlier records left
+  open**, in the only study that tested both side by side. Reported without the
+  underlying figures.
+
+**C11.** The assay method matters as much as the tissue: U-C14-glucose
+incorporation into glycogen separated carriers more effectively than glucose
+liberation from phosphorylase limit dextrin.
+- Subtype scope: unspecified
+- Supported by: [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes)
+- Contradicted or complicated by: none ingested
+- Evidence: C — a direct comparison; no figures given, and the better method is
+  radiolabel-based, which the record does not discuss as a practical
+  constraint.
+
+**C12.** Measuring the **enzyme** rather than glycogen avoids the
+non-specificity problem of C8.
+- Subtype scope: unspecified
+- Supported by: [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes)
+  — measures amylo-1,6-glucosidase activity directly, in carriers and normals
+- Contradicted or complicated by: none ingested. This is an inference about
+  what the design achieves, drawn from comparing two records; **neither record
+  states it.**
+- Evidence: C — the design difference is real and visible in the two records;
+  the advantage it confers is reasoning, not a measured comparison.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -160,6 +192,9 @@ tissue.
 
 ## Open questions and disputes
 
+- **Resolved, so far as this corpus goes: leukocytes, and the radiolabel
+  method.** C10 and C11 answer the tissue and method questions that the
+  1962–1966 records raised and could not settle.
 - **Does it work?** One record shows it **deciding** a diagnosis
   ([Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)),
   but no ingested record reports the sensitivity, specificity, reference range
@@ -176,7 +211,9 @@ tissue.
 - **What normal is.** "Extremely low" and "twice normal" are the only
   quantitative statements in the corpus, and neither is anchored to a stated
   normal value.
-- **Whether blood reflects the affected tissue**, as above.
+- **Whether blood reflects the affected tissue**, as above. C10's result shows
+  leukocytes discriminate carrier from normal; it does not show that a leukocyte
+  value predicts liver or muscle enzyme activity in an affected patient.
 - **Controls who are not controls.** In [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme)
   all subjects including the controls were patients at a referral hospital, and
   one control had unexplained hepatomegaly. The authors disclose this; any
@@ -196,6 +233,7 @@ tissue.
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis) — the same
   search for an accessible tissue, pushed earlier in life
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) · [GSD VI](GSD-VI)

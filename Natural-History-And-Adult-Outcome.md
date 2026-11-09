@@ -134,6 +134,8 @@ apply to any of them.
   "milder" impression is recorded
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — what made the reclassification in C6 possible
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort) — a paediatric series spanning
+  newborn to adolescent, whose content the corpus does not carry
 - [GSD I](GSD-I) — the contrast case in C2, and the withdrawn diagnosis in C6
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the comparator in C4
 - [Glycogenosis classification](Glycogenosis-Classification)

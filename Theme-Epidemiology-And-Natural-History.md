@@ -24,12 +24,17 @@ Incidence and prevalence estimates; founder populations and geographic clusters;
 
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome) — How GSD III evolves over a patient's life: survival into adulthood, the course of hepatomegaly, and what the corpus does and does not record about long-term outcome.
 
+### Entities
+
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort) — The patient series and investigator group behind a run of 1966-1968 glycogen storage disease papers from Israeli centres.
+
 ### Source summaries
 
 - [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
 - [McArdle 1963 — Metabolic myopathies: the glycogenoses affecting muscle, and periodic paralysis](McArdle-1963-Metabolic-Myopathies-Review) — A review whose one surviving passage on type III says the clinical picture is not well defined but appears similar to and milder than type II; the record's main abstract field holds a different paper's text.
 - [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
 - [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
+- [Levin, Moses, Chayoth, Jagoda & Steinitz 1967 — Glycogen storage disease in Israel: a clinical, biochemical and genetic study](Levin-1967-GSD-In-Israel) — Metadata-only: a clinical, biochemical and genetic study of glycogen storage disease in Israel covering types I, II and III, indexed for ethnology, Israel and Jews across all ages from newborn to adolescent.
 
 ## See also
 

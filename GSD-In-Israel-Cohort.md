@@ -1,0 +1,75 @@
+---
+type: entity
+title: "GSD in Israel (cohort)"
+description: "The patient series and investigator group behind a run of 1966-1968 glycogen storage disease papers from Israeli centres."
+up: "[[Theme-Epidemiology-And-Natural-History]]"
+tags: [theme/epidemiology, theme/genetics, population/israel, subtype/unspecified]
+lifecycle: seed
+sources: ["PMID:5317551", "PMID:5317552", "10.1542/peds.38.1.111", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)"]
+updated: 2026-11-09
+---
+
+# GSD in Israel (cohort)
+
+The patient series and the investigator group behind a cluster of glycogen
+storage disease papers published from Israeli centres in 1966–1968, several of
+which are among the most informative records in this wiki.
+
+## What this page is
+
+A cohort and research-group entity, kept so that records from the same patients
+and the same investigators can be seen as one body of work rather than as
+unrelated papers. It makes no claims of its own; the claims live on the pages
+of the individual papers and on the concept pages they inform.
+
+**It is not a founder-population page.** The defining paper's title and
+indexing address the disease's distribution in Israel, but **that record has no
+abstract**, so the corpus contains **no incidence figure, no ethnic
+distribution, and no founder-effect finding**. Nothing of that kind should be
+read into this page.
+
+## The investigators
+
+Across the ingested records the recurring names are **Shimon W. Moses**,
+**Kurt Steinitz**, **Reuben Chayoth**, **Stanley Levin** and **N. Jagoda**,
+working at (per the affiliations one record carries) the **Pediatric Research
+Department, Kaplan Hospital, Rehovoth**, affiliated to the **Hebrew
+University–Hadassah Medical School, Jerusalem**, and the **Department of
+Clinical Pathology, Tel-Aviv University School of Medicine, Beilinson Hospital,
+Petah-Tikva**.
+
+Steinitz also appears earlier in the corpus on
+[Kahana 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase), a case of
+generalized glycogenosis with acid maltase deficiency.
+
+## Records
+
+- [Levin 1967](Levin-1967-GSD-In-Israel) — "Glycogen storage disease in
+  Israel. A clinical, biochemical and genetic study", covering types I, II and
+  III across ages from newborn to adolescent. **Metadata-only**: the defining
+  paper of the cohort, and its content is unavailable.
+- [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes) —
+  the companion paper in the same journal issue: debranching enzyme in
+  leukocytes and erythrocytes of these families, establishing that carriers
+  average about **50% of normal** activity and that leukocytes with the
+  U-C14-glucose method separate carriers best.
+- [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) — the fourfold
+  triamcinolone induction of liver glucose-6-phosphatase in a patient described
+  as amylo-1,6-glucosidase **type A**, with the structural-versus-regulatory
+  argument and the proposed induction test.
+- [Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — the
+  companion report of the same finding in two cases.
+
+## See also
+
+- [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — the
+  cohort's main contribution to this wiki
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — its
+  other main contribution
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — the
+  "type A" designation this group used
+- [GSD III](GSD-III) · [AGL gene](AGL-Gene)
+- [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
+- [Theme — Genetics and AGL](Theme-Genetics-And-AGL)

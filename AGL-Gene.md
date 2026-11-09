@@ -5,7 +5,7 @@ description: "The gene encoding the glycogen debranching enzyme; biallelic loss-
 up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, status/needs-ontology]
 lifecycle: seed
-sources: []
+sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)"]
 updated: 2026-11-09
 ---
 
@@ -33,6 +33,25 @@ biochemically rather than molecularly.
 
 ## Inheritance and locus
 
+**The strongest genetic evidence in the corpus so far is a number.** Mean
+debranching enzyme activity in the heterozygous carrier state was found to be
+**approximately 50% of normal**
+([Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes)) —
+which is what a recessive defect in a single gene predicts, and the first
+ingested measurement consistent with it. The study reports no sample size or
+dispersion, and its authors limit the test to separating carriers from normals
+"on a statistical basis"; see
+[Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III).
+
+**A structural-versus-regulatory distinction was drawn before either gene was
+known.** [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) and
+[Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) argued, from
+the inducibility of glucose-6-phosphatase by triamcinolone in type III
+patients, that the low activity of **that** enzyme reflects a failure of
+regulation rather than a second structural mutation. See
+[Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction).
+
+
 Statements about inheritance are made on the pages of the papers that studied
 it; see [Theme — Genetics and AGL](Theme-Genetics-And-AGL) for the genetic
 studies ingested so far.
@@ -56,5 +75,8 @@ genetic claim about this gene, not because it is established:
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
 - [GSD I](GSD-I) — the other locus in the proposed relationship above
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

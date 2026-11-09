@@ -4,9 +4,9 @@ title: "Myopathy in GSD III"
 description: "What the corpus reports about skeletal muscle involvement in GSD III: the clinical picture, its severity relative to the other muscle glycogenoses, and how little was known early on."
 up: "[[Theme-Muscle-And-Neuromuscular]]"
 tags: [theme/muscle, system/muscle, subtype/unspecified]
-evidence: D
-lifecycle: seed
-sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)"]
+evidence: C
+lifecycle: active
+sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002"]
 updated: 2026-11-09
 ontology_id: HP:0003198
 ontology_label: Myopathy
@@ -33,9 +33,17 @@ liver deficiency in the same person
 biochemical substrate for a myopathy is on record before any myopathy is
 described.
 
-The page is a seed, graded **D**. No ingested record yet reports muscle
-strength, muscle histology, creatine kinase, electromyography or exercise
-testing in a patient with confirmed debranching enzyme deficiency.
+That changed in 1967. [Özand 1967](Ozand-1967-Combined-Glycogenosis-Myopathy) reports a boy with muscle limit dextrinosis, a
+myopathy, **restricted exercise tolerance**, a formal **exercise test**, and a
+picture close enough to McArdle's syndrome that distinguishing them took an
+enzyme panel. It also reports a **negative experiment**: increasing muscle
+glycolysis did not relieve the exercise limitation. That single patient is the
+whole of the corpus's muscle phenotype data, and he had a second enzyme defect
+as well.
+
+The page is graded **C** on that case. Still absent from the corpus: muscle
+strength measurement, muscle histology or ultrastructure, creatine kinase,
+electromyography, and any series of more than one patient.
 
 ## Claims
 
@@ -98,6 +106,43 @@ heart muscle and liver.
   observation. Recorded because it is the first explicit three-tissue
   statement in the corpus, at the weight a review sentence deserves.
 
+**C6.** Debranching enzyme deficiency can produce a myopathy with **restricted
+exercise tolerance**, clinically resembling McArdle's syndrome.
+- Subtype scope: unspecified — the source says "muscle limit dextrinosis",
+  which is a tissue statement and **not** a IIIa label
+- Supported by: [Özand 1967](Ozand-1967-Combined-Glycogenosis-Myopathy) and its duplicate record [Özand 1967 (PubMed/WoS)](Ozand-1967-Deficient-Hepatic-G6Pase-Severe-Myopathy) — **one patient**, a boy, reported in two corpus records
+  of the same paper. Muscle phosphorylase and the rest of the glycolytic
+  apparatus were normal apart from the amylo-1,6-glucosidase deficiency, and
+  the authors attribute the muscular symptoms to the limit dextrinosis,
+  hedged as "probably".
+- Contradicted or complicated by: the same patient also had **defective liver
+  glucose-6-phosphatase**, so the record cannot isolate which defect caused the
+  myopathy. And the authors call the case "unusual".
+- Evidence: C — the corpus's first and only actual muscle phenotype in a
+  debrancher-deficient patient. One patient, no strength, histology or exercise
+  measurement reported, and a confounding second enzyme defect.
+
+**C7.** The myopathy of debrancher deficiency can be distinguished from
+McArdle's syndrome by **early onset** and by the **absence of sustained muscle
+contracture after prolonged exercise**.
+- Subtype scope: unspecified
+- Supported by: [Özand 1967](Ozand-1967-Combined-Glycogenosis-Myopathy) — the two exceptions the authors name to an otherwise
+  McArdle-like picture, alongside the decisive enzyme difference
+- Contradicted or complicated by: none ingested
+- Evidence: C — one patient; the features are specific and clinically usable,
+  which is more than C2's impression offers, but a single case cannot establish
+  a discriminator
+
+**C8.** The exercise limitation is **not** simply a shortage of glycolytic
+flux: exercise tolerance did not improve when muscle cell glycolysis was
+experimentally increased.
+- Subtype scope: unspecified
+- Supported by: [Özand 1967](Ozand-1967-Combined-Glycogenosis-Myopathy)
+- Contradicted or complicated by: none ingested
+- Evidence: C — a **negative** result, and an informative one. Weakened by the
+  record not stating **how** glycolysis was increased, so it cannot be judged
+  whether the manipulation was adequate.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
@@ -111,10 +156,19 @@ subtype label, and the label is not applied here.
   disease?** The records of 1961–1963 split on how to describe it (C3). This
   is the question the subtypes later answer, and the corpus as ingested does
   not answer it.
-- **No muscle data of any kind.** No strength, histology, ultrastructure,
-  creatine kinase, electromyography, exercise test or symptom is reported in a
-  confirmed GSD III patient in the records ingested so far. C2's "milder" has
-  nothing underneath it.
+- **One patient, and he is confounded.** The sole source for C6 to C8 had
+  **both** muscle amylo-1,6-glucosidase deficiency and defective liver
+  glucose-6-phosphatase, and the attribution of the myopathy to the former is
+  the authors' inference. C2's "milder" still has nothing underneath it.
+- **Still no quantitative muscle data.** No strength measurement, histology,
+  ultrastructure, creatine kinase or electromyography appears in any ingested
+  record. A formal exercise test was done in the 1967 case (per its MeSH
+  indexing) and **no exercise measurement is reported**.
+- **How was glycolysis increased?** C8's negative result turns on an
+  intervention the record never describes.
+- **The case is counted once.** The corpus holds this patient in **two
+  records** of the same paper; see
+  [Özand 1967 (PubMed/WoS)](Ozand-1967-Deficient-Hepatic-G6Pase-Severe-Myopathy).
 - **The prognosis statement is cut off** in the one record that makes one
   ([McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review), at "The outlook is
   also more"), so even the direction of the comparison is unavailable.
@@ -135,4 +189,6 @@ subtype label, and the label is not applied here.
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — the muscle glycogenosis
   differential
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the comparator in C2
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — the
+  regulatory account of the combined enzyme picture C6's patient had
 - [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)

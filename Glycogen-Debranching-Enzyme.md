@@ -6,7 +6,7 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, theme/diagnosis]
 lifecycle: active
 evidence: C
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Degradation of glycogen in tissues from generalized glycogen storage disease", "PMID:14485050", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "10.1172/JCI104561"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Degradation of glycogen in tissues from generalized glycogen storage disease", "PMID:14485050", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "10.1172/JCI104561", "PMID:5317552", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(67)80077-5"]
 updated: 2026-11-09
 ---
 
@@ -134,7 +134,17 @@ here may be read as subtype-specific.
 - **The enzyme's second activity is absent from the corpus so far.** Nothing
   ingested describes a transferase (4-α-glucanotransferase) activity; the
   early literature names the enzyme by its glucosidase activity alone.
-- **An assay now exists in the corpus but its clinical performance does not.**
+- **The assay question is, by 1967, substantially answered.**
+  [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes)
+  compares two tissues against two methods and reports a quantified carrier
+  value (about 50% of normal), and
+  [Taylor & Whelan 1966](Taylor-1966-New-Substrate-For-Amylo-16-Glucosidase)
+  introduces a further substrate and studies the enzyme in **subcellular
+  fractions** of liver and muscle — though that record is metadata-only and the
+  substrate is not named in it. What is still missing everywhere is a normal
+  reference range and any dispersion figure.
+- **An earlier assay existed in the corpus but its clinical performance did
+  not.**
   [Illingworth & Brown 1962](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates)
   supplies the substrate chemistry an assay needs, and says it was applied to
   18 cases of limit dextrinosis — but **the record is truncated exactly where
@@ -162,6 +172,8 @@ here may be read as subtype-specific.
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
+- [Myopathy in GSD III](Myopathy-In-GSD-III)
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

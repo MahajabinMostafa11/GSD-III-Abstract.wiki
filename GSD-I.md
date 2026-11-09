@@ -54,6 +54,9 @@ claims live on the pages of the papers that made them.
   with a persistently enlarged liver and clinical and radiological gout,
   classified as type I on glucose-6-phosphatase deficiency; studied alongside an
   adult type III patient whose liver had shrunk.
+- [Özand 1967](Ozand-1967-Combined-Glycogenosis-Myopathy) — a patient with "a combined type of glycogenosis: Von Gierke's
+  disease and limit dextrinosis", with defective liver glucose-6-phosphatase
+  alongside muscle amylo-1,6-glucosidase deficiency.
 - [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) and
   [Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — low liver
   glucose-6-phosphatase **frequently** accompanies type III disease, and is
