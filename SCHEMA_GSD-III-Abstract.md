@@ -109,7 +109,7 @@ ontology_xrefs:
 
 ### `source-summary`
 
-One page per corpus record, never combining two records. Name it `Surname-Year-Short-Topic.md`, using the first author's surname. Its `up:` is the record's primary theme hub; secondary themes go in `theme/` tags and the Connections section. The body uses the 11 sections defined in `CLAUDE.md` ("Rich pages, one paper per page"), in order. Every claim the paper supports is wired to the concept, treatment or entity page it lands on, with a `supports:` or `criticizes:` edge where the relationship is clear.
+One page per corpus record, never combining two records. Name it `Surname-Year-Short-Topic.md`, using the first author's surname. Its `up:` is the record's primary theme hub; secondary themes go in `theme/` tags and the Connections section. The body uses the 11 sections defined in `CLAUDE.md` ("Rich pages, one paper per page"), with exactly those headings, in order, none merged or added; an empty section says so in one line. Duplicate records use the same layout. Checked by `scripts/check-page-structure.py`. Every claim the paper supports is wired to the concept, treatment or entity page it lands on, with a `supports:` or `criticizes:` edge where the relationship is clear.
 
 ### `concept` and `treatment`
 
@@ -119,7 +119,7 @@ State the topic plainly in the opening line, then:
 2. **Claims** — the claims list (see Claims below).
 3. **Evidence by subtype** — what is known for IIIa, IIIb and other subtypes separately, where the literature distinguishes them.
 4. **Open questions and disputes** — unresolved points, with both sides attributed.
-5. **Related** — linked concepts, treatments, entities, and the theme hub.
+5. **Related** — linked concepts, treatments, entities, and the theme hub, plus a "Further papers" line listing papers that mention this page without informing a claim.
 
 Treatment pages also carry an explicit NOT-MEDICAL-ADVICE note and record trial or study status where the sources give it.
 
@@ -258,7 +258,11 @@ GitHub wiki redirect only — do not edit. The real home page is `Home_GSD-III-A
 ## Cross-Referencing
 
 - Every claim links to its source-summary page; every source-summary page links to the claims and pages it informs.
-- Bidirectional: if A links to B, B links back to A (in its Related or See also section).
+- Bidirectional, checked by `scripts/wiki-reciprocity.py` (0 one-way links required at the end of each batch):
+  - **Hub pages are exempt.** Theme hubs, disease entity pages (entity pages with a MONDO `ontology_id`), and the disease's own gene and enzyme pages carry `hub: true`. They do not list every page that links to them; the index, the theme hubs and the knowledge graph's materialized inverses cover those back-references.
+  - **Paper → concept or treatment.** The target lists the paper: in a claim it informs, or, for a passing mention, on a "Further papers" line in its Related section.
+  - **Later paper → earlier paper.** The earlier paper lists it on the "Later papers in this wiki" line of its Connections section.
+  - **Any other pair.** The target links back in its Related or See also section.
 - Every content page has at least 2 inbound and 2 outbound links, including its theme hub.
 - Link concepts on first mention within a page.
 
