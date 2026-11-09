@@ -273,6 +273,16 @@ improbable.
 - Evidence: D — a reasoned argument offered to explain C17's "never", not an
   independent measurement.
 
+**C20.** Dicarboxylic acids of chain length C6-C10 appear in the urine of
+hepatic glycogenosis patients, more in type I and less (but still appreciable)
+in type III, suggested to reflect inadequate gluconeogenesis.
+- Subtype scope: mixed-reported across diseases
+- Supported by: [Dosman 1974](Dosman-1974-Urinary-Dicarboxylic-Acids-GSD-I-III)
+  — 3 type I patients, 1 type III patient
+- Contradicted or complicated by: none ingested
+- Evidence: D — a second, independent line pointing at impaired gluconeogenesis
+  in type III, but n=1 for type III and no values given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is

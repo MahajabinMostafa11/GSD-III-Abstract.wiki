@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/hepatic, intervention/diet, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688"]
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)"]
 updated: 2026-11-09
 ---
 
@@ -75,6 +75,13 @@ therapy of hypoglycaemia.
   GSD III record indexed for dietary treatment; the only earlier mention was
   secondhand, in a veterinary paper's literature review (C1).
 
+**C4.** The dietary approach to hyperlipidemia in hepatic glycogenosis might be
+guided by the intravenous fat tolerance test result.
+- Subtype scope: unspecified
+- Supported by: [Begemann 1974](Begemann-1974-Triglyceride-Clearing-GSD)
+- Contradicted or complicated by: none ingested
+- Evidence: D — the authors' own "Speculation" heading; untested.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.
@@ -115,4 +122,6 @@ therapy of hypoglycaemia.
 - [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) — "no specific
   therapy exists at present", with supportive measures "very beneficial in some
   of the varieties" and neither measures nor varieties named
+- [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — the
+  fat-tolerance-guided proposal of C4
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)

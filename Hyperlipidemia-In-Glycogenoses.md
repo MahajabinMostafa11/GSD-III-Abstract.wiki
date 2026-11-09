@@ -4,9 +4,9 @@ title: "Hyperlipidemia in the glycogenoses"
 description: "Raised blood lipids reported in glycogen storage disease, and what the corpus does and does not establish about them in GSD III."
 up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, theme/hepatic, subtype/unspecified]
-evidence: C
+evidence: B
 lifecycle: active
-sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Glucose-6-Phosphatase deficiency and hyperlipaemia (Clinica Chimica Acta 30(3):775-778, 1970)"]
+sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Glucose-6-Phosphatase deficiency and hyperlipaemia (Clinica Chimica Acta 30(3):775-778, 1970)", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)"]
 updated: 2026-11-09
 ontology_id: HP:0003077
 ontology_label: Hyperlipidemia
@@ -109,6 +109,30 @@ treated in C1 as a pointer **toward** type I. **No ingested record measures
 lactate and lipogenesis in the same patients, and none proposes this link.** It
 is recorded as reasoning, not as a finding.
 
+**C7.** Triglyceride clearance (intravenous fat tolerance) is significantly
+diminished in both glucose-6-phosphatase deficiency and debranching enzyme
+deficiency, but postheparin lipoprotein lipase activity is diminished only in
+the former.
+- Subtype scope: mixed-reported across diseases
+- Supported by: [Begemann 1974](Begemann-1974-Triglyceride-Clearing-GSD) — type
+  I: 5.79 ± 2.78%/min elimination, lipase 40.2 ± 23 μEq FA/l/min (both
+  abnormal); type III: 4.84 ± 1.61%/min elimination (abnormal), lipase 49.6 ±
+  27.7 μEq FA/l/min (normal); phosphorylase deficiency: both normal.
+  Elimination and lipase correlated overall (r = 0.55, P < 0.05).
+- Contradicted or complicated by: none ingested
+- Evidence: B — the first statistically tested, quantified lipid result for
+  type III in the corpus, though group sizes are not stated.
+
+**C8.** A dietary approach to hyperlipidemia in hepatic glycogenosis might be
+chosen from the intravenous fat tolerance test result: low fat clearance
+indicating a low-fat, high-carbohydrate diet; normal clearance indicating a
+high-fat, low-carbohydrate diet.
+- Subtype scope: unspecified
+- Supported by: [Begemann 1974](Begemann-1974-Triglyceride-Clearing-GSD)
+- Contradicted or complicated by: none ingested
+- Evidence: D — **explicitly labelled "Speculation" by the authors themselves.**
+  No outcome of applying it is reported.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. Nor is there evidence for GSD III
@@ -142,6 +166,7 @@ as a whole; neither record on this page concerns a confirmed GSD III patient.
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement) —
   the other metabolic derangement in the same patient
 - [Portacaval shunt](Portacaval-Shunt) — the xanthoma patient's treatment
+- [Dietary management](Dietary-Management) — the fat-tolerance-guided dietary speculation of C8
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease)
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Theme — Other Systems](Theme-Other-Systems)

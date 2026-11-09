@@ -295,6 +295,18 @@ for type 1 diabetes mellitus.
   record cites the other.
 - Evidence: D — metadata-only; no case count, value or mechanism available.
 
+**C22.** A presumptive diagnosis across all ten glycogenosis types can be made
+from clinical presentation, the intravenous glucagon response, and liver and
+muscle morphology together; a type-specific procedure is needed for a
+definitive diagnosis.
+- Subtype scope: unspecified
+- Supported by: [McAdams 1974](McAdams-1974-Morphologic-Diagnosis-Criteria)
+- Contradicted or complicated by: none ingested; consistent with
+  [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases)'s position
+  that conclusive diagnosis needs enzyme assay of the involved tissue
+- Evidence: D — a review-style survey; no type-III-specific criteria survive
+  in the record.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above predate the

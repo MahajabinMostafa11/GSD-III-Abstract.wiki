@@ -142,6 +142,9 @@ literature search method, inclusion criterion or citation count is given.
   corpus's first characterization of GSD III hypoglycemia as fasting,
   intermittent, and age-dependent, with a gluconeogenic explanation
   ([*supports*](Edge-Types#supports)).
+- [Dosman 1974](Dosman-1974-Urinary-Dicarboxylic-Acids-GSD-I-III) — a second,
+  independent line pointing at impaired gluconeogenesis in type III, via
+  urinary dicarboxylic acids ([*extends*](Edge-Types#extends) this page).
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) —
   supplies the mechanism the whole test family rests on: epinephrine and
   glucagon act by activating glycogen phosphorylase.

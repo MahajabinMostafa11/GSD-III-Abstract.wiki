@@ -320,6 +320,16 @@ not have a debrancher defect at all.
   an adult type III patient and an adult type I patient — and **not one result
   appears in the abstract**. The corpus keeps showing these tests being used
   and keeps withholding what they showed.
+- **A third glucagon behaviour, and a systematic three-axis battery.**
+  [Fernandes 1974](Fernandes-1974-Hepatic-Phosphorylase-Deficiency-Differentiation)
+  reports that in hepatic **phosphorylase** deficiency the glucagon response is
+  **flat regardless of fed or fasted state** — a third pattern alongside type
+  I's uniformly flat response and type III's fed-normal/fasted-flat pattern.
+  The same paper separately probes **glycolysis** (oral hexose loads, lactate
+  rises normally) and **gluconeogenesis** (intravenous alanine/glycerol, oral
+  dihydroxyacetone, glucose rises normally), and proposes a tentative
+  hexose-plus-glucagon screening method. A candidate quantitative threshold
+  (">5 mmol/l") appears but its context is cut off.
 - **A reciprocal result adds to the record.**
   [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis)
   reports an oral tolerance test in debranching enzyme deficiency in which
