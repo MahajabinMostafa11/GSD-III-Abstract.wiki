@@ -47,6 +47,12 @@ claims live on the pages of the papers that made them.
   inheritance was postulated. That inheritance claim belongs to this disease,
   not to GSD III.
 
+- [Willems, Gerver, Berger & Fernandes 1990](Willems-1990-Natural-History-Phosphorylase-Kinase-Deficiency)
+  — a 41-patient longitudinal natural history: childhood hepatomegaly,
+  growth retardation and biochemical abnormalities largely resolve with
+  age; a truncated passage elsewhere in the paper compares its
+  catch-up growth to GSD III and GSD I without saying how they differ.
+
 ## See also
 
 - [GSD III](GSD-III) · [GSD I](GSD-I)
