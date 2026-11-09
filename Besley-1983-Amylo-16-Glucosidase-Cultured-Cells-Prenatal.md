@@ -164,7 +164,7 @@ family's subsequent pregnancy before the 20th week of gestation.
   · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
   [Theme — Models](Theme-Models)
 
-- Later papers in this wiki: [Lundblad, Zopf, Sjöblad, Chester, Tager, Loonen & Hager 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes), [Shin, Ungar, Rieth & Endres 1984](Shin-1984-Simple-Assay-Heterozygotes-Erythrocytes), [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis), [Mathieu & Maire 1986](Mathieu-1986-Possible-Prenatal-Diagnosis-Type-III), [He et al. 1987](He-1987-Glycogen-Debranching-Enzyme-Purification-Immunoblot), [Ding, de Barsy, Brown, Coleman & Chen 1990](Ding-1990-Immunoblot-Subtypes-GSD-III).
+- Later papers in this wiki: [Lundblad, Zopf, Sjöblad, Chester, Tager, Loonen & Hager 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes), [Shin, Ungar, Rieth & Endres 1984](Shin-1984-Simple-Assay-Heterozygotes-Erythrocytes), [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis), [Mathieu & Maire 1986](Mathieu-1986-Possible-Prenatal-Diagnosis-Type-III), [He et al. 1987](He-1987-Glycogen-Debranching-Enzyme-Purification-Immunoblot), [Ding, de Barsy, Brown, Coleman & Chen 1990](Ding-1990-Immunoblot-Subtypes-GSD-III), [Yang, Ding, Brown & Chen 1990](Yang-1990-Definitive-Prenatal-Diagnosis-Type-III).
 
 ## Ontology terms
 

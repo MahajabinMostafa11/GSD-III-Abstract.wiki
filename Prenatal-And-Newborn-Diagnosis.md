@@ -138,6 +138,22 @@ activity-based result.
   the prenatal prediction, and backed by the same paper's 41-patient
   subtype-level immunoblot validation.
 
+**C9.** Definitive prenatal diagnosis of type III is achievable at
+scale: across 12 at-risk pregnancies (11 families) tested by either
+immunoblot (3 pregnancies) or a qualitative debranching-activity assay
+(9 pregnancies), 8 unaffected and 4 affected fetuses were predicted,
+and every prediction was confirmed postnatally except one spontaneous
+abortion.
+- Subtype scope: mixed-reported
+- Supported by: [Yang, Ding, Brown & Chen 1990](Yang-1990-Definitive-Prenatal-Diagnosis-Type-III)
+  — the same Duke group as C8's [Ding et al. 1990](Ding-1990-Immunoblot-Subtypes-GSD-III),
+  the same year
+- Contradicted or complicated by: none ingested
+- Evidence: A — the corpus's largest prenatal-diagnosis series for
+  type III, two independent methods, and postnatal confirmation for
+  11 of 12 predictions (the twelfth lost to spontaneous abortion before
+  it could be checked, not to a wrong prediction).
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. For GSD III as a whole, the
@@ -149,9 +165,12 @@ at all. See [Cultured cell systems](Cultured-Cell-Systems).
 
 ## Open questions and disputes
 
-- **Does any of it work for GSD III?** C3 now answers yes, for the
-  cultured-amniotic-fluid-cell route: one successful prediction, in one
-  family. C1 (cord and placenta, type II) still reports no result.
+- **Does any of it work for GSD III?** Settled, at scale, by C9: 11 of
+  12 predictions across two independent methods (immunoblot and a
+  qualitative activity assay) were confirmed postnatally, the twelfth
+  lost to spontaneous abortion rather than a wrong call. C3 and C8 are
+  the earlier single-family results this generalizes. C1 (cord and
+  placenta, type II) still reports no result.
 - **Why culture matters here.** A fibroblast line can be grown from a very
   small sample, which is what makes amniocentesis material usable; blood cannot
   be multiplied that way. That is the practical reason the 1970 record is on
