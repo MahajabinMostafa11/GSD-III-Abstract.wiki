@@ -117,7 +117,7 @@ appears limited to glycemic control.
   improvement on the same regimen.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Treatment and Management](Theme-Treatment-And-Management)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Greene & Borowitz 1987](Greene-1987-Cornstarch-Therapy-Type-III).
 
 ## Ontology terms
 

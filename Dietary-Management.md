@@ -203,6 +203,21 @@ improve myocardiopathy.
 - Evidence: C — four patients, no individual values, and myocardiopathy
   assessment method not stated.
 
+**C14.** Oral cornstarch supplementation maintains normoglycemia and is
+associated with clinical and biochemical improvement in a type III
+patient with a primarily hepatic presentation (growth failure, hepatic
+dysfunction, no myopathy), as a more practical alternative when
+nocturnal intragastric tube feeding compliance is poor.
+- Subtype scope: unspecified
+- Supported by: [Greene & Borowitz 1987](Greene-1987-Cornstarch-Therapy-Type-III)
+  — one child, switched from high-protein nocturnal intragastric feeding
+  (itself associated with improved growth and hepatic function) after
+  sporadic tube-feeding compliance
+- Contradicted or complicated by: none ingested; this is the corpus's
+  **first cornstarch-therapy record** for type III
+- Evidence: D — one patient, sequential (not head-to-head) treatment
+  comparison, no numeric values given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
