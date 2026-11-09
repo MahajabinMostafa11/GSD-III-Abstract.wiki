@@ -20,7 +20,20 @@ Myocardial glycogen content and cardiac pathology; hypertrophic and dilated card
 
 ## Pages
 
-*No member pages yet.*
+### Concepts
+
+- [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III) — What the corpus reports about myocardial glycogen accumulation, cardiac structure and function, and cardiac pathology in GSD III.
+
+### Entities
+
+- [Endocardial fibroelastosis](Endocardial-Fibroelastosis) — Endocardial pathology reported at necropsy alongside myocardial glycogen storage in one corpus record.
+- [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature.
+- [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
+
+### Source summaries
+
+- [Di Sant'Agnese 1959 — Diseases of glycogen storage, with special reference to the cardiac type](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — Narrative review distinguishing the cardiac type of generalized glycogenosis from the other glycogen storage diseases, with a myocardial glycogen threshold and secondhand type III cardiac data.
+- [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
 
 ## See also
 

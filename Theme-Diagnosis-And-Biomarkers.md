@@ -20,7 +20,22 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 
 ## Pages
 
-*No member pages yet.*
+### Concepts
+
+- [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase.
+- [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
+
+### Entities
+
+- [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
+- [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature.
+- [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — Glycogen storage disease V, muscle phosphorylase deficiency, the main muscle-glycogenosis differential for GSD III myopathy.
+- [GSD VI](GSD-VI) — Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled.
+
+### Source summaries
+
+- [Hug 1961 — Degradation of glycogen in tissues from generalized glycogen storage disease](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates) — Tissue homogenates from generalized glycogenosis degraded their own glycogen completely, arguing against a structural or degradative-enzyme defect in that disease; a parallel limit-dextrinosis result is cut off in the record.
+- [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
 
 ## See also
 

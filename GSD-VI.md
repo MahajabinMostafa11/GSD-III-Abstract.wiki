@@ -1,0 +1,46 @@
+---
+type: entity
+title: "GSD VI"
+description: "Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled."
+up: "[[Theme-Diagnosis-And-Biomarkers]]"
+tags: [theme/hepatic, theme/diagnosis, subtype/other-disease]
+lifecycle: seed
+sources: ["MONDO:0009294"]
+updated: 2026-11-09
+ontology_id: MONDO:0009294
+ontology_label: glycogen storage disease VI
+---
+
+# GSD VI
+
+Glycogen storage disease type VI, bound to `MONDO:0009294`. In the earliest
+corpus literature "group VI" is a heterogeneous residual category rather than
+a defined disease, and its boundary with [GSD I](GSD-I) is explicitly
+questioned.
+
+## Ontology binding
+
+- `MONDO:0009294`, label "glycogen storage disease VI", retrieved with
+  `scripts/kg/lookup-ontology-term.py` on 2026-11-09 and copied verbatim.
+
+## Why this page exists
+
+This is a comparison or context entity, not a subject of this wiki. It is kept
+so that records that mention it can link somewhere real, and so that findings
+about it are never silently carried over to [GSD III](GSD-III). Substantive
+claims live on the pages of the papers that made them.
+
+## Records mentioning it
+
+- [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) —
+  group VI described as heterogeneous: those with diminished liver
+  phosphorylase might form a separate group, and those with moderate
+  glucose-6-phosphatase might have a mild type I. Both offered as
+  possibilities.
+
+## See also
+
+- [GSD III](GSD-III) · [GSD I](GSD-I)
+- [Glycogenosis classification](Glycogenosis-Classification)
+- [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
+  [Theme — Hepatic Manifestations](Theme-Hepatic)

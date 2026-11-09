@@ -1,0 +1,46 @@
+---
+type: entity
+title: "Endocardial fibroelastosis"
+description: "Endocardial pathology reported at necropsy alongside myocardial glycogen storage in one corpus record."
+up: "[[Theme-Cardiac]]"
+tags: [theme/cardiac, system/cardiac, subtype/unspecified]
+lifecycle: seed
+sources: ["MONDO:0009169"]
+updated: 2026-11-09
+ontology_id: MONDO:0009169
+ontology_label: endocardial fibroelastosis
+---
+
+# Endocardial fibroelastosis
+
+Endocardial fibroelastosis, bound to `MONDO:0009169`: a thickening of the
+endocardium reported in the corpus alongside abnormal myocardial glycogen
+storage. The one record on it does not establish which glycogenosis its
+patients had.
+
+## Ontology binding
+
+- `MONDO:0009169`, label "endocardial fibroelastosis", retrieved with
+  `scripts/kg/lookup-ontology-term.py` on 2026-11-09 and copied verbatim.
+
+## Why this page exists
+
+This is a comparison or context entity, not a subject of this wiki. It is kept
+so that records that mention it can link somewhere real, and so that findings
+about it are never silently carried over to [GSD III](GSD-III). Substantive
+claims live on the pages of the papers that made them.
+
+## Records mentioning it
+
+- [Wilson & Clark 1960](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — 2
+  of 3 siblings with generalized glycogenosis had endocardial fibroelastosis at
+  necropsy; the authors group reported cases by proposed pathogenetic factors.
+  The record's disease assignment is in conflict (type III in the corpus field,
+  type II in the Google Scholar topic line), so this is **not** filed as a GSD
+  III finding.
+
+## See also
+
+- [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
+- [GSD III](GSD-III) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease)
+- [Theme — Cardiac Manifestations](Theme-Cardiac)

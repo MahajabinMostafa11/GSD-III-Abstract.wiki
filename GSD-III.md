@@ -4,7 +4,7 @@ title: "GSD III (glycogen storage disease III)"
 description: "The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291."
 up: "[[Home_GSD-III-Abstract]]"
 tags: [theme/genetics, theme/hepatic, theme/muscle, theme/cardiac, subtype/unspecified]
-lifecycle: seed
+lifecycle: active
 sources: ["MONDO:0009291"]
 updated: 2026-11-09
 ontology_id: MONDO:0009291
@@ -33,7 +33,17 @@ This section records, with attribution, the names the corpus actually uses for
 this disease. It is a record of usage, not a claim that the names are
 synonymous in every author's intent.
 
-*No records ingested into this section yet.*
+| Name as used | Record using it | Year |
+|---|---|---|
+| limit dextrinosis | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis), [Hug 1961](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) | 1959–1961 |
+| Cori's disease | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) | 1959 |
+| Type III / type III glycogenosis | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis), [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) | 1959–1961 |
+
+Two cautions on this era's vocabulary, both borne out by ingested records:
+**"generalized glycogenosis"** and **"the cardiac type"** in 1959–1961 usage
+mean [GSD II](GSD-II-Pompe-Disease), not GSD III; and the type numbers
+themselves were unstable, so a paper's "Type II" is its own, not necessarily
+the modern one. See [Glycogenosis classification](Glycogenosis-Classification).
 
 ## Subtypes
 
@@ -48,7 +58,15 @@ enzymatically, bound only to the parent disease term above.
 
 Substantive claims about this disease live on the concept, treatment and
 synthesis pages, each attributed to the paper it comes from. This page is the
-identity anchor and the hub of hubs.
+identity anchor and the hub of hubs. Current entry points:
+
+- [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — the enzyme
+  defect that defines the disease
+- [Glycogenosis classification](Glycogenosis-Classification) — how type III is
+  separated from the other glycogenoses
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
+- [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 
 ## See also
 
@@ -62,4 +80,7 @@ identity anchor and the hub of hubs.
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)
 - [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
+- [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease) ·
+  [GSD V (McArdle disease)](GSD-V-McArdle-Disease) · [GSD VI](GSD-VI) — the
+  differential diagnoses the corpus compares it with
 - [Home](Home_GSD-III-Abstract)

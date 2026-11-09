@@ -5,9 +5,147 @@ up: "[[Home_GSD-III-Abstract]]"
 
 # Index — GSD-III-Abstract
 
-Catalog of all wiki pages, organized by category.
+Catalog of every wiki page, organized by theme group and then by page type.
+Generated from page frontmatter on each ingest; the authoritative conventions
+are in [SCHEMA](SCHEMA_GSD-III-Abstract).
 
-## Overview
-- [Home](Home_GSD-III-Abstract) — Project summary and navigation
+A page appears under every theme group it is tagged with, so cross-cutting
+pages are listed more than once.
 
-<!-- Add pages here as the wiki grows -->
+## Navigation and schema
+
+- [Home](Home_GSD-III-Abstract) — human-facing entry point
+- [SCHEMA](SCHEMA_GSD-III-Abstract) — page types, evidence grading, epistemics
+- [Log](log_GSD-III-Abstract) — chronological record of wiki activity
+- [Edge-Types](Edge-Types) — typed-edge predicate vocabulary
+
+## Genetics and AGL
+
+- **[Theme — Genetics and AGL](Theme-Genetics-And-AGL)** — theme hub. Hub for the AGL gene, its variants, inheritance, genotype-phenotype relationships, and genetic testing in GSD III.
+
+### Concepts
+
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — The 1961 dispute over whether limit dextrinosis (type III) should be divided into subgroups, and on what enzymatic grounds.
+
+### Entities
+
+- [AGL gene](AGL-Gene) — The gene encoding the glycogen debranching enzyme; biallelic loss-of-function causes GSD III.
+- [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
+
+### Source summaries
+
+- [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
+
+## Enzyme and mechanisms
+
+- **[Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)** — theme hub. Hub for debranching enzyme structure and activities, glycogen structure, and the cellular and molecular mechanisms of GSD III.
+
+### Concepts
+
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III) — What the corpus reports about the structure of the glycogen that accumulates in GSD III, and about whether that structure is itself the defect.
+- [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase.
+- [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — The 1961 dispute over whether limit dextrinosis (type III) should be divided into subgroups, and on what enzymatic grounds.
+
+### Source summaries
+
+- [Di Sant'Agnese 1959 — Diseases of glycogen storage, with special reference to the cardiac type](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — Narrative review distinguishing the cardiac type of generalized glycogenosis from the other glycogen storage diseases, with a myocardial glycogen threshold and secondhand type III cardiac data.
+- [Hug 1961 — Degradation of glycogen in tissues from generalized glycogen storage disease](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates) — Tissue homogenates from generalized glycogenosis degraded their own glycogen completely, arguing against a structural or degradative-enzyme defect in that disease; a parallel limit-dextrinosis result is cut off in the record.
+- [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
+
+## Hepatic manifestations
+
+- **[Theme — Hepatic Manifestations](Theme-Hepatic)** — theme hub. Hub for hypoglycemia, hepatomegaly, liver fibrosis and cirrhosis, hepatic tumours, and liver-directed treatment in GSD III.
+
+### Entities
+
+- [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
+- [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
+- [GSD VI](GSD-VI) — Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled.
+
+## Cardiac manifestations
+
+- **[Theme — Cardiac Manifestations](Theme-Cardiac)** — theme hub. Hub for cardiomyopathy, arrhythmia, cardiac imaging and cardiac pathology in GSD III.
+
+### Concepts
+
+- [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III) — What the corpus reports about myocardial glycogen accumulation, cardiac structure and function, and cardiac pathology in GSD III.
+
+### Entities
+
+- [Endocardial fibroelastosis](Endocardial-Fibroelastosis) — Endocardial pathology reported at necropsy alongside myocardial glycogen storage in one corpus record.
+- [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature.
+- [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
+
+### Source summaries
+
+- [Di Sant'Agnese 1959 — Diseases of glycogen storage, with special reference to the cardiac type](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — Narrative review distinguishing the cardiac type of generalized glycogenosis from the other glycogen storage diseases, with a myocardial glycogen threshold and secondhand type III cardiac data.
+- [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
+
+## Muscle and neuromuscular
+
+- **[Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)** — theme hub. Hub for myopathy, exercise physiology, neuropathy and muscle pathology in GSD III.
+
+### Entities
+
+- [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
+- [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — Glycogen storage disease V, muscle phosphorylase deficiency, the main muscle-glycogenosis differential for GSD III myopathy.
+
+## Other systems
+
+- **[Theme — Other Systems](Theme-Other-Systems)** — theme hub. Hub for bone, dental, endocrine, reproductive, renal, gastrointestinal and other organ involvement in GSD III.
+
+## Diagnosis and biomarkers
+
+- **[Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)** — theme hub. Hub for enzymatic and functional testing, biomarkers, imaging and differential diagnosis of GSD III.
+
+### Concepts
+
+- [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase.
+- [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
+
+### Entities
+
+- [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
+- [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature.
+- [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — Glycogen storage disease V, muscle phosphorylase deficiency, the main muscle-glycogenosis differential for GSD III myopathy.
+- [GSD VI](GSD-VI) — Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled.
+
+### Source summaries
+
+- [Hug 1961 — Degradation of glycogen in tissues from generalized glycogen storage disease](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates) — Tissue homogenates from generalized glycogenosis degraded their own glycogen completely, arguing against a structural or degradative-enzyme defect in that disease; a parallel limit-dextrinosis result is cut off in the record.
+- [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
+
+## Treatment and management
+
+- **[Theme — Treatment and Management](Theme-Treatment-And-Management)** — theme hub. Hub for dietary, pharmacological, surgical and emerging treatment of GSD III, and for monitoring and supportive care.
+
+## Models
+
+- **[Theme — Models](Theme-Models)** — theme hub. Hub for animal, cell and other experimental models of debranching enzyme deficiency.
+
+## Epidemiology and natural history
+
+- **[Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)** — theme hub. Hub for prevalence, founder populations, natural history, long-term outcomes and registries in GSD III.
+
+### Source summaries
+
+- [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
+
+## Pages with no theme group
+
+None — every content page carries at least one theme group.
+
+## Flagged pages
+
+- `status/contested` (1): [Subdivision-Of-Limit-Dextrinosis](Subdivision-Of-Limit-Dextrinosis)
+- `status/needs-ontology` (1): [AGL-Gene](AGL-Gene)
+- `status/needs-review` (1): [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
+- `status/truncated-abstract` (1): [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates)
+
+## Counts
+
+- source-summary pages: **4** (one per ingested corpus record)
+- concept pages: 5
+- entity pages: 7
+- theme hubs: 10

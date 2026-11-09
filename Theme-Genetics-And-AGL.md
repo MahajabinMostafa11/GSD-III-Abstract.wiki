@@ -20,7 +20,18 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 
 ## Pages
 
-*No member pages yet.*
+### Concepts
+
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — The 1961 dispute over whether limit dextrinosis (type III) should be divided into subgroups, and on what enzymatic grounds.
+
+### Entities
+
+- [AGL gene](AGL-Gene) — The gene encoding the glycogen debranching enzyme; biallelic loss-of-function causes GSD III.
+- [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
+
+### Source summaries
+
+- [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
 
 ## See also
 

@@ -1,0 +1,53 @@
+---
+type: entity
+title: "GSD II (Pompe disease)"
+description: "Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature."
+up: "[[Theme-Diagnosis-And-Biomarkers]]"
+tags: [theme/cardiac, theme/diagnosis, subtype/other-disease]
+lifecycle: seed
+sources: ["MONDO:0009290"]
+updated: 2026-11-09
+ontology_id: MONDO:0009290
+ontology_label: glycogen storage disease II
+---
+
+# GSD II (Pompe disease)
+
+Glycogen storage disease type II, bound to `MONDO:0009290`. In the 1959–1961
+corpus literature this disease is usually called **generalized glycogenosis**
+or **the cardiac type** of glycogen storage disease, and it is the entity
+against which [GSD III](GSD-III) was first contrasted.
+
+## Ontology binding
+
+- `MONDO:0009290`, label "glycogen storage disease II", retrieved with
+  `scripts/kg/lookup-ontology-term.py` on 2026-11-09 and copied verbatim.
+
+## Why this page exists
+
+This is a comparison or context entity, not a subject of this wiki. It is kept
+so that records that mention it can link somewhere real, and so that findings
+about it are never silently carried over to [GSD III](GSD-III). Substantive
+claims live on the pages of the papers that made them.
+
+## Records mentioning it
+
+- [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — the
+  paper's main subject; argues the cardiac type is a distinct generalized
+  disease with normal glucose-6-phosphatase and normal glycogen structure.
+- [Hug 1961](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates) — studied
+  "generalized glycogen storage disease" tissue, recorded here as a candidate
+  identification only; the record does not use the modern name.
+- [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) —
+  type II's enzyme lesion called "obscure", with the defect inferred to be
+  present in all tissues.
+- [Wilson & Clark 1960](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — one
+  of two conflicting disease assignments carried by that record.
+
+## See also
+
+- [GSD III](GSD-III) · [Glycogenosis classification](Glycogenosis-Classification)
+- [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
+- [Endocardial fibroelastosis](Endocardial-Fibroelastosis)
+- [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
+  [Theme — Cardiac Manifestations](Theme-Cardiac)

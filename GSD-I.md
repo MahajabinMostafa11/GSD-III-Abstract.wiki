@@ -1,0 +1,49 @@
+---
+type: entity
+title: "GSD I"
+description: "Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential."
+up: "[[Theme-Diagnosis-And-Biomarkers]]"
+tags: [theme/hepatic, theme/diagnosis, subtype/other-disease]
+lifecycle: seed
+sources: ["MONDO:0002413"]
+updated: 2026-11-09
+ontology_id: MONDO:0002413
+ontology_label: glycogen storage disease I
+---
+
+# GSD I
+
+Glycogen storage disease type I, bound to `MONDO:0002413`: the hepatic
+glycogenosis caused by deficiency of glucose-6-phosphatase. It recurs
+throughout this wiki as the disease [GSD III](GSD-III) is most often compared
+with, in diagnosis, in biochemistry and in management.
+
+## Ontology binding
+
+- `MONDO:0002413`, label "glycogen storage disease I", retrieved with
+  `scripts/kg/lookup-ontology-term.py` on 2026-11-09 and copied verbatim.
+
+## Why this page exists
+
+This is a comparison or context entity, not a subject of this wiki. It is kept
+so that records that mention it can link somewhere real, and so that findings
+about it are never silently carried over to [GSD III](GSD-III). Substantive
+claims live on the pages of the papers that made them.
+
+## Records mentioning it
+
+- [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) —
+  type I assigned to glucose-6-phosphatase deficiency; also proposes that the
+  type I and type III loci are closely related, and that some group VI patients
+  with moderate glucose-6-phosphatase may have a mild type I.
+- [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — uses
+  normal glucose-6-phosphatase to separate the cardiac type from the hepatic
+  glycogenosis.
+
+## See also
+
+- [GSD III](GSD-III) · [Glycogenosis classification](Glycogenosis-Classification)
+- [GSD VI](GSD-VI) — the type whose boundary with type I is questioned
+- [AGL gene](AGL-Gene) — the proposed locus relationship is filed there
+- [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
+  [Theme — Hepatic Manifestations](Theme-Hepatic)

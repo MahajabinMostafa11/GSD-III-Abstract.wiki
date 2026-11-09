@@ -20,7 +20,9 @@ Incidence and prevalence estimates; founder populations and geographic clusters;
 
 ## Pages
 
-*No member pages yet.*
+### Source summaries
+
+- [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
 
 ## See also
 

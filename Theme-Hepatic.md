@@ -20,7 +20,11 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 
 ## Pages
 
-*No member pages yet.*
+### Entities
+
+- [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
+- [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
+- [GSD VI](GSD-VI) — Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled.
 
 ## See also
 
