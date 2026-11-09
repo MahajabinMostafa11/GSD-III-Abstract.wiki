@@ -386,6 +386,21 @@ causes of weakness, fatigue or cramps.
   III patients identified and their specific ammonia/lactate pattern are
   not stated.
 
+**C25.** 31P-NMR spectroscopy during exercise shows an undetectable
+phosphomonoester (Pm) peak in debrancher-deficiency (type III) and
+phosphorylase-deficiency (type V) myopathy, distinguishing both from
+phosphofructokinase/phosphoglycerate kinase deficiency (Pm larger than
+inorganic phosphate) and from normal muscle (Pm always smaller).
+- Subtype scope: unspecified — the number of type III patients within
+  the 16-patient series is not stated
+- Supported by: [Jehenson et al. 1987](Jehenson-1987-Phosphorus-NMR-Muscular-Enzyme-Deficiencies)
+- Contradicted or complicated by: none ingested; this criterion does not
+  by itself distinguish type III from type V, which shows the same
+  undetectable-Pm pattern
+- Evidence: C — a non-invasive NMR criterion in a well-defined
+  multi-deficiency series, but no individual type III patient count or
+  value is given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted
