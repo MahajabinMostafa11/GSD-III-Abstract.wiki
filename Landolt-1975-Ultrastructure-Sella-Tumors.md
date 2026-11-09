@@ -4,6 +4,7 @@ title: "Landolt 1975 — Ultrastructure of human sella tumors: correlations of c
 description: "Metadata-only: a 167-page monograph on pituitary (sella) tumor ultrastructure across acromegaly, Cushing syndrome, Graves disease and related endocrine conditions; glycogen storage disease type III appears as a single incidental MeSH heading among dozens of pituitary-pathology terms, with no other connection to this wiki's subject."
 up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, evidence/review, subtype/other-disease, status/needs-review, status/metadata-only]
+related: "[[Kalbitzer-1978-Special-Problems-Hypophyseal-Tumors]]"
 evidence: D
 lifecycle: active
 sources: ["PMID:173142"]
@@ -93,6 +94,9 @@ Not applicable to this wiki's subject.
   itself, per the minimum cross-referencing requirement, and the absence of
   further links is itself informative about this record's place in the
   corpus.
+- [Kalbitzer 1978](Kalbitzer-1978-Special-Problems-Hypophyseal-Tumors) — a
+  second pituitary-tumor record carrying GSD III as a single incidental
+  MeSH heading with no recoverable connection to this wiki's subject.
 - [GSD III](GSD-III) · [Theme — Other Systems](Theme-Other-Systems)
 
 ## Ontology terms

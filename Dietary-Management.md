@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/hepatic, intervention/diet, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496"]
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590"]
 updated: 2026-11-09
 ---
 
@@ -95,6 +95,19 @@ serve as an adjuvant in others.
   per-type breakdown, and the claim is secondary to a paper whose main
   subject is the surgery itself.
 
+**C6.** Intravenous glucose combined with oral cholestyramine, in a
+biopsy-confirmed generalized type III patient with elevated serum LDL/VLDL,
+was followed by a trend toward normalization of the lipoprotein spectrum
+alongside clinical improvement.
+- Subtype scope: unspecified
+- Supported by: [Leont'ev 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III)
+- Contradicted or complicated by: none ingested; no values are given, and
+  the simultaneity of improvement and normalization does not establish
+  which intervention (if either) was responsible
+- Evidence: C — the corpus's first named **drug** (rather than purely
+  dietary) treatment element in a confirmed type III patient, though one
+  case, no values, and no causal mechanism established.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
@@ -138,6 +151,8 @@ pooling with type I.
   of the varieties" and neither measures nor varieties named
 - [Porter 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia) — continuous
   night feeding as an alternative or adjuvant to portacaval shunt
+- [Leont'ev 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III) —
+  intravenous glucose plus cholestyramine in a confirmed type III patient
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — the
   fat-tolerance-guided proposal of C4
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)

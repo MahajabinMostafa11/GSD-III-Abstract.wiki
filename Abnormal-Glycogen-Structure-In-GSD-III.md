@@ -187,7 +187,7 @@ normal** glycogen, so storage does not imply a structural abnormality.
 - Contradicted or complicated by: none ingested
 - Evidence: D — single case; no structural method or data stated
 
-**C10.** Liver glycogen structure differs between confirmed type III
+**C12.** Liver glycogen structure differs between confirmed type III
 patients — the abnormality is not uniform across the disease.
 - Subtype scope: mixed-pooled — five patients as one group
 - Supported by: [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD)

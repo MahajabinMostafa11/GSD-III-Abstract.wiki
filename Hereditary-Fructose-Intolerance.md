@@ -48,6 +48,9 @@ claims live on the pages of the papers that made them.
 - [Baker & Winegrad 1970](Baker-1970-Fructose-16-Diphosphatase-Deficiency) — the
   mirror image: **normal** fructose-1-phosphate aldolase excluding this disease
   in a child where limit dextrinosis had been suspected.
+- [Gutton 1978](Gutton-1978-Reflections-Hereditary-Metabolic-Diseases) — named
+  alongside type III disease in a metadata-only child-psychiatry paper's
+  scope; no specific finding about either disease is recoverable.
 
 ## See also
 

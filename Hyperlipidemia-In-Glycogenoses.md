@@ -6,7 +6,7 @@ up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, theme/hepatic, subtype/unspecified]
 evidence: B
 lifecycle: active
-sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Glucose-6-Phosphatase deficiency and hyperlipaemia (Clinica Chimica Acta 30(3):775-778, 1970)", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)"]
+sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Glucose-6-Phosphatase deficiency and hyperlipaemia (Clinica Chimica Acta 30(3):775-778, 1970)", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "PMID:210590"]
 updated: 2026-11-09
 ontology_id: HP:0003077
 ontology_label: Hyperlipidemia
@@ -133,17 +133,37 @@ high-fat, low-carbohydrate diet.
 - Evidence: D — **explicitly labelled "Speculation" by the authors themselves.**
   No outcome of applying it is reported.
 
+**C9.** In one biopsy- and enzyme-confirmed patient with generalized type
+III disease, serum LDL and VLDL were elevated; treatment with intravenous
+glucose plus oral cholestyramine was followed by a trend toward
+normalization of the lipoprotein spectrum alongside clinical improvement.
+- Subtype scope: unspecified
+- Supported by: [Leont'ev 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III)
+  — amylo-1,6-glucosidase absent on liver and muscle biopsy, abnormal
+  glycogen also found in erythrocytes
+- Contradicted or complicated by: C5's finding that type III hepatic fatty
+  acid **synthesis** resembles controls — C9 does not resolve whether the
+  elevated LDL/VLDL seen here arises from synthesis, clearance, or diet,
+  since synthesis in this patient was not measured
+- Evidence: C — the corpus's **first blood lipid measurement in a
+  confirmed GSD III patient**, with a treatment response, but one patient,
+  no values given beyond "increased," and no causal mechanism established.
+
 ## Evidence by subtype
 
-**IIIa, IIIb, IIIc, IIId:** nothing ingested. Nor is there evidence for GSD III
-as a whole; neither record on this page concerns a confirmed GSD III patient.
+**IIIa, IIIb, IIIc, IIId:** nothing ingested. **Type III as a whole:** C9 is
+now the one confirmed-type-III lipid finding on this page; C1-C8 concern
+other, unclassified, or mixed-disease patients.
 
 ## Open questions and disputes
 
-- **Is hyperlipidemia a feature of GSD III?** The corpus still does not report
-  a blood lipid measurement in a confirmed GSD III patient. What it now reports
-  is that type III livers **synthesize** fatty acids at control rates (C5),
-  which points away from the type I picture rather than toward it.
+- **Is hyperlipidemia a feature of GSD III?** C9 now answers this with the
+  corpus's first confirmed-patient measurement: yes, in at least one case,
+  with elevated LDL/VLDL. This sits alongside C5's finding that type III
+  livers **synthesize** fatty acids at control rates — so if C9's elevation
+  is general, synthesis is probably not its source, and clearance or dietary
+  factors become the live explanations. No ingested record measures both in
+  the same patient.
 - **No values and no fractions.** "Hyperlipemia" is the only lipid term in the
   corpus so far; cholesterol, triglyceride and lipoprotein measurements are
   absent.
@@ -155,9 +175,8 @@ as a whole; neither record on this page concerns a confirmed GSD III patient.
   plasma and lipoprotein fractions in eight patients, and the record stops
   mid-sentence before the results. Whether those eight included type III
   patients is also unstated.
-- Several later records in this batch are titled for hyperlipidemia, serum
-  lipoproteins and triglyceride clearing in glycogen storage disease, and belong
-  on this page when ingested.
+- A later record in this batch is titled for hyperlipoproteinemia in
+  glycogenosis and belongs on this page when ingested.
 
 ## Related
 
@@ -169,5 +188,9 @@ as a whole; neither record on this page concerns a confirmed GSD III patient.
 - [Dietary management](Dietary-Management) — the fat-tolerance-guided dietary speculation of C8
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease)
 - [Glycogenosis classification](Glycogenosis-Classification)
+- [Leont'ev 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III) — the
+  first confirmed-type-III lipid measurement in the corpus
+- [Dietary management](Dietary-Management) — cholestyramine as a new
+  treatment element
 - [Theme — Other Systems](Theme-Other-Systems)
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

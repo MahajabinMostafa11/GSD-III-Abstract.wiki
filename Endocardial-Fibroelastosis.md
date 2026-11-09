@@ -5,7 +5,7 @@ description: "Endocardial pathology reported at necropsy alongside myocardial gl
 up: "[[Theme-Cardiac]]"
 tags: [theme/cardiac, system/cardiac, subtype/unspecified]
 lifecycle: seed
-sources: ["MONDO:0009169"]
+sources: ["MONDO:0009169", "PMID:149522"]
 updated: 2026-11-09
 ontology_id: MONDO:0009169
 ontology_label: endocardial fibroelastosis
@@ -45,6 +45,12 @@ claims live on the pages of the papers that made them.
   a **secondary** phenomenon and probably commoner than previously suspected.
   This is the strongest ingested evidence that the association belongs to type
   II rather than to GSD III.
+
+- [Gautier 1978](Gautier-1978-Myocardiopathies-Of-Glycogenosis) — in a
+  33-patient series, 3 of the (implied 24) early-onset **type II** patients
+  had endocardial fibroelastosis; none of the paper's 6 type III patients
+  are reported with it. A second, independent record attributing this
+  association to type II rather than type III.
 
 ## See also
 

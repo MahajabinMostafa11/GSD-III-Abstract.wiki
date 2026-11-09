@@ -83,6 +83,8 @@ Not stated in the abstract (none exists).
 
 ## Connections
 
+- [Leont'ev 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III) — a
+  fourth record from the same author circle, this one with a real abstract.
 - [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD) — the fullest
   record from this author circle, with which this record may or may not
   share patients.

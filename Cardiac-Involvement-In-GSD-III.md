@@ -6,7 +6,7 @@ up: "[[Theme-Cardiac]]"
 tags: [theme/cardiac, system/cardiac, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1136/hrt.34.8.862", "PMID:4262699", "WOS:A1972N219900019", "Gross cardiac involvement in glycogen storage disease type 3 (British Heart Journal 34(8):862, 1972)"]
+sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1136/hrt.34.8.862", "PMID:4262699", "WOS:A1972N219900019", "Gross cardiac involvement in glycogen storage disease type 3 (British Heart Journal 34(8):862, 1972)", "PMID:149522"]
 updated: 2026-11-09
 ontology_id: HP:0001638
 ontology_label: Cardiomyopathy
@@ -146,6 +146,24 @@ death the authors call only a possibility.
   diagnosed type III patient, though the record is truncated exactly where it
   was comparing glycogen deposition in skeletal muscle.
 
+**C10.** In a series of 6 type III patients, asystole and significant
+cardiomegaly were infrequent, but a hypertrophic cardiomyopathy, possibly
+obstructive, caused sudden death in infancy in 2 of the 6.
+- Subtype scope: unspecified
+- Supported by: [Gautier 1978](Gautier-1978-Myocardiopathies-Of-Glycogenosis)
+  — part of a 33-patient cardiac series (27 type II, 6 type III)
+- Contradicted or complicated by: C2's "no serious clinical cardiac
+  trouble" (Di Sant'Agnese 1959, two cases, secondhand) — C10 is a larger,
+  independent, quantified series reporting a specific and serious outcome
+  (sudden death at a 2/6 rate) despite the same low-cardiomegaly picture.
+  The two claims describe the same general impression (cardiac trouble is
+  not obvious or dominant in type III) while disagreeing sharply on whether
+  that impression is reassuring.
+- Evidence: C — a six-patient series, independently reported six years
+  after and corroborating C8/C9's single sudden-death case, though no
+  enzyme confirmation method, individual case detail, or hemodynamic value
+  is given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
@@ -167,12 +185,15 @@ to a subtype.
   `status/needs-review` rather than being reassigned.
 - Whether the "only at autopsy" position of C5 was ever tenable. C7 is a direct
   counter-example from the year after.
-- **A death is now on record, and partly explained.** C9 supplies the
-  narrative C8 could only gesture at: diagnosed in life, sudden death at home,
-  gross cardiac involvement at necropsy, cause of death only possibly cardiac.
-  Still unrecoverable: the cardiomegaly's type, any enzyme value, and the
-  comparison with skeletal muscle glycogen the record was making when it cuts
-  off.
+- **A death is now on record, and partly explained — and now corroborated
+  by an independent series.** C9 supplies the narrative C8 could only
+  gesture at: diagnosed in life, sudden death at home, gross cardiac
+  involvement at necropsy, cause of death only possibly cardiac. C10, six
+  years later and independent, reports the same outcome at a quantified
+  rate (2/6) and names a likely mechanism (hypertrophic, possibly
+  obstructive cardiomyopathy) that neither C8 nor C9 could supply. Still
+  unrecoverable: enzyme confirmation for C10's six patients, and the
+  skeletal-muscle comparison C9's record was making when it cuts off.
 - **Most of this page is not about GSD III.** Of seven claims, three come from
   records whose disease assignment is doubtful or wrong (C4, C5) or explicitly
   about type II (C6, C7), and the three that do concern type III (C1, C2, C3)
@@ -197,4 +218,6 @@ to a subtype.
   record in the corpus reports
 - [Myopathy in GSD III](Myopathy-In-GSD-III) — the comparison with skeletal
   muscle glycogen that C9's source was making when the text cuts off
+- [Gautier 1978](Gautier-1978-Myocardiopathies-Of-Glycogenosis) — the
+  6-patient series corroborating sudden death as a type III cardiac risk
 - [Theme — Cardiac Manifestations](Theme-Cardiac)
