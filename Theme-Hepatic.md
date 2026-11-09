@@ -1,0 +1,29 @@
+---
+type: theme
+title: "Theme — Hepatic Manifestations"
+description: "Hub for hypoglycemia, hepatomegaly, liver fibrosis and cirrhosis, hepatic tumours, and liver-directed treatment in GSD III."
+up: "[[Home_GSD-III-Abstract]]"
+hub: true
+tags: [theme/hepatic]
+lifecycle: seed
+sources: []
+updated: 2026-11-09
+---
+
+# Theme — Hepatic Manifestations
+
+Hub page for the liver in glycogen storage disease type III: fasting hypoglycemia, hepatomegaly, the natural history of hepatic fibrosis and cirrhosis, hepatic adenoma and carcinoma, and liver-directed interventions.
+
+## Scope
+
+Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, cirrhosis and end-stage liver disease; hepatic adenoma and hepatocellular carcinoma; portacaval shunt and liver transplantation; hepatic biochemistry including transaminases and lipids.
+
+## Pages
+
+*No member pages yet.*
+
+## See also
+
+- [Home](Home_GSD-III-Abstract) — project entry point
+- [Index](index_GSD-III-Abstract) — full page catalog
+- [SCHEMA](SCHEMA_GSD-III-Abstract) — theme group definitions
