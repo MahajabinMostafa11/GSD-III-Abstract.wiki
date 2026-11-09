@@ -89,6 +89,23 @@ previously been described.
   finding**, in two confirmed patients, though no enzyme values, lesion
   type (proximal/distal), or treatment outcome is given.
 
+**C6.** Exercise-induced hyperuricemia in type III, when it occurs,
+follows a shared mechanism with types V and VII: muscular exertion
+accelerates muscle purine nucleotide degradation (raising plasma
+ammonia, inosine and hypoxanthine), which subsequently feeds uric acid
+synthesis; rest reverses the biochemical changes. The mechanism is not
+universal within type III.
+- Subtype scope: unspecified
+- Supported by: [Kiyokawa et al. 1987](Kiyokawa-1987-Myogenic-Hyperuricemia-Types-III-V-VII)
+  — two type III patients studied; **one of the two did not have
+  hyperuricemia at all**
+- Contradicted or complicated by: the paper's own second type III
+  patient, who lacked hyperuricemia despite the same disease — recorded
+  as an explicit negative within the study itself, not resolved
+- Evidence: C — a mechanistic exercise/rest study with one explicit
+  positive and one explicit negative type III case; no numeric values
+  are given specifically for either type III patient.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C4's single, undescribed
