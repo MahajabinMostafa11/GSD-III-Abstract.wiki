@@ -127,7 +127,7 @@ unspecified prior reference.
 - [Burr 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition)
   — a plausible (not confirmed) candidate for the uncited reference [16].
 - [GSD III](GSD-III) · [Theme — Treatment and Management](Theme-Treatment-And-Management)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Hennion et al. 1989](Hennion-1989-Muscle-Enzymes-Hepatic-Glycogenoses-Diagnostic).
 
 ## Ontology terms
 

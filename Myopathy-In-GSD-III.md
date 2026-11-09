@@ -401,6 +401,22 @@ inorganic phosphate) and from normal muscle (Pm always smaller).
   multi-deficiency series, but no individual type III patient count or
   value is given.
 
+**C26.** Among hepatic glycogen storage diseases, serum creatine
+phosphokinase elevation is specific to type III (not seen in types I,
+VI or IX), likely reflecting muscle involvement; other muscle enzymes
+(ALT, aldolase, lactate dehydrogenase) are elevated non-specifically
+across all these types.
+- Subtype scope: unspecified — twelve type III patients within a
+  36-patient, four-group hepatic-glycogenosis series
+- Supported by: [Hennion et al. 1989](Hennion-1989-Muscle-Enzymes-Hepatic-Glycogenoses-Diagnostic)
+  — independently consistent with
+  [Moses et al. 1986](Moses-1986-Neuromuscular-Involvement-GSD-III)'s
+  finding of elevated CPK in all 16 of that series' type III patients
+- Contradicted or complicated by: none ingested
+- Evidence: C — a reasonably well-powered series (12 type III patients)
+  with a specific diagnostic finding, though no individual values, units
+  or exact fraction of type III patients affected is given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted

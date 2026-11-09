@@ -165,7 +165,7 @@ nearly all patients evaluated (15 of 16).
   smaller.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
-- Later papers in this wiki: [Phillip, Bashan & Moses 1987](Phillip-1987-Nutritional-Therapy-GSD-I-III), [Fernandes, Leonard, Moses, Odievre et al. 1988](Odievre-1988-Glycogen-Storage-Disease-Treatment-Recommendations).
+- Later papers in this wiki: [Phillip, Bashan & Moses 1987](Phillip-1987-Nutritional-Therapy-GSD-I-III), [Fernandes, Leonard, Moses, Odievre et al. 1988](Odievre-1988-Glycogen-Storage-Disease-Treatment-Recommendations), [Hennion et al. 1989](Hennion-1989-Muscle-Enzymes-Hepatic-Glycogenoses-Diagnostic).
 
 ## Ontology terms
 
