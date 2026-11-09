@@ -186,6 +186,23 @@ status.
   design, though the small type III subgroup (2 patients) is not
   broken out from the pooled result.
 
+**C13.** Continuous nocturnal intragastric feeding plus frequent daytime
+meals controls hypoglycemia in type III patients, but does **not**
+consistently improve serum lipids or transaminases, and does **not**
+improve myocardiopathy.
+- Subtype scope: mixed-pooled — four type III patients within a
+  seven-patient, two-type (I and III) series
+- Supported by: [de Parscau et al. 1986](DeParscau-1986-Nocturnal-Intragastric-Feeding-Type-I-III)
+  — treated 2 to 8.5 years; the three type I patients in the same series
+  did show normalized growth and improved lactate, lipids and urate on
+  the same regimen
+- Contradicted or complicated by: none ingested; this is the corpus's
+  first explicit report of this treatment's benefit being limited to
+  glycemic control in type III, against a broader metabolic response in
+  type I on the identical regimen
+- Evidence: C — four patients, no individual values, and myocardiopathy
+  assessment method not stated.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
