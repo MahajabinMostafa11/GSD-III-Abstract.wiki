@@ -6,7 +6,7 @@ up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, theme/diagnosis, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: contested
-sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "PMID:5317551", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "WOS:A1968A557100007", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)", "10.1159/000152128", "PMID:5243393", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)", "Studies in Glycogen Storage Disease Type III: Kinetics of Amylo-1, 6-Glucosidase in Human Erythrocytes (Scandinavian Journal of Clinical and Laboratory Investigation 27(3):269-272, 1971)", "10.3109/00365517109080218", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "10.1159/000152716", "PMID:1056894", "10.1186/BF03547929", "PMID:181976", "10.1002/pd.1970030104", "PMID:6221240", "10.1016/s0140-6736(83)92122-0", "PMID:6132305"]
+sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "PMID:5317551", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "WOS:A1968A557100007", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)", "10.1159/000152128", "PMID:5243393", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)", "Studies in Glycogen Storage Disease Type III: Kinetics of Amylo-1, 6-Glucosidase in Human Erythrocytes (Scandinavian Journal of Clinical and Laboratory Investigation 27(3):269-272, 1971)", "10.3109/00365517109080218", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "10.1159/000152716", "PMID:1056894", "10.1186/BF03547929", "PMID:181976", "10.1002/pd.1970030104", "PMID:6221240", "10.1016/s0140-6736(83)92122-0", "PMID:6132305", "PMID:6236913"]
 updated: 2026-11-09
 ---
 
@@ -239,6 +239,18 @@ in urine.
   but the title's finding is unambiguous; no values, sensitivity, or
   patient count are recoverable.
 
+**C14.** A simple erythrocyte-based amylo-1,6-glucosidase assay can
+detect heterozygous carriers of type III disease.
+- Subtype scope: unspecified
+- Supported by: [Shin 1984](Shin-1984-Simple-Assay-Heterozygotes-Erythrocytes)
+- Contradicted or complicated by: none ingested; a third, independent
+  carrier-detection route (after C12's fibroblast method and C13's
+  urinary tetrasaccharide method), and the most accessible — a blood
+  draw only
+- Evidence: C — metadata-only (a Letter with no published abstract);
+  the title's finding is unambiguous, but no values, sensitivity, or
+  patient count are recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.
@@ -354,5 +366,8 @@ in urine.
 - [Lundblad 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes) —
   a second, independent, non-invasive carrier marker (urinary
   tetrasaccharide)
+- [Shin 1984](Shin-1984-Simple-Assay-Heterozygotes-Erythrocytes) — a
+  third, erythrocyte-based carrier marker, the most accessible of the
+  three
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

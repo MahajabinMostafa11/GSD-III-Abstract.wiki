@@ -6,7 +6,7 @@ up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/hepatic, population/adult, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811", "10.1002/ana.410050504", "PMID:288318", "10.1111/j.1651-2227.1979.tb18448.x", "PMID:294125", "10.1007/BF00441207", "PMID:6749505", "PMID:6300490", "10.1136/jcp.36.4.431", "PMID:6572629", "10.1136/adc.59.7.657", "PMID:6589977"]
+sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811", "10.1002/ana.410050504", "PMID:288318", "10.1111/j.1651-2227.1979.tb18448.x", "PMID:294125", "10.1007/BF00441207", "PMID:6749505", "PMID:6300490", "10.1136/jcp.36.4.431", "PMID:6572629", "10.1136/adc.59.7.657", "PMID:6589977", "10.1111/j.1471-0528.1984.tb04790.x", "PMID:6372854"]
 updated: 2026-11-09
 ---
 
@@ -202,6 +202,18 @@ without catch-up unless intensively and promptly treated.
   cohort, with a genuinely favorable long-term finding, though no
   individual patient data or treatment detail is given.
 
+**C15.** A pregnancy in an adult type III patient was complicated by
+fetal distress and fetal growth retardation, managed with dietary
+carbohydrate and insulin therapy (including insulin coma therapy),
+with delivery by cesarean section.
+- Subtype scope: unspecified
+- Supported by: [Yedwab 1984](Yedwab-1984-Pregnancy-Amylo-16-Glucosidase-Deficiency)
+- Contradicted or complicated by: none ingested; a second corpus
+  pregnancy-complication record alongside
+  [Howell 1984](Howell-1984-Cardiac-Involvement-Endomyocardial-Biopsy)
+- Evidence: D — metadata-only, one patient; no treatment protocol or
+  neonatal outcome is recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -251,6 +263,8 @@ apply to any of them.
   — a fuller hormonal panel corroborating and extending Inui 1979
 - [Shimizu 1982](Shimizu-1982-Adult-Type-III-Liver-Cancer-Cirrhosis) —
   the corpus's first adult type III hepatic malignancy report
+- [Yedwab 1984](Yedwab-1984-Pregnancy-Amylo-16-Glucosidase-Deficiency)
+  — a second pregnancy-complication record
 - [Fellows 1983](Fellows-1983-Type-III-Liver-Disease-Adults-Atypical-Histology)
   — a second cirrhosis case and the oldest reported type III patient
 - [Dunger 1984](Dunger-1984-Patterns-Growth-Hepatic-Glycogenoses) — the

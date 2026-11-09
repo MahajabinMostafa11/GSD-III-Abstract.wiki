@@ -117,6 +117,9 @@ type I.
 
 ## Connections
 
+- [Yudkoff 1984](Yudkoff-1984-Glucose-Infusions-Glycine-Kinetics-Nitrogen-Metabolism)
+  — a stable-isotope-tracer study providing a rigorous mechanistic
+  confirmation of this paper's alanine/gluconeogenesis findings.
 - [Burr 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition)
   — this record supplies the **biochemical mechanism**
   (alanine/gluconeogenesis dysregulation) underlying that paper's

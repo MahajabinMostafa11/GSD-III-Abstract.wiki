@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/hepatic, intervention/diet, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590", "PMID:6813261", "WOS:A1982PG27800001", "10.1002/ana.410110417", "PMID:7049057", "PMID:6409953", "10.1016/0022-3913(83)90397-9", "PMID:6406667", "10.1016/s0022-3476(84)80075-x", "PMID:6438290"]
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590", "PMID:6813261", "WOS:A1982PG27800001", "10.1002/ana.410110417", "PMID:7049057", "PMID:6409953", "10.1016/0022-3913(83)90397-9", "PMID:6406667", "10.1016/s0022-3476(84)80075-x", "PMID:6438290", "PMID:6582249"]
 updated: 2026-11-09
 ---
 
@@ -169,6 +169,23 @@ growth-failure patients.
   (7 patients), with multiple quantified sub-outcomes, though no
   individual patient data or control group is given.
 
+**C12.** Inadequate glucose causes increased gluconeogenic
+consumption of amino acids (glycine), depleting amino acid pools and
+reducing whole-body protein synthesis; adequate glucose reverses this,
+raising protein synthesis, nitrogen flux, and amino acid nitrogen
+reutilization — a stable-isotope-tracer-confirmed mechanism for why
+glucose/protein-adequate feeding supports growth and muscle protein
+status.
+- Subtype scope: mixed-reported — 2 type III patients within a
+  6-patient, two-type series
+- Supported by: [Yudkoff 1984](Yudkoff-1984-Glucose-Infusions-Glycine-Kinetics-Nitrogen-Metabolism)
+- Contradicted or complicated by: none ingested; the most
+  mechanistically rigorous confirmation in the corpus of the rationale
+  behind C8/C9/C11's treatment findings
+- Evidence: B — stable-isotope tracer methodology, a well-controlled
+  design, though the small type III subgroup (2 patients) is not
+  broken out from the pooled result.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
@@ -221,6 +238,9 @@ pooling with type I.
   — high-protein nocturnal intragastric therapy reversing myopathy
 - [Slonim 1984](Slonim-1984-Myopathy-Growth-Failure-High-Protein-Enteral-Therapy)
   — a seven-patient confirmation with a cardiac outcome dimension
+- [Yudkoff 1984](Yudkoff-1984-Glucose-Infusions-Glycine-Kinetics-Nitrogen-Metabolism)
+  — the stable-isotope-tracer mechanism underlying these treatment
+  effects
 - [Janick 1983](Janick-1983-Diet-Growth-Children-GSD-I-III) — quantified
   body-composition shift (arm muscle area up, skinfold thickness down)
   from combined daytime/nocturnal feeding
