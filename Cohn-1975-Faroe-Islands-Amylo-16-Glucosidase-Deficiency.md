@@ -159,6 +159,10 @@ Faroe Islands is high.
   this study too.
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome) — a
   multi-generational family sample spanning childhood to adulthood.
+- [Schaub 1975](Schaub-1975-Incidence-GSD-German-Federal-Republic) — a sharp
+  population contrast: type III reported "extremely rare" in West Germany,
+  against "high" incidence here in the Faroe Islands. That record complicates
+  reading either incidence figure as general for the disease.
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort) — the other defined-population
   research programme in the corpus; this Faroese study is larger and better
   characterized by every available metric.

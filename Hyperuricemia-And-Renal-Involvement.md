@@ -6,7 +6,7 @@ up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, theme/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919"]
+sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "10.1007/BF00445157", "PMID:1057811"]
 updated: 2026-11-09
 ontology_id: HP:0002149
 ontology_label: Hyperuricemia
@@ -55,6 +55,14 @@ glucose-6-phosphatase deficiency.
 - Evidence: D — one patient, no urate value, and explicitly not a GSD III
   finding
 
+**C3.** 5 of 100 traced glycogenosis cases in West Germany were classified as
+glycogenosis with Fanconi syndrome.
+- Subtype scope: unspecified — not broken down by glycogenosis type
+- Supported by: [Schaub 1975](Schaub-1975-Incidence-GSD-German-Federal-Republic)
+- Contradicted or complicated by: none ingested
+- Evidence: D — a count within a national series; no clinical detail, and
+  not specifically attributed to type III.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. Nor is there any evidence for
@@ -86,6 +94,8 @@ unclassified glycogenosis.
   other metabolic derangement in the same patient
 - [GSD I](GSD-I) — the type both records point to
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
+- [Schaub 1975](Schaub-1975-Incidence-GSD-German-Federal-Republic) — the
+  Fanconi syndrome subgroup
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Theme — Other Systems](Theme-Other-Systems)
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

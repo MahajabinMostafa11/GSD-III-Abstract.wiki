@@ -6,7 +6,7 @@ up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/hepatic, population/adult, subtype/unspecified]
 evidence: C
 lifecycle: seed
-sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831"]
+sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811"]
 updated: 2026-11-09
 ---
 
@@ -123,6 +123,19 @@ believed to have type I from the late 1920s or early 1930s until 1964.
 - Evidence: D — metadata-only; an indexing fact, not a described case. No
   pregnancy outcome, complication or management detail is available.
 
+**C9.** Overall GSD incidence in West Germany is **1:113,000 live births**;
+within that, type I is commonest (30%), type II and VI each 20%, and type
+III is **extremely rare** — in explicit contrast to a comparable Belgian
+series (316 cases), which this was the one point of divergence from.
+- Subtype scope: mixed-reported across diseases
+- Supported by: [Schaub 1975](Schaub-1975-Incidence-GSD-German-Federal-Republic)
+  — 100 traced cases
+- Contradicted or complicated by: [Cohn 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency)
+  — type III incidence reported **high** in the Faroe Islands, the sharpest
+  population contrast in the corpus
+- Evidence: B — the corpus's first actual quantified incidence figure, though
+  type III's own rate is given only as "extremely rare", not as a percentage.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -166,7 +179,10 @@ apply to any of them.
   indexed for **Prognosis**, whose content the corpus does not carry
 - [Diabetes mellitus](Diabetes-Mellitus) — the pregnant patient of C8
 - [Cohn 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency) — a
-  multi-generational family sample spanning preschool to adult — where the same reviewer's
+  multi-generational family sample spanning preschool to adult, with type III
+  incidence reported **high**; contrast with C9
+- [Schaub 1975](Schaub-1975-Incidence-GSD-German-Federal-Republic) — the
+  corpus's first quantified GSD incidence figure — where the same reviewer's
   "milder" impression is recorded
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — what made the reclassification in C6 possible

@@ -6,7 +6,7 @@ up: "[[Theme-Models]]"
 tags: [theme/models, theme/diagnosis, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["10.1016/0006-291x(70)90576-0", "PMID:5270292"]
+sources: ["10.1016/0006-291x(70)90576-0", "PMID:5270292", "10.1001/archneur.1975.00490510048002", "PMID:809024"]
 updated: 2026-11-09
 ---
 
@@ -50,6 +50,21 @@ fibroblasts in type III glycogen storage disease.
 **There is no claim on this page about diagnostic performance**, in culture or
 otherwise, because the corpus contains no result.
 
+**C2.** Skin biopsy, taken to establish a cultured fibroblast line, can be
+examined ultrastructurally for diagnostic storage inclusions in lysosomal
+storage diseases, as a minimally invasive outpatient alternative to major
+surgical biopsy.
+- Subtype scope: other-disease — most of the 15 patients had diseases outside
+  this wiki's scope, and the one case labelled a glycogenosis is more likely
+  **type II** (lysosomal) than type III (cytosolic) by this wiki's own
+  reasoning, since the record's MeSH and abstract text disagree
+- Supported by: [Veath 1975](Veath-1975-Lysosomal-Storage-Skin-Biopsy-Ultrastructure)
+  — diagnostic inclusions found in all but 3 of 15 patients
+- Contradicted or complicated by: none ingested
+- Evidence: C — a real multi-disease series with a clear positive/negative
+  breakdown, but **not established as a GSD III result** given the internal
+  disease-identity contradiction in its own record.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.
@@ -81,6 +96,11 @@ record addresses it.**
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis) — the use
   this material makes possible
+- [Veath 1975](Veath-1975-Lysosomal-Storage-Skin-Biopsy-Ultrastructure) — the
+  outpatient skin-biopsy technique, with an unresolved disease-identity
+  question for its one glycogenosis case
+- [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the more biochemically
+  plausible identity of that case
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
   — the other accessible-tissue strand
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
