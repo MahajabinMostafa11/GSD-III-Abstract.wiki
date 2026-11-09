@@ -6,7 +6,7 @@ up: "[[Theme-Cardiac]]"
 tags: [theme/cardiac, system/cardiac, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1136/hrt.34.8.862", "PMID:4262699", "WOS:A1972N219900019", "Gross cardiac involvement in glycogen storage disease type 3 (British Heart Journal 34(8):862, 1972)", "PMID:149522", "PMID:158352", "10.1002/ana.410050504", "PMID:288318"]
+sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1136/hrt.34.8.862", "PMID:4262699", "WOS:A1972N219900019", "Gross cardiac involvement in glycogen storage disease type 3 (British Heart Journal 34(8):862, 1972)", "PMID:149522", "PMID:158352", "10.1002/ana.410050504", "PMID:288318", "10.1016/0002-9149(84)90551-4", "PMID:6584026"]
 updated: 2026-11-09
 ontology_id: HP:0001638
 ontology_label: Cardiomyopathy
@@ -164,6 +164,19 @@ obstructive, caused sudden death in infancy in 2 of the 6.
   enzyme confirmation method, individual case detail, or hemodynamic value
   is given.
 
+**C11.** Cardiac involvement in type III can be directly characterized,
+morphologically and biochemically, by endomyocardial biopsy, with
+debranching enzyme and phosphorylase assayed in myocardial tissue
+itself.
+- Subtype scope: unspecified
+- Supported by: [Howell 1984](Howell-1984-Cardiac-Involvement-Endomyocardial-Biopsy)
+  — an adult woman with heart failure and a pregnancy with
+  cardiovascular complications
+- Contradicted or complicated by: none ingested
+- Evidence: C — the corpus's first myocardial-tissue-level enzyme
+  confirmation for type III, though metadata-only, with no specific
+  value or histological finding recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
@@ -225,4 +238,7 @@ to a subtype.
 - [Olarte 1979](Olarte-1979-Debrancher-Deficiency-Neuromuscular-5-Adults) —
   congestive heart failure in 2 of 5 adults with debrancher-confirmed
   disease
+- [Howell 1984](Howell-1984-Cardiac-Involvement-Endomyocardial-Biopsy)
+  — endomyocardial biopsy confirmation, in an adult woman with a
+  complicated pregnancy
 - [Theme — Cardiac Manifestations](Theme-Cardiac)

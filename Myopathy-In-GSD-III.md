@@ -348,6 +348,9 @@ forbid. The observation is recorded; the inference is not made.
   muscle phenotype
 - [Takemura 1983](Takemura-1983-Adult-Onset-Type-III-Glycogenosis-Case)
   — a second adult-onset peripheral-nerve-involvement record
+- [Hübner 1984](Hubner-1984-Morphology-Metabolic-Myopathies) — a
+  general review corroborating vacuolar myopathy as a feature of
+  glycogen-metabolism myopathies including type III
 - [Pellissier 1979](Pellissier-1979-Type-III-Glycogenosis-Multicore-Structures)
   — the most detailed muscle histopathology in a confirmed type III
   patient in the corpus

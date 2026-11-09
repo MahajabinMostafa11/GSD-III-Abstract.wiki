@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/mechanisms, theme/genetics, theme/diagnosis, intervention/pharma, population/pediatric, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["10.1542/peds.38.1.111", "Enzyme induction in a case of glycogen storage disease (Pediatrics 38(1):111-121, 1966)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)", "WOS:A1969E044100002", "10.1016/0009-8981(76)90250-3", "PMID:1061645"]
+sources: ["10.1542/peds.38.1.111", "Enzyme induction in a case of glycogen storage disease (Pediatrics 38(1):111-121, 1966)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)", "WOS:A1969E044100002", "10.1016/0009-8981(76)90250-3", "PMID:1061645", "PMID:6320474", "WOS:A1984RY26600014"]
 updated: 2026-11-09
 ontology_id: NCIT:C901
 ontology_label: Triamcinolone
@@ -130,6 +130,20 @@ glucose-6-phosphatase in 1 of 5.
   secondary enzyme depression in type III, rather than "frequently" or a
   bare title assertion. Five patients only.
 
+**C7.** In one patient, combined decreased activity of
+amylo-1,6-glucosidase and glucose-6-phosphatase was found by both
+functional testing (galactose tolerance, two-stage glucagon) and
+direct liver/erythrocyte assay, with the glucose-6-phosphatase
+decrease attributed to a secondary effect of limit dextrin
+accumulation.
+- Subtype scope: unspecified
+- Supported by: [Hoek 1984](Hoek-1984-Glycogen-Storage-Disease-Type-III-Case-Report)
+- Contradicted or complicated by: none ingested; a further confirmed
+  instance of the secondary-enzyme-depression pattern this page
+  already tracks (C1, C6)
+- Evidence: C — one patient, confirmed by direct assay in two tissues,
+  though no activity values are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. One of the two records describes
@@ -197,6 +211,9 @@ subtype-specific. See
   right, which a depression of the same enzyme in type III must be kept apart from
 - [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD) — the first
   quantified fraction (2 of 5, 1 of 5) for secondary enzyme decline in type III
+- [Hoek 1984](Hoek-1984-Glycogen-Storage-Disease-Type-III-Case-Report)
+  — a further confirmed case of secondary glucose-6-phosphatase
+  decline attributed to limit dextrin accumulation
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin),
   [Glucagon as treatment](Glucagon-As-Treatment),
   [Triiodothyronine](Triiodothyronine) — the agents given with therapeutic

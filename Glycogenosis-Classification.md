@@ -404,5 +404,7 @@ subtype distinction and treat type III as one group.
   structural-glycogen-abnormality grounds
 - [Greene 1982](Greene-1982-Glycogen-Storage-Disease-Review) — a further
   broad review, metadata-only
+- [Hübner 1984](Hubner-1984-Morphology-Metabolic-Myopathies) — a
+  German review of metabolic myopathy morphology
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
