@@ -124,6 +124,19 @@ was added**.
   [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - Evidence: D — a negative finding, no method stated
 
+**C8.** At least some type III mutations produce a true null allele: no
+cross-reacting material was found on immunoprecipitation of a type III
+patient's liver, meaning the enzyme protein itself is absent, not merely
+catalytically inactive.
+- Subtype scope: unspecified
+- Supported by: [Besley 1983](Besley-1983-Amylo-16-Glucosidase-Cultured-Cells-Prenatal)
+  — immunoprecipitation of control liver/muscle extracts identified the
+  enzyme at 164,000 molecular weight; the patient's liver showed none
+- Contradicted or complicated by: none ingested
+- Evidence: B — a direct protein-level (not merely activity-level) result
+  in one patient; whether this generalizes to all type III mutations, or
+  only some, is untested.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above treat type III
@@ -179,6 +192,7 @@ here may be read as subtype-specific.
 ## Related
 
 - [GSD III](GSD-III)
+- [Besley 1983](Besley-1983-Amylo-16-Glucosidase-Cultured-Cells-Prenatal)
 - [AGL gene](AGL-Gene)
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)

@@ -117,6 +117,10 @@ record addresses it.**
 - **Does the lysosomal backup pathway operate in vivo, in liver or muscle?**
   [Brown 1978](Brown-1978-Lysosomal-Glycogen-Catabolism-Fibroblasts) answers
   this only for fibroblasts in culture, not yet for muscle.
+- **Does a fibroblast value reflect liver activity? Now answered, for one
+  family.** [Besley 1983](Besley-1983-Amylo-16-Glucosidase-Cultured-Cells-Prenatal)
+  shows parallel expression of the deficiency in liver and cultured skin
+  fibroblasts from the same patient.
 
 ## Related
 
@@ -143,5 +147,8 @@ record addresses it.**
   — the first muscle-culture result for type III disease in the corpus
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — the developmental
   phosphorylase-isoenzyme contrast Miranda 1981 draws on
+- [Besley 1983](Besley-1983-Amylo-16-Glucosidase-Cultured-Cells-Prenatal)
+  — liver-fibroblast concordance, clean carrier detection, and a
+  successful prenatal diagnosis, all in one family
 - [Theme — Models](Theme-Models)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

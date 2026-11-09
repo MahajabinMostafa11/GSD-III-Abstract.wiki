@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/genetics, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: active
-sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1172/JCI105826", "PMID:5240360", "10.1159/000152128", "PMID:5243393", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "Studies in Glycogen Storage Disease Type III: Kinetics of Amylo-1, 6-Glucosidase in Human Erythrocytes (Scandinavian Journal of Clinical and Laboratory Investigation 27(3):269-272, 1971)"]
+sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1172/JCI105826", "PMID:5240360", "10.1159/000152128", "PMID:5243393", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "Studies in Glycogen Storage Disease Type III: Kinetics of Amylo-1, 6-Glucosidase in Human Erythrocytes (Scandinavian Journal of Clinical and Laboratory Investigation 27(3):269-272, 1971)", "10.1136/jcp.36.4.431", "PMID:6572629"]
 updated: 2026-11-09
 ---
 
@@ -248,6 +248,19 @@ with limit dextrinosis.
   batch, with **no value, reference range or patient count**, and with one
   record against it.
 
+**C18.** Electron microscopy of peripheral blood leukocytes to
+demonstrate excess glycogen is a quick and useful diagnostic aid for
+type III disease.
+- Subtype scope: unspecified
+- Supported by: [Fellows 1983](Fellows-1983-Type-III-Liver-Disease-Adults-Atypical-Histology)
+  — two adult cases
+- Contradicted or complicated by: none ingested; this is a structural
+  (excess glycogen visible by EM) rather than an enzyme-activity method,
+  distinct from every other claim on this page
+- Evidence: C — two patients, a stated practical advantage ("quick and
+  useful"), but no sensitivity/specificity data or comparison against
+  enzyme assay.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -328,6 +341,9 @@ tissue.
 - [Miyaji 1980](Miyaji-1980-Erythrocyte-Glycogen-Determination-Method) — a
   metadata-only methods paper for erythrocyte glycogen (rather than
   enzyme) measurement, with no application result recoverable.
+- [Fellows 1983](Fellows-1983-Type-III-Liver-Disease-Adults-Atypical-Histology)
+  — electron microscopy of leukocytes for excess glycogen, a structural
+  rather than enzymatic diagnostic aid
 
 ## Related
 

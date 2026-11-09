@@ -1,12 +1,12 @@
 ---
 type: concept
 title: "Prenatal and newborn diagnosis"
-description: "Detecting a glycogenosis before it is clinically manifest: cord blood, placenta, and the tissues proposed for presymptomatic and prenatal testing."
+description: "Detecting a glycogenosis before it is clinically manifest: cord blood, placenta, and cultured amniotic fluid cells, including the corpus's first successful prenatal diagnosis for GSD III."
 up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, theme/diagnosis, population/pediatric, subtype/unspecified]
-evidence: D
-lifecycle: seed
-sources: ["Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1016/0006-291x(70)90576-0", "PMID:5270292"]
+evidence: C
+lifecycle: active
+sources: ["Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1016/0006-291x(70)90576-0", "PMID:5270292", "10.1002/pd.1970030104", "PMID:6221240"]
 updated: 2026-11-09
 ---
 
@@ -55,6 +55,21 @@ cultured cells and amniotic fluid.
   available.** This claim records that the approach was being directed at type
   III; it asserts nothing about whether it worked.
 
+**C3.** Prenatal diagnosis for GSD III via cultured amniotic fluid cells
+works: normal amylo-1,6-glucosidase activity in amniotic fluid cells from
+a subsequent pregnancy correctly predicted an unaffected outcome, before
+the 20th week of gestation, in a family with one previously affected
+child.
+- Subtype scope: unspecified
+- Supported by: [Besley 1983](Besley-1983-Amylo-16-Glucosidase-Cultured-Cells-Prenatal)
+  — amniotic fluid cell activity matched control fibroblast activity,
+  and the same patient's affected sibling showed under 10% of control
+  in cultured skin fibroblasts
+- Contradicted or complicated by: none ingested
+- Evidence: B — the corpus's **first successful prenatal diagnosis
+  result** for GSD III, closing the open question C2 could only pose.
+  One family, one pregnancy; not yet a validated test across a cohort.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. For GSD III as a whole, the
@@ -66,10 +81,9 @@ at all. See [Cultured cell systems](Cultured-Cell-Systems).
 
 ## Open questions and disputes
 
-- **Does any of it work for GSD III?** Unknown from the corpus. Both routes —
-  cord and placenta (C1, type II) and cultured fibroblasts with amniotic fluid
-  (C2, type III) — are on record as approaches, and **neither record reports a
-  result.**
+- **Does any of it work for GSD III?** C3 now answers yes, for the
+  cultured-amniotic-fluid-cell route: one successful prediction, in one
+  family. C1 (cord and placenta, type II) still reports no result.
 - **Why culture matters here.** A fibroblast line can be grown from a very
   small sample, which is what makes amniocentesis material usable; blood cannot
   be multiplied that way. That is the practical reason the 1970 record is on
@@ -95,5 +109,7 @@ at all. See [Cultured cell systems](Cultured-Cell-Systems).
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the disease of the one
   record here
+- [Besley 1983](Besley-1983-Amylo-16-Glucosidase-Cultured-Cells-Prenatal)
+  — the corpus's first successful prenatal diagnosis result for GSD III
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

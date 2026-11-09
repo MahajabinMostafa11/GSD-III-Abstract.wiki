@@ -211,6 +211,22 @@ enzyme assay may permit heterozygote identification.
 - Evidence: D — explicitly "preliminary," no values, no sample size, and in
   a different species from every other claim on this page.
 
+**C12.** Cultured skin fibroblasts cleanly separate homozygotes,
+heterozygotes and normal activity: in one affected family, mutant
+homozygous cells showed under 10% of control amylo-1,6-glucosidase
+activity, while both parents' (heterozygous) cells showed 40-60% of
+control.
+- Subtype scope: unspecified
+- Supported by: [Besley 1983](Besley-1983-Amylo-16-Glucosidase-Cultured-Cells-Prenatal)
+- Contradicted or complicated by: the long-running leukocyte-based
+  dispute (C5-C10) found inconsistent or negative carrier-detection
+  results; this record, using **fibroblasts** rather than leukocytes,
+  achieves a clean separation, suggesting tissue choice — not carrier
+  detection in principle — may explain the earlier disputes
+- Evidence: B — the cleanest, best-separated carrier-detection signal in
+  the corpus, in one family; whether it generalizes across families and
+  mutations is untested here.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.
