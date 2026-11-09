@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/hepatic, intervention/diet, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)"]
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688"]
 updated: 2026-11-09
 ---
 
@@ -63,6 +63,17 @@ portacaval shunt, in type I disease.
   that record is the surgery. It is included here because it is the corpus's
   only other statement connecting diet to outcome, and because "on a regular
   diet" implies a special diet was the alternative.
+
+**C3.** Dietary treatment ("Diet Therapy") was part of a 1972 paper on type 3
+glycogen storage disease, indexed alongside the aetiology, pathology and
+therapy of hypoglycaemia.
+- Subtype scope: unspecified
+- Supported by: [Chibisov 1972](Chibisov-1972-Significance-Of-Type-3-GSD)
+- Contradicted or complicated by: none ingested
+- Evidence: D — **metadata-only.** The record has no abstract, so what diet was
+  given and with what effect is unknown. This is the corpus's **first human**
+  GSD III record indexed for dietary treatment; the only earlier mention was
+  secondhand, in a veterinary paper's literature review (C1).
 
 ## Evidence by subtype
 

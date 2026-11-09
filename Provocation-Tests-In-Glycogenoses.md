@@ -320,6 +320,11 @@ not have a debrancher defect at all.
   an adult type III patient and an adult type I patient — and **not one result
   appears in the abstract**. The corpus keeps showing these tests being used
   and keeps withholding what they showed.
+- **A reciprocal result adds to the record.**
+  [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis)
+  reports an oral tolerance test in debranching enzyme deficiency in which
+  blood glucose and ketone bodies moved in **opposite directions** — the first
+  ingested test to track two analytes reciprocally, rather than one.
 - **Six provocations, no protocols.** Glucagon, epinephrine/adrenalin,
   galactose, **ischaemic exercise**, **oral fructose** and **glycerol** all
   appear in the corpus as tests,

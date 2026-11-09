@@ -6,7 +6,7 @@ up: "[[Theme-Hepatic]]"
 tags: [theme/hepatic, system/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.2337/diab.17.1.13", "WOS:A1969E044100002", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Fasting hypoglycaemia and metabolic acidosis associated with deficiency of hepatic fructose-1, 6-diphosphatase activity (The Lancet 296(7662):13-16, 1970)", "High liver glycogen in hereditary fructose intolerance (Gut 12(11):929-932, 1971)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)"]
+sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.2337/diab.17.1.13", "WOS:A1969E044100002", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Fasting hypoglycaemia and metabolic acidosis associated with deficiency of hepatic fructose-1, 6-diphosphatase activity (The Lancet 296(7662):13-16, 1970)", "High liver glycogen in hereditary fructose intolerance (Gut 12(11):929-932, 1971)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "HEPATIC GLYCOGENOSES WITHOUT KNOWN ENZYME DEFICIENCY WITH CLINICAL AND LABORATORY SIGNS OF TYPE-1 CORI DISEASE (Semaine des Hopitaux 48(26):507, 1972)", "PMID:4502688", "Ketosis in hepatic glycogenosis (Archives of Disease in Childhood 47(251):41-46, 1972)"]
 updated: 2026-11-09
 ontology_id: HP:0002240
 ontology_label: Hepatomegaly
@@ -230,6 +230,43 @@ storage disease on clinical grounds.
   three distinct non-glycogenosis causes of this hepatic picture in the
   corpus.**
 
+**C16.** A second hepatic glycogenosis case with the clinical picture of a
+known type and **no identifiable enzyme deficiency** is on record, eight years
+after the first.
+- Subtype scope: other-disease
+- Supported by: [Badoual 1972](Badoual-1972-Hepatic-Glycogenoses-Without-Known-Enzyme-Deficiency)
+- Contradicted or complicated by: none ingested
+- Evidence: D — metadata-only; see C13 for the first such case.
+
+**C17.** Fasting ketosis occurs in debranching enzyme deficiency and, in young
+children, in phosphorylase system deficiency, but **never** in
+glucose-6-phosphatase deficiency.
+- Subtype scope: mixed-pooled — 41 patients across the three enzyme-defined
+  groups, not individually reported
+- Supported by: [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis)
+  — the largest hepatic glycogenosis sample in the corpus, against 22 controls
+- Contradicted or complicated by: none ingested
+- Evidence: C — the clearest quantified-sample (if not quantified-value)
+  statement in the corpus distinguishing type III from type I biochemically.
+  Group sizes within the 41 are not given.
+
+**C18.** In debranching enzyme deficiency, blood glucose and ketone bodies move
+in **opposite directions** during an oral tolerance test.
+- Subtype scope: unspecified
+- Supported by: [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis)
+  — at least one patient, tested repeatedly per the parsed fragment
+- Contradicted or complicated by: none ingested
+- Evidence: C — a specific, mechanistically sensible result; one or a few
+  patients, no values given.
+
+**C19.** Ketosis in glucose-6-phosphatase deficiency is biochemically
+improbable.
+- Subtype scope: other-disease
+- Supported by: [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis)
+- Contradicted or complicated by: none ingested
+- Evidence: D — a reasoned argument offered to explain C17's "never", not an
+  independent measurement.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
@@ -310,6 +347,8 @@ applied.
 - [Diabetes mellitus](Diabetes-Mellitus) — the glycogenosis mimic of C11
 - [Portacaval shunt](Portacaval-Shunt) — the surgical response to the severe end
   of the hepatic glycogenosis presentation
+- [Dietary management](Dietary-Management) — Chibisov 1972's indexing of Diet
+  Therapy, the corpus's first in a human type III record
 - [Fructose-1,6-bisphosphatase deficiency](Fructose-16-Bisphosphatase-Deficiency) — the sharpest differential in the corpus
 - [Hülsmann 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia) — hepatic
   fatty acid synthesis measured in type III livers, and found at control rates

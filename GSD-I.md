@@ -100,6 +100,9 @@ claims live on the pages of the papers that made them.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Portacaval shunt](Portacaval-Shunt)
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
+- [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis) —
+  fasting ketosis **never** observed in this group, among 41 hepatic
+  glycogenosis patients and 22 controls, with a biochemical argument for why
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance)
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)

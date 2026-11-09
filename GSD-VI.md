@@ -57,6 +57,9 @@ claims live on the pages of the papers that made them.
   the "sex-linked dominant" label used there; and glucose-6-phosphate
   dehydrogenase significantly increased in two female children with Hers'
   glycogenosis, "possibly VIb".
+- [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis) —
+  fasting ketosis present in **young children** with phosphorylase system
+  deficiency, as the candidate for this disease
 - [Larner 1969](Larner-1969-Liver-Phosphorylase-Depression-Type-3) — liver
   phosphorylase reported **depressed in type III**, which must be kept apart
   from phosphorylase deficiency as a disease in its own right

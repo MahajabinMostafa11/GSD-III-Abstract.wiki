@@ -6,7 +6,7 @@ up: "[[Theme-Cardiac]]"
 tags: [theme/cardiac, system/cardiac, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)"]
+sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1136/hrt.34.8.862", "PMID:4262699", "WOS:A1972N219900019"]
 updated: 2026-11-09
 ontology_id: HP:0001638
 ontology_label: Cardiomyopathy
@@ -122,6 +122,17 @@ diagnosed during life, not only at autopsy.
   offers one truncated sentence with no data.
 - Evidence: C — a single case, but a specific and checkable one
 
+**C8.** Gross cardiac involvement occurred in glycogen storage disease type
+III, ending in sudden death and established at autopsy.
+- Subtype scope: unspecified
+- Supported by: [Brooks 1972](Brooks-1972-Gross-Cardiac-Involvement-GSD-III) —
+  titled plainly for this finding; MeSH confirms Cardiomegaly, Death Sudden,
+  Autopsy, Electrocardiography and Myocardium pathology
+- Contradicted or complicated by: none ingested
+- Evidence: D — **metadata-only.** No value, mechanism or enzyme result is
+  recoverable. It is nonetheless the **strongest unhedged title-level cardiac
+  claim for GSD III in the corpus**, and the first ingested record of a death.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
@@ -143,6 +154,9 @@ to a subtype.
   `status/needs-review` rather than being reassigned.
 - Whether the "only at autopsy" position of C5 was ever tenable. C7 is a direct
   counter-example from the year after.
+- **A death is now on record, with almost nothing behind it.** C8 is a title
+  and five MeSH terms. Whether the cardiomegaly was hypertrophic, dilated, or
+  something else, and what enzyme result underlay it, is unrecoverable.
 - **Most of this page is not about GSD III.** Of seven claims, three come from
   records whose disease assignment is doubtful or wrong (C4, C5) or explicitly
   about type II (C6, C7), and the three that do concern type III (C1, C2, C3)
