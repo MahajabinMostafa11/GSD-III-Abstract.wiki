@@ -24,6 +24,8 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase.
 - [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
+- [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — Attempts in the corpus to identify carriers of the debranching enzyme defect, and the markers proposed for it.
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) — Functional tests — glucagon, epinephrine and related challenges — used in the corpus to probe glycogenolysis and to distinguish the glycogen storage diseases.
 
 ### Entities
 
@@ -36,6 +38,10 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 
 - [Hug 1961 — Degradation of glycogen in tissues from generalized glycogen storage disease](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates) — Tissue homogenates from generalized glycogenosis degraded their own glycogen completely, arguing against a structural or degradative-enzyme defect in that disease; a parallel limit-dextrinosis result is cut off in the record.
 - [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
+- [Manners & Wright 1961 — A case of limit dextrinosis](Manners-1961-Case-Of-Limit-Dextrinosis) — Metadata-only record of a 1961 Biochemical Journal item reporting a case of limit dextrinosis; no abstract exists in any field.
+- [Pena 1961 — A case of limit dextrinosis: functional and enzymatic diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) — Metadata-only Spanish case report of limit dextrinosis with lack of amylo-1,6-glucosidase, indexed for functional and enzymatic diagnosis and for glucagon therapy.
+- [Andersen, Metcalf & Di Sant'Agnese 1962 — Muscle glycogen storage disease with unusual features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) — Single case of muscle glycogenosis in a 2.5-year-old with normal amylo-1,6-glucosidase and structurally normal glycogen, proposed as a possible fourth muscle glycogenosis; GSD III was excluded in this patient.
+- [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
 
 ## See also
 

@@ -26,6 +26,10 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 - [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
 - [GSD VI](GSD-VI) — Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled.
 
+### Source summaries
+
+- [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
+
 ## See also
 
 - [Home](Home_GSD-III-Abstract) — project entry point

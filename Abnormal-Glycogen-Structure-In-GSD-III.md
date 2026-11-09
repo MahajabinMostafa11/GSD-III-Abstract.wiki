@@ -6,7 +6,7 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)"]
+sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)"]
 updated: 2026-11-09
 ---
 
@@ -65,6 +65,13 @@ divide limit dextrinosis into subgroups.
   [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - Evidence: D — an argument from a negative finding, with no method stated
 
+**C4.** Massive muscle glycogen accumulation can occur with **structurally
+normal** glycogen, so storage does not imply a structural abnormality.
+- Subtype scope: other-disease — the patient's debranching enzyme was normal
+- Supported by: [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features)
+- Contradicted or complicated by: none ingested
+- Evidence: D — single case; no structural method or data stated
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record above distinguishes a
@@ -80,7 +87,14 @@ subtype.
   Noted in the batch log.
 - C1 and C2 are not in conflict — they concern different diseases — and must
   not be combined into a general statement that stored glycogen is or is not
-  structurally abnormal across the glycogenoses.
+  structurally abnormal across the glycogenoses. C4 is a third disease again.
+- One record contains an **internal inconsistency** about glycogen structure:
+  [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) reports
+  structurally normal glycogen in its own patient, while a truncated snippet in
+  the same record describes glycogen with "short outer chains as in limit
+  dextrinosis" and an inferred amylo-1,6-glucosidase defect — most likely a
+  cited case rather than its own. Unresolvable at abstract depth; recorded on
+  that page.
 
 ## Related
 
@@ -89,4 +103,5 @@ subtype.
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
+- [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

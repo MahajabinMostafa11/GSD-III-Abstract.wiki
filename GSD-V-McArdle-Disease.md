@@ -34,9 +34,13 @@ claims live on the pages of the papers that made them.
 - [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) —
   type V assigned to a lack of muscle phosphorylase, one of three types with a
   "definite and specific" enzyme lesion determined.
+- [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) — a
+  severe infantile-onset form of McArdle's disease could not be excluded in a
+  case of muscle glycogenosis, because phosphorylase was not assayed.
 
 ## See also
 
 - [GSD III](GSD-III) · [Glycogenosis classification](Glycogenosis-Classification)
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

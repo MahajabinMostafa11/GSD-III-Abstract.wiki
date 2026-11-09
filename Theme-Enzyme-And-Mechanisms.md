@@ -32,6 +32,7 @@ Amylo-1,6-glucosidase and 4-alpha-glucanotransferase activities; limit dextrin a
 - [Di Sant'Agnese 1959 — Diseases of glycogen storage, with special reference to the cardiac type](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — Narrative review distinguishing the cardiac type of generalized glycogenosis from the other glycogen storage diseases, with a myocardial glycogen threshold and secondhand type III cardiac data.
 - [Hug 1961 — Degradation of glycogen in tissues from generalized glycogen storage disease](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates) — Tissue homogenates from generalized glycogenosis degraded their own glycogen completely, arguing against a structural or degradative-enzyme defect in that disease; a parallel limit-dextrinosis result is cut off in the record.
 - [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
+- [Manners & Wright 1961 — A case of limit dextrinosis](Manners-1961-Case-Of-Limit-Dextrinosis) — Metadata-only record of a 1961 Biochemical Journal item reporting a case of limit dextrinosis; no abstract exists in any field.
 
 ## See also
 

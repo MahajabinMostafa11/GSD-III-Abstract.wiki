@@ -39,11 +39,17 @@ claims live on the pages of the papers that made them.
 - [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — uses
   normal glucose-6-phosphatase to separate the cardiac type from the hepatic
   glycogenosis.
+- [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — a male
+  sibling with marked hepatic glucose-6-phosphatase deficiency and no muscle
+  glycogen abnormality, whose sister had a debranching enzyme deficiency; he
+  showed the clearer benefit from long-term Halotestin.
 
 ## See also
 
 - [GSD III](GSD-III) · [Glycogenosis classification](Glycogenosis-Classification)
 - [GSD VI](GSD-VI) — the type whose boundary with type I is questioned
 - [AGL gene](AGL-Gene) — the proposed locus relationship is filed there
+- [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin)
+- [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
   [Theme — Hepatic Manifestations](Theme-Hepatic)

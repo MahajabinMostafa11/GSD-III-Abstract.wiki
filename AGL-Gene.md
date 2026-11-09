@@ -55,5 +55,6 @@ genetic claim about this gene, not because it is established:
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
+- [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [GSD I](GSD-I) — the other locus in the proposed relationship above
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

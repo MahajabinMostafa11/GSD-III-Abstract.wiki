@@ -20,7 +20,14 @@ Frequent feeding, cornstarch and nocturnal feeding regimens; high-protein and ke
 
 ## Pages
 
-*No member pages yet.*
+### Treatments
+
+- [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin) — A synthetic androgen reported in 1962 to produce long-term clinical benefit in two siblings with glycogen storage disease.
+
+### Source summaries
+
+- [Pena 1961 — A case of limit dextrinosis: functional and enzymatic diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) — Metadata-only Spanish case report of limit dextrinosis with lack of amylo-1,6-glucosidase, indexed for functional and enzymatic diagnosis and for glucagon therapy.
+- [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
 
 ## See also
 

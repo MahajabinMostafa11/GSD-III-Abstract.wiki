@@ -40,6 +40,11 @@ the presumed involvement of a trans-α-glucosylase.
   [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases).
   Their own publication is not yet ingested; the proposal is recorded here at
   one remove, including the word "presumed", which is the reporting source's.
+  [Manners & Wright 1961](Manners-1961-Case-Of-Limit-Dextrinosis) is a corpus
+  record by the same two authors, in the same year, on limit dextrinosis — but
+  it carries **no abstract**, so whether it is the publication containing this
+  proposal cannot be determined. It is listed as an unresolved identification,
+  and contributes no evidence.
 - Contradicted or complicated by:
   [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) —
   found no evidence of the action of such an enzyme in glycogen degradation,
@@ -62,8 +67,11 @@ appear in the records on this page, and the 1961 subgroups are not them.
 ## Open questions and disputes
 
 - **The dispute is live and one-sided in this wiki.** The Manners and Wright
-  paper proposing the three subgroups has not been ingested. Until it is, C1
-  rests entirely on its opponent's summary. Flagged in the batch log.
+  paper proposing the three subgroups has not been identified in the corpus.
+  The one Manners & Wright record ingested,
+  [Manners & Wright 1961](Manners-1961-Case-Of-Limit-Dextrinosis), is
+  metadata-only, so C1 rests entirely on its opponent's summary. Flagged in
+  the batch log.
 - A failure to demonstrate an enzyme's action does not by itself establish
   that the enzyme plays no role, and C2's step from the negative finding to the
   classificatory conclusion is the author's argument rather than a result.
@@ -74,6 +82,7 @@ appear in the records on this page, and the 1961 subgroups are not them.
 - [GSD III](GSD-III)
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Glycogenosis classification](Glycogenosis-Classification)
+- [Manners & Wright 1961](Manners-1961-Case-Of-Limit-Dextrinosis) — unresolved identification
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

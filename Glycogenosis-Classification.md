@@ -94,6 +94,38 @@ amylo-1,6-glucosidase are closely related.
 - Evidence: D — an inference from co-occurrence within families, hedged in the
   source itself, with no mapping data. Recorded as a hypothesis of its period.
 
+**C8.** Muscle glycogen storage disease exists that is neither type III nor
+established as type V: a case with massive muscle glycogen, structurally normal
+glycogen and normal amylo-1,6-glucosidase may be a fourth muscle glycogenosis.
+- Subtype scope: other-disease — the patient's debranching enzyme was normal
+- Supported by: [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features)
+- Contradicted or complicated by: the same source, which states that severe
+  infantile McArdle's disease could not be excluded because **phosphorylase was
+  not assayed**
+- Evidence: D — a single case, with the proposal and its unexcluded
+  alternative both stated by the authors
+
+**C9.** Glycogen storage disease can be enzymatically heterogeneous within one
+sibship: two siblings had different enzyme deficiencies.
+- Subtype scope: unspecified — one sibling glucose-6-phosphatase deficient, one
+  with debranching enzyme deficiency in liver and muscle
+- Supported by: [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
+- Contradicted or complicated by: none ingested
+- Evidence: D — a single kindred of two affected children, with the female
+  sibling carrying partial findings of **both** defects, which the source
+  reports as an association within one patient
+
+**C10.** The enzyme assay, not the clinical picture, is what separates type III
+from the other glycogenoses: normal amylo-1,6-glucosidase excluded type III in
+a child with massive muscle glycogen storage.
+- Subtype scope: other-disease
+- Supported by: [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features);
+  [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) —
+  whose title pairs "functional and enzymatic diagnosis", though that record
+  has no abstract and reports no result
+- Contradicted or complicated by: none ingested
+- Evidence: D — one informative case plus one metadata-only record
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above predate the
@@ -111,6 +143,17 @@ subtype distinction and treat type III as one group.
   type or something else must be decided per paper. One ingested record
   carries conflicting assignments:
   [Wilson & Clark 1960](Wilson-1960-Endocardial-Fibroelastosis-Siblings).
+- **Period vocabulary is unstable beyond the type numbers.**
+  [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) uses
+  **"dysglucogenosis"** as the category term for this disease group, alongside
+  "limit dextrinosis" for the specific disease.
+- Two ingested records are assigned to type III by the corpus but **report
+  findings inconsistent with it**:
+  [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) (normal
+  debranching enzyme) and
+  [Wilson & Clark 1960](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
+  (conflicting disease labels). Both are tagged `status/needs-review` and
+  neither contributes a GSD III finding.
 
 ## Related
 
@@ -118,6 +161,8 @@ subtype distinction and treat type III as one group.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease) ·
   [GSD V (McArdle disease)](GSD-V-McArdle-Disease) · [GSD VI](GSD-VI)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

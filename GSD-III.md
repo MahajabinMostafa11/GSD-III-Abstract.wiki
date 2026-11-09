@@ -38,6 +38,8 @@ synonymous in every author's intent.
 | limit dextrinosis | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis), [Hug 1961](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) | 1959–1961 |
 | Cori's disease | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) | 1959 |
 | Type III / type III glycogenosis | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis), [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) | 1959–1961 |
+| dysglucogenosis (as the category term) | [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) | 1961 |
+| Glycogen Debranching Enzyme System (MEDLINE indexing) | [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) | 1961 |
 
 Two cautions on this era's vocabulary, both borne out by ingested records:
 **"generalized glycogenosis"** and **"the cardiac type"** in 1959–1961 usage
@@ -67,6 +69,10 @@ identity anchor and the hub of hubs. Current entry points:
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
+- [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin) — the only
+  treatment on record so far
 
 ## See also
 

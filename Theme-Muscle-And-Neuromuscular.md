@@ -25,6 +25,10 @@ Progressive and adult-onset myopathy; muscle histology and ultrastructure; creat
 - [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — Glycogen storage disease V, muscle phosphorylase deficiency, the main muscle-glycogenosis differential for GSD III myopathy.
 
+### Source summaries
+
+- [Andersen, Metcalf & Di Sant'Agnese 1962 — Muscle glycogen storage disease with unusual features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) — Single case of muscle glycogenosis in a 2.5-year-old with normal amylo-1,6-glucosidase and structurally normal glycogen, proposed as a possible fourth muscle glycogenosis; GSD III was excluded in this patient.
+
 ## See also
 
 - [Home](Home_GSD-III-Abstract) — project entry point
