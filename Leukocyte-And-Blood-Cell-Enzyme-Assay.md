@@ -4,9 +4,9 @@ title: "Leukocyte and blood cell enzyme assay"
 description: "Measuring debranching enzyme and related activities in leukocytes and erythrocytes instead of liver or muscle biopsy, as a route to diagnosis and carrier detection."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/genetics, subtype/unspecified]
-evidence: D
-lifecycle: seed
-sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)"]
+evidence: C
+lifecycle: active
+sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)"]
 updated: 2026-11-09
 ---
 
@@ -27,11 +27,16 @@ Three ingested records from 1962–1963 pursue it along three lines:
 - **leukocyte** enzyme activity, both for the debranching enzyme itself and,
   in the parallel Pompe literature, for α-glucosidase.
 
-The corpus so far establishes that this was done and why. **It does not yet
-establish that it works.** Two of the three records are truncated before their
-results, and the third reports its key finding as an inference. There is no
-reference range, no cut-off, no control count and no discriminating performance
-anywhere in the ingested corpus. Hence grade **D**.
+With [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
+the approach stops being a proposal: white and red blood cell enzyme
+determinations **overturned** a diagnosis that two adults had carried since
+1928 and 1932, reassigning both from type I to type III. That is the first
+ingested instance of a blood-based assay deciding something.
+
+What the corpus still lacks is any number: no reference range, no cut-off, no
+control count, no sensitivity or specificity, from any record. Two of the
+earlier records are truncated before their results. The page is graded **C**
+on the strength of the 1964 reclassification and no higher.
 
 ## Claims
 
@@ -68,7 +73,31 @@ deficiency, not only for α-glucosidase deficiency.
   Hers diagnoses the latter disease by". The intention is on record; the
   assessment is not.
 
-**C4.** Erythrocyte measurements — debranching enzyme activity and glycogen
+**C4.** Blood cell enzyme determination can establish the glycogenosis type,
+and can overturn a long-standing diagnosis: two adults believed since 1928 and
+1932 to have glucose-6-phosphatase deficiency were shown to have debranching
+enzyme deficiency instead.
+- Subtype scope: unspecified
+- Supported by: [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
+  — enzyme determinations in white **and** red blood cells in two patients
+- Contradicted or complicated by: none ingested
+- Evidence: C — two patients, with the conclusion stated plainly, but **no
+  values, units, methods or reference ranges**, and the original diagnoses
+  cannot be audited because those 1928 and 1932 descriptions are not in this
+  corpus
+
+**C5.** High blood glycogen content is an indication of debranching enzyme
+deficiency.
+- Subtype scope: unspecified
+- Supported by: [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
+  — "Indications for the existence of debranching enzyme deficiency, on the
+  other hand, are the high glycogen content of the blood and…"
+- Contradicted or complicated by: none ingested
+- Evidence: D — **the list is cut off after this first item**, and no value,
+  threshold or normal range is given. It does converge with the erythrocyte
+  glycogen findings in C6 below, from a different group.
+
+**C6.** Erythrocyte measurements — debranching enzyme activity and glycogen
 content — are also candidate blood-based tests.
 - Subtype scope: unspecified
 - Supported by: [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
@@ -96,9 +125,15 @@ tissue.
 
 ## Open questions and disputes
 
-- **Does it work?** No ingested record reports the sensitivity, specificity,
-  reference range or cut-off of any blood-based assay. The two records that
-  would say are truncated before their results.
+- **Does it work?** One record shows it **deciding** a diagnosis
+  ([Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)),
+  but no ingested record reports the sensitivity, specificity, reference range
+  or cut-off of any blood-based assay, and two are truncated before their
+  results.
+- **Converging lines, no numbers.** Raised blood or erythrocyte glycogen is
+  named as an indicator by two independent groups — Eberlein's "twice normal"
+  in relatives and Van Creveld's "high glycogen content of the blood" — and
+  neither anchors it to a measured normal.
 - **What normal is.** "Extremely low" and "twice normal" are the only
   quantitative statements in the corpus, and neither is anchored to a stated
   normal value.
@@ -119,6 +154,9 @@ tissue.
   use this approach was most wanted for
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) —
   the functional alternative
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis) — the same
+  search for an accessible tissue, pushed earlier in life
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

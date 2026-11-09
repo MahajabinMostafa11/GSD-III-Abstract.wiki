@@ -27,6 +27,7 @@ pages are listed more than once.
 
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — Attempts in the corpus to identify carriers of the debranching enzyme defect, and the markers proposed for it.
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — Measuring debranching enzyme and related activities in leukocytes and erythrocytes instead of liver or muscle biopsy, as a route to diagnosis and carrier detection.
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis) — Detecting a glycogenosis before it is clinically manifest: cord blood, placenta, and the tissues proposed for presymptomatic and prenatal testing.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — The 1961 dispute over whether limit dextrinosis (type III) should be divided into subgroups, and on what enzymatic grounds.
 
 ### Entities
@@ -41,6 +42,8 @@ pages are listed more than once.
 - [Field, Williams & Kendig 1963 — Leukocyte debranching enzyme in glycogen storage disease](Field-1963-Leukocyte-Debranching-Enzyme) — Leukocyte debranching enzyme measured in a 3-year-old girl with type III glycogenosis and her family against NIH control subjects aged 3 to 45; the record is truncated before any result.
 - [Rowland, Fahn & Schotland 1963 — McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase](Rowland-1963-McArdles-Disease-Review) — A review of McArdle's disease whose surviving text is a historical account of its discovery; no GSD III content, and the record's disease assignment is wrong.
 - [Hers 1964 — Glycogen storage disease (book chapter)](Hers-1964-Glycogen-Storage-Disease-Chapter) — A 44-page review chapter whose surviving fragment distinguishes limit dextrinosis A from limit dextrinosis B; the record's main abstract field holds a modern molecular paper's text.
+- [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
+- [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965 — Generalized glycogenosis with endocardial fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis) — Lysosomal alpha-glucosidase absent in two type II patients, cord and placental enzyme measurement proposed for presymptomatic detection, and endocardial fibroelastosis argued to be a secondary and under-recognized phenomenon.
 
 ## Enzyme and mechanisms
 
@@ -65,6 +68,7 @@ pages are listed more than once.
 - [Hers 1963 — α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease)](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe) — Metadata-only: the abstract stored against this record belongs to a different paper, about brain catecholamines, so only the title and bibliographic fields are usable.
 - [Huijing, Van Creveld & Losekoot 1963 — Leukocyte α-glucosidase in the diagnosis of Pompe's disease](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) — Extremely low leukocyte α-glucosidase in one patient with generalized glycogen storage disease, proposed as a diagnostic measurement; a truncated passage extends the leukocyte approach to phosphorylase and debranching enzyme deficiency.
 - [Hers 1964 — Glycogen storage disease (book chapter)](Hers-1964-Glycogen-Storage-Disease-Chapter) — A 44-page review chapter whose surviving fragment distinguishes limit dextrinosis A from limit dextrinosis B; the record's main abstract field holds a modern molecular paper's text.
+- [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
 
 ## Hepatic manifestations
 
@@ -110,6 +114,8 @@ pages are listed more than once.
 - [Di Sant'Agnese 1959 — Diseases of glycogen storage, with special reference to the cardiac type](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — Narrative review distinguishing the cardiac type of generalized glycogenosis from the other glycogen storage diseases, with a myocardial glycogen threshold and secondhand type III cardiac data.
 - [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
 - [Chan 1963 — Cardiac glycogenosis](Chan-1963-Cardiac-Glycogenosis) — A single truncated sentence stating that cardiomegaly from myocardial glycogen deposition in generalised glycogenosis poses diagnostic problems resolvable only at autopsy.
+- [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
+- [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965 — Generalized glycogenosis with endocardial fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis) — Lysosomal alpha-glucosidase absent in two type II patients, cord and placental enzyme measurement proposed for presymptomatic detection, and endocardial fibroelastosis argued to be a secondary and under-recognized phenomenon.
 
 ## Muscle and neuromuscular
 
@@ -155,6 +161,7 @@ pages are listed more than once.
 - [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — Attempts in the corpus to identify carriers of the debranching enzyme defect, and the markers proposed for it.
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — Measuring debranching enzyme and related activities in leukocytes and erythrocytes instead of liver or muscle biopsy, as a route to diagnosis and carrier detection.
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis) — Detecting a glycogenosis before it is clinically manifest: cord blood, placenta, and the tissues proposed for presymptomatic and prenatal testing.
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) — Functional tests — glucagon, epinephrine and related challenges — used in the corpus to probe glycogenolysis and to distinguish the glycogen storage diseases.
 
 ### Entities
@@ -183,6 +190,9 @@ pages are listed more than once.
 - [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
 - [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
 - [Hers 1964 — Glycogen storage disease (book chapter)](Hers-1964-Glycogen-Storage-Disease-Chapter) — A 44-page review chapter whose surviving fragment distinguishes limit dextrinosis A from limit dextrinosis B; the record's main abstract field holds a modern molecular paper's text.
+- [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
+- [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
+- [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965 — Generalized glycogenosis with endocardial fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis) — Lysosomal alpha-glucosidase absent in two type II patients, cord and placental enzyme measurement proposed for presymptomatic detection, and endocardial fibroelastosis argued to be a secondary and under-recognized phenomenon.
 
 ## Treatment and management
 
@@ -216,6 +226,7 @@ pages are listed more than once.
 - [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
 - [McArdle 1963 — Metabolic myopathies: the glycogenoses affecting muscle, and periodic paralysis](McArdle-1963-Metabolic-Myopathies-Review) — A review whose one surviving passage on type III says the clinical picture is not well defined but appears similar to and milder than type II; the record's main abstract field holds a different paper's text.
 - [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
+- [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
 
 ## Pages with no theme group
 
@@ -226,15 +237,15 @@ None — every content page carries at least one theme group.
 - `status/contested` (1): [Subdivision-Of-Limit-Dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - `status/metadata-only` (4): [Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity), [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Manners-1961-Case-Of-Limit-Dextrinosis](Manners-1961-Case-Of-Limit-Dextrinosis), [Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis)
 - `status/needs-ontology` (1): [AGL-Gene](AGL-Gene)
-- `status/needs-review` (8): [Andersen-1962-Muscle-Glycogenosis-Unusual-Features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features), [Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect), [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Hers-1964-Glycogen-Storage-Disease-Chapter](Hers-1964-Glycogen-Storage-Disease-Chapter), [McArdle-1963-Metabolic-Myopathies-Review](McArdle-1963-Metabolic-Myopathies-Review), [Rowland-1963-McArdles-Disease-Review](Rowland-1963-McArdles-Disease-Review), [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
+- `status/needs-review` (10): [Andersen-1962-Muscle-Glycogenosis-Unusual-Features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features), [Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect), [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis), [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Hers-1964-Glycogen-Storage-Disease-Chapter](Hers-1964-Glycogen-Storage-Disease-Chapter), [Kahana-1964-Generalized-Glycogenosis-Acid-Maltase](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase), [McArdle-1963-Metabolic-Myopathies-Review](McArdle-1963-Metabolic-Myopathies-Review), [Rowland-1963-McArdles-Disease-Review](Rowland-1963-McArdles-Disease-Review), [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
 - `status/possible-duplicate` (1): [Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
 - `status/refuted` (2): [Glucagon-As-Treatment](Glucagon-As-Treatment), [Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)
-- `status/truncated-abstract` (9): [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Field-1963-Leukocyte-Debranching-Enzyme](Field-1963-Leukocyte-Debranching-Enzyme), [Hers-1964-Glycogen-Storage-Disease-Chapter](Hers-1964-Glycogen-Storage-Disease-Chapter), [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Hug-1963-Coris-Disease-Case-Report](Hug-1963-Coris-Disease-Case-Report), [Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis), [Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates), [McArdle-1963-Metabolic-Myopathies-Review](McArdle-1963-Metabolic-Myopathies-Review), [Rowland-1963-McArdles-Disease-Review](Rowland-1963-McArdles-Disease-Review)
+- `status/truncated-abstract` (11): [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Field-1963-Leukocyte-Debranching-Enzyme](Field-1963-Leukocyte-Debranching-Enzyme), [Hers-1964-Glycogen-Storage-Disease-Chapter](Hers-1964-Glycogen-Storage-Disease-Chapter), [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Hug-1963-Coris-Disease-Case-Report](Hug-1963-Coris-Disease-Case-Report), [Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis), [Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates), [Kahana-1964-Generalized-Glycogenosis-Acid-Maltase](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase), [McArdle-1963-Metabolic-Myopathies-Review](McArdle-1963-Metabolic-Myopathies-Review), [Rowland-1963-McArdles-Disease-Review](Rowland-1963-McArdles-Disease-Review), [VanCreveld-1964-Differential-Diagnosis-Two-Adults](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
 
 ## Counts
 
-- source-summary pages: **22** (one per ingested corpus record)
-- concept pages: 13
+- source-summary pages: **25** (one per ingested corpus record)
+- concept pages: 14
 - treatment pages: 2
 - entity pages: 7
 - theme hubs: 10

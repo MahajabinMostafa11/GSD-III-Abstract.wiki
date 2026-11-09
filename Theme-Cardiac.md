@@ -35,6 +35,8 @@ Myocardial glycogen content and cardiac pathology; hypertrophic and dilated card
 - [Di Sant'Agnese 1959 — Diseases of glycogen storage, with special reference to the cardiac type](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — Narrative review distinguishing the cardiac type of generalized glycogenosis from the other glycogen storage diseases, with a myocardial glycogen threshold and secondhand type III cardiac data.
 - [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
 - [Chan 1963 — Cardiac glycogenosis](Chan-1963-Cardiac-Glycogenosis) — A single truncated sentence stating that cardiomegaly from myocardial glycogen deposition in generalised glycogenosis poses diagnostic problems resolvable only at autopsy.
+- [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
+- [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965 — Generalized glycogenosis with endocardial fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis) — Lysosomal alpha-glucosidase absent in two type II patients, cord and placental enzyme measurement proposed for presymptomatic detection, and endocardial fibroelastosis argued to be a secondary and under-recognized phenomenon.
 
 ## See also
 

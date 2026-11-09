@@ -4,9 +4,9 @@ title: "Cardiac involvement in GSD III"
 description: "What the corpus reports about myocardial glycogen accumulation, cardiac structure and function, and cardiac pathology in GSD III."
 up: "[[Theme-Cardiac]]"
 tags: [theme/cardiac, system/cardiac, subtype/unspecified]
-evidence: D
-lifecycle: seed
-sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)"]
+evidence: C
+lifecycle: active
+sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)"]
 updated: 2026-11-09
 ontology_id: HP:0001638
 ontology_label: Cardiomyopathy
@@ -96,6 +96,32 @@ glycogenosis poses diagnostic problems resolvable only at autopsy.
 - Evidence: D — an unsupported assertion in a truncated, Tier 3 record whose
   disease assignment is itself doubtful. Recorded, not endorsed.
 
+**C6.** The endocardial fibroelastosis of generalized glycogenosis is a
+secondary phenomenon, and occurs more often than had been suspected.
+- Subtype scope: other-disease — the patients were explicitly **type II**
+- Supported by: [Dincsoy 1965](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis)
+  — two siblings with concomitant fibroelastosis, plus a review of the
+  literature
+- Contradicted or complicated by: none ingested
+- Evidence: C — two siblings and a narrative review, with **no frequency
+  quantified** and "probably" the authors' own word. **This claim bears on
+  [GSD II](GSD-II-Pompe-Disease), not GSD III**, and it is the best reason to
+  read C4's unresolved siblings as type II rather than type III.
+
+**C7.** A generalized glycogenosis with cardiac glycogen storage can be
+diagnosed during life, not only at autopsy.
+- Subtype scope: other-disease — acid maltase deficiency, with debrancher
+  enzyme normal
+- Supported by: [Kahana 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase)
+  — a case "diagnosed during life", with acid maltase absent in liver, heart
+  and muscle
+- Contradicted or complicated by: [Chan 1963](Chan-1963-Cardiac-Glycogenosis),
+  which asserts the diagnostic problems "can only be resolved at autopsy".
+  **The two are in direct conflict, and the conflict is one-sided in quality**:
+  Kahana reports an enzyme panel in three tissues in a living patient, Chan
+  offers one truncated sentence with no data.
+- Evidence: C — a single case, but a specific and checkable one
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
@@ -109,13 +135,20 @@ to a subtype.
   assessment, rather than resting on the absence of reported problems in two
   cases. Unresolved in the corpus so far.
 - Whether the 5%/7% thresholds of C3 were ever tested against a series.
-- Which glycogenosis the endocardial fibroelastosis siblings of C4 actually
-  had. This is a live question flagged on the source page and in the batch log.
-- **Three of the five claims on this page come from records whose disease
-  assignment is doubtful** (C4, C5) or whose GSD III data are secondhand (C1,
-  C2, C3). The cardiac evidence in GSD III is, as the corpus stands, thin: no
-  ingested record reports a cardiac assessment in a patient with a confirmed
-  debranching enzyme deficiency.
+- **Which glycogenosis the endocardial fibroelastosis siblings of C4 actually
+  had — now narrowed, though not closed.** C6 reports the same association in
+  patients explicitly identified as **type II** and attributes it to that
+  disease, which makes a type II reading of the 1960 siblings the better one.
+  The 1960 record still carries conflicting labels, so it stays tagged
+  `status/needs-review` rather than being reassigned.
+- Whether the "only at autopsy" position of C5 was ever tenable. C7 is a direct
+  counter-example from the year after.
+- **Most of this page is not about GSD III.** Of seven claims, three come from
+  records whose disease assignment is doubtful or wrong (C4, C5) or explicitly
+  about type II (C6, C7), and the three that do concern type III (C1, C2, C3)
+  rest on two cases reported secondhand. **No ingested record reports a cardiac
+  assessment in a patient with a confirmed debranching enzyme deficiency.**
+  That is the state of the cardiac evidence as the corpus stands.
 - Whether the "only at autopsy" position of C5 was ever tenable, given that
   enzymatic and functional ante-mortem diagnosis was already published by 1962.
 

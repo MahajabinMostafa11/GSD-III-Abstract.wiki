@@ -55,9 +55,11 @@ deficiency.
   [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme) — describes type III in
   its introduction as resulting from a lack of **hepatic** debranching enzyme
 - Contradicted or complicated by: none ingested, though the records disagree on
-  whether the deficiency is specifically hepatic: Eberlein reports it in muscle
-  as well. The difference is one of framing in these records rather than a
-  measured contradiction.
+  whether the deficiency is specifically hepatic. Eberlein reports it in muscle
+  as well, and [Kahana 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase)
+  states as background that type III accumulates glycogen in "skeletal and
+  heart muscle and liver". The difference is one of framing in these records
+  rather than a measured contradiction.
 - Evidence: C — several independent records, none stating an assay method,
   value or reference range
 

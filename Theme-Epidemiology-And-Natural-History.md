@@ -29,6 +29,7 @@ Incidence and prevalence estimates; founder populations and geographic clusters;
 - [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
 - [McArdle 1963 — Metabolic myopathies: the glycogenoses affecting muscle, and periodic paralysis](McArdle-1963-Metabolic-Myopathies-Review) — A review whose one surviving passage on type III says the clinical picture is not well defined but appears similar to and milder than type II; the record's main abstract field holds a different paper's text.
 - [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
+- [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
 
 ## See also
 

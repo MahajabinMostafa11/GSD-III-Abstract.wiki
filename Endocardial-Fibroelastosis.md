@@ -39,8 +39,16 @@ claims live on the pages of the papers that made them.
   type II in the Google Scholar topic line), so this is **not** filed as a GSD
   III finding.
 
+- [Dincsoy 1965](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis)
+  — two siblings with concomitant fibroelastosis in **type II** glycogenosis;
+  from that plus a literature review the authors conclude the fibroelastosis is
+  a **secondary** phenomenon and probably commoner than previously suspected.
+  This is the strongest ingested evidence that the association belongs to type
+  II rather than to GSD III.
+
 ## See also
 
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
 - [GSD III](GSD-III) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease)
 - [Theme — Cardiac Manifestations](Theme-Cardiac)

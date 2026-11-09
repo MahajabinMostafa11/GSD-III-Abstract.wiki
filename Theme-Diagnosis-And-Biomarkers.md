@@ -26,6 +26,7 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 - [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — Attempts in the corpus to identify carriers of the debranching enzyme defect, and the markers proposed for it.
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — Measuring debranching enzyme and related activities in leukocytes and erythrocytes instead of liver or muscle biopsy, as a route to diagnosis and carrier detection.
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis) — Detecting a glycogenosis before it is clinically manifest: cord blood, placenta, and the tissues proposed for presymptomatic and prenatal testing.
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) — Functional tests — glucagon, epinephrine and related challenges — used in the corpus to probe glycogenolysis and to distinguish the glycogen storage diseases.
 
 ### Entities
@@ -54,6 +55,9 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 - [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
 - [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
 - [Hers 1964 — Glycogen storage disease (book chapter)](Hers-1964-Glycogen-Storage-Disease-Chapter) — A 44-page review chapter whose surviving fragment distinguishes limit dextrinosis A from limit dextrinosis B; the record's main abstract field holds a modern molecular paper's text.
+- [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
+- [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
+- [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965 — Generalized glycogenosis with endocardial fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis) — Lysosomal alpha-glucosidase absent in two type II patients, cord and placental enzyme measurement proposed for presymptomatic detection, and endocardial fibroelastosis argued to be a secondary and under-recognized phenomenon.
 
 ## See also
 

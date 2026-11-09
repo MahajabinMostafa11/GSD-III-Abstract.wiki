@@ -54,6 +54,10 @@ claims live on the pages of the papers that made them.
   with a persistently enlarged liver and clinical and radiological gout,
   classified as type I on glucose-6-phosphatase deficiency; studied alongside an
   adult type III patient whose liver had shrunk.
+- [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
+  — two adults believed since 1928 and 1932 to have glucose-6-phosphatase
+  deficiency were shown by blood cell enzyme determinations to have debranching
+  enzyme deficiency instead. A withdrawn type I diagnosis.
 - [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter) — a review chapter
   whose surviving fragment places limit dextrinosis alongside "the two other
   forms of von Gierke's disease".

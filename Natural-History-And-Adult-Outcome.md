@@ -6,7 +6,7 @@ up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/hepatic, population/adult, subtype/unspecified]
 evidence: C
 lifecycle: seed
-sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)"]
+sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)"]
 updated: 2026-11-09
 ---
 
@@ -80,6 +80,26 @@ very big had decreased in volume when restudied many years later.
   comparison is supplied by the reader. Recorded at D as a period impression
   only, and not to be cited as prognosis.
 
+**C5.** People with GSD III live for decades after first description: two
+patients first reported in 1928 and 1932 were reinvestigated as adults in 1964.
+- Subtype scope: unspecified
+- Supported by: [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
+  — both shown on reinvestigation to have debranching enzyme deficiency
+- Contradicted or complicated by: none ingested
+- Evidence: C — two patients. The intervals of roughly 32 and 36 years follow
+  from the two stated years of first description and the 1964 publication date;
+  **the record gives no patient age, no follow-up duration, and no clinical
+  information about either adult.** It establishes survival, not a course.
+
+**C6.** A glycogenosis diagnosis can stand wrong for decades: two patients were
+believed to have type I from the late 1920s or early 1930s until 1964.
+- Subtype scope: unspecified
+- Supported by: [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
+- Contradicted or complicated by: none ingested
+- Evidence: C — two patients. Recorded here because it bears directly on how
+  any long-term outcome data from this era should be read: **the disease label
+  attached to a long-followed patient may not be the right one.**
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -95,7 +115,11 @@ apply to any of them.
   no registry and no series followed over time.
 - **Nothing on the adult phenotype beyond the liver.** No ingested record
   reports muscle, cardiac, growth or neurological status in an adult with
-  confirmed GSD III.
+  confirmed GSD III — including the two long-followed patients of C5, about
+  whom the record gives no clinical detail at all.
+- **Historical outcome data carries its labels loosely.** C6 is a documented
+  three-decade misclassification. Any natural history assembled from
+  mid-century reports inherits that uncertainty.
 - **Nothing on mortality.** No deaths, survival curves or causes of death
   appear in the ingested records for GSD III.
 - **C4 is an artefact of truncation** as much as a finding. It is flagged here
@@ -109,7 +133,8 @@ apply to any of them.
 - [Myopathy in GSD III](Myopathy-In-GSD-III) — where the same reviewer's
   "milder" impression is recorded
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
-- [GSD I](GSD-I) — the contrast case in C2
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — what made the reclassification in C6 possible
+- [GSD I](GSD-I) — the contrast case in C2, and the withdrawn diagnosis in C6
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the comparator in C4
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)

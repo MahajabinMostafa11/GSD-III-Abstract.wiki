@@ -43,6 +43,12 @@ synonymous in every author's intent.
 | Forbes' disease | [McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review) | 1963 |
 | limit dextrinosis A / limit dextrinosis B | [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter) | 1964 |
 | Cori's type III glycogenosis | [Clement 1964](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity) | 1964 |
+| type III glycogenosis | [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults) | 1964 |
+
+The name "limit dextrinosis" is attributed by one record to **Illingworth and
+Cori** ([Kahana 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase)), and
+the disease's discovery and enzymatic definition to **Cori** by another
+([Hug 1963](Hug-1963-Coris-Disease-Case-Report)).
 | Type III glycogenosis | [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme) | 1963 |
 | Glycogen Debranching Enzyme System (MEDLINE indexing) | [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) | 1961 |
 
@@ -75,6 +81,7 @@ identity anchor and the hub of hubs. Current entry points:
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)

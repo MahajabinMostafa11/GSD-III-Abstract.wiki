@@ -6,7 +6,7 @@ up: "[[Theme-Muscle-And-Neuromuscular]]"
 tags: [theme/muscle, system/muscle, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)"]
+sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)"]
 updated: 2026-11-09
 ontology_id: HP:0003198
 ontology_label: Myopathy
@@ -83,6 +83,20 @@ in liver.
 - Contradicted or complicated by: none ingested
 - Evidence: D — one patient; recorded because it is the contrast that makes
   muscle involvement in type III worth distinguishing
+
+**C5.** In type III, glycogen accumulates in skeletal muscle as well as in
+heart muscle and liver.
+- Subtype scope: unspecified
+- Supported by: [Kahana 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase)
+  — stated as background in that paper: "In this variety an accumulation of
+  glycogen in skeletal and heart muscle and liver is present"
+- Contradicted or complicated by: [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme),
+  whose introduction frames type III as a lack of **hepatic** debranching
+  enzyme
+- Evidence: D — **this is one paper's background summary of others' work, and
+  the sentence following it is truncated.** It is not that paper's own
+  observation. Recorded because it is the first explicit three-tissue
+  statement in the corpus, at the weight a review sentence deserves.
 
 ## Evidence by subtype
 

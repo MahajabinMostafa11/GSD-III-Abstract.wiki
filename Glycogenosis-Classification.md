@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase (Archives of Neurology 9(4):325-342, 1963)"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase (Archives of Neurology 9(4):325-342, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)"]
 updated: 2026-11-09
 ---
 
@@ -177,6 +177,26 @@ hepatic glycogenosis occurred that it could not place at all.
 - Evidence: D — one case, and the record does not name the enzymes assayed, so
   how wide the negative was is unknown
 
+**C14.** A type assignment can be settled by excluding the alternatives: one
+case was placed by showing acid maltase absent while debrancher enzyme,
+glucose-6-phosphatase, phosphorylase and glycogen structure were all normal.
+- Subtype scope: other-disease — the case was type II
+- Supported by: [Kahana 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase)
+- Contradicted or complicated by: none ingested
+- Evidence: D — one case, with "within the normal limits" standing in for every
+  value. It is the most complete negative panel in the corpus so far.
+
+**C15.** Type assignments of this era were unreliable enough to be overturned
+decades later: two patients believed to have type I since 1928 and 1932 were
+shown in 1964 to have type III.
+- Subtype scope: unspecified
+- Supported by: [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
+- Contradicted or complicated by: none ingested
+- Evidence: C — two patients, no values, and the original diagnoses are not in
+  this corpus to audit. Read together with C13, it is the second ingested sign
+  that the classification was being applied beyond what the assays could
+  support.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above predate the
@@ -220,6 +240,8 @@ subtype distinction and treat type III as one group.
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease) ·
   [GSD V (McArdle disease)](GSD-V-McArdle-Disease) · [GSD VI](GSD-VI)

@@ -61,6 +61,14 @@ claims live on the pages of the papers that made them.
 - [McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review) — type II is the
   comparator against which the type III muscle picture is called "similar
   although milder".
+- [Kahana 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — acid
+  maltase absent in liver, heart and muscle, with debrancher enzyme,
+  glucose-6-phosphatase, phosphorylase and glycogen structure all normal; the
+  case was **diagnosed during life**.
+- [Dincsoy 1965](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis)
+  — lysosomal α-glucosidase absent in 2 type II patients; cord and placental
+  enzyme measurement proposed for presymptomatic detection; endocardial
+  fibroelastosis argued to be secondary to the disease.
 
 ## See also
 

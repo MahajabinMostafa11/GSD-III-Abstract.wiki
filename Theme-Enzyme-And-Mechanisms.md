@@ -39,6 +39,7 @@ Amylo-1,6-glucosidase and 4-alpha-glucanotransferase activities; limit dextrin a
 - [Hers 1963 — α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease)](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe) — Metadata-only: the abstract stored against this record belongs to a different paper, about brain catecholamines, so only the title and bibliographic fields are usable.
 - [Huijing, Van Creveld & Losekoot 1963 — Leukocyte α-glucosidase in the diagnosis of Pompe's disease](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) — Extremely low leukocyte α-glucosidase in one patient with generalized glycogen storage disease, proposed as a diagnostic measurement; a truncated passage extends the leukocyte approach to phosphorylase and debranching enzyme deficiency.
 - [Hers 1964 — Glycogen storage disease (book chapter)](Hers-1964-Glycogen-Storage-Disease-Chapter) — A 44-page review chapter whose surviving fragment distinguishes limit dextrinosis A from limit dextrinosis B; the record's main abstract field holds a modern molecular paper's text.
+- [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
 
 ## See also
 
