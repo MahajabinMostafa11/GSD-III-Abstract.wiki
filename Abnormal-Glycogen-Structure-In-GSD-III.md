@@ -6,7 +6,7 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: seed
-sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "10.1172/JCI105826", "PMID:5240360", "10.2337/diab.17.1.13", "PMID:166513", "Study of glycogen metabolism in the liver in type III glycogenosis (limit dextrinosis) (Voprosy Meditsinskoi Khimii 21(2):162-165, 1975)"]
+sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "10.1172/JCI105826", "PMID:5240360", "10.2337/diab.17.1.13", "PMID:166513", "Study of glycogen metabolism in the liver in type III glycogenosis (limit dextrinosis) (Voprosy Meditsinskoi Khimii 21(2):162-165, 1975)", "10.1016/0009-8981(76)90250-3", "PMID:1061645"]
 updated: 2026-11-09
 ---
 
@@ -187,6 +187,16 @@ normal** glycogen, so storage does not imply a structural abnormality.
 - Contradicted or complicated by: none ingested
 - Evidence: D — single case; no structural method or data stated
 
+**C10.** Liver glycogen structure differs between confirmed type III
+patients — the abnormality is not uniform across the disease.
+- Subtype scope: mixed-pooled — five patients as one group
+- Supported by: [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD)
+- Contradicted or complicated by: none ingested; it complicates every
+  earlier structural claim on this page by showing variation **within** the
+  diagnosis
+- Evidence: C — a direct statement from a confirmed five-patient series,
+  though the structural method is unstated and no values are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record above distinguishes a
@@ -225,5 +235,7 @@ subtype.
   statement of the structural account, in a garbled text
 - [Huber 1975 (Proceedings)](Huber-1975-Proceedings-Morphology-Liver-Glycogenosis)
   — hepatic collagen content as a further compositional comparator
+- [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD) — glycogen structure
+  differs between confirmed type III patients
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

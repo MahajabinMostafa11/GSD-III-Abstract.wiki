@@ -243,6 +243,11 @@ forbid. The observation is recorded; the inference is not made.
   [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) — massive
   muscle glycogen with a **normal** debranching enzyme — bears on type III at
   all. It does not, and is kept as the exclusion case it is.
+- [Zacks 1975](Zacks-1975-Myopathies-Diabetes-Metabolic-Diseases) names type
+  III, alongside II and VII, as a metabolic disease with "significant muscle
+  pathology" — a bare title-level assertion, with no patient, value or
+  mechanism given, and no engagement with the thirty-patients-versus-one-case
+  tension above.
 
 ## Related
 
@@ -258,6 +263,7 @@ forbid. The observation is recorded; the inference is not made.
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the comparator in C2
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — the
   regulatory account of the combined enzyme picture C6's patient had
+- [Zacks 1975](Zacks-1975-Myopathies-Diabetes-Metabolic-Diseases)
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort) — the thirty-patient series
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)

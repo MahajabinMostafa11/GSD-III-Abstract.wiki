@@ -336,6 +336,13 @@ subtype distinction and treat type III as one group.
   ([Cain & Ryman 1971](Cain-1971-High-Liver-Glycogen-In-HFI)), whose authors say
   the two diseases "have been confused in the past on clinical grounds". C18 is
   the response the literature arrived at.
+- **A presumptive clinical diagnosis, before biochemical confirmation, is
+  a defensible position too.**
+  [Osang 1976](Osang-1976-Congenital-Enzyme-Deficiency-Carbohydrate-Metabolism)
+  argues that prominent clinical symptoms and the triggering foodstuff allow
+  presumptive diagnosis early enough to start therapy, which complements
+  rather than contradicts the "enzyme assay of the involved tissue" position
+  recorded above for conclusive diagnosis — a narrower, earlier-stage claim.
 - **Period vocabulary is unstable beyond the type numbers.**
   [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) uses
   **"dysglucogenosis"** as the category term for this disease group, alongside
@@ -378,5 +385,8 @@ subtype distinction and treat type III as one group.
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease) ·
   [GSD V (McArdle disease)](GSD-V-McArdle-Disease) · [GSD VI](GSD-VI)
+- [Osang 1976](Osang-1976-Congenital-Enzyme-Deficiency-Carbohydrate-Metabolism)
+- [Mahler 1976](Mahler-1976-Disorders-Of-Glycogen-Metabolism) — a metadata-only
+  review indexed for type III genetics specifically
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

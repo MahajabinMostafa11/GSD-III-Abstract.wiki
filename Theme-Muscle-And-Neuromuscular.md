@@ -48,6 +48,7 @@ Progressive and adult-onset myopathy; muscle histology and ultrastructure; creat
 - [Brooks, Alleyne & Miller 1972 — Gross cardiac involvement in glycogen storage disease type III](Brooks-1972-Gross-Cardiac-Involvement-GSD-III) — Metadata-only: a title asserting gross cardiac involvement in type III disease, indexed for cardiomegaly, sudden death, autopsy, electrocardiography and muscular disease complications.
 - [Miller, Alleyne & Brooks 1972 — Gross cardiac involvement in glycogen storage disease type 3 (full abstract)](Miller-1972-Gross-Cardiac-Involvement-Full-Abstract) — The same 1972 paper as the metadata-only Brooks record, entered a second time with a real abstract: a patient diagnosed with type III during life who died suddenly at home, found at necropsy to have gross cardiac involvement whose relation to death was uncertain.
 - [Lubran 1975 — McArdle's disease: a review](Lubran-1975-McArdles-Disease-Review) — A review of McArdle's disease (skeletal muscle phosphorylase deficiency), its clinical, histological and biochemical features, diagnostic tests, and a proposed primary motoneuron defect; unrelated to GSD III.
+- [Zacks 1975 — Myopathies related to diabetes mellitus and other metabolic diseases](Zacks-1975-Myopathies-Diabetes-Metabolic-Diseases) — A review of diabetic muscle and nerve lesions, noting that types II, III and VII glycogen storage disease are other metabolic diseases with significant muscle pathology, and reviewing myopathy with abnormal mitochondria.
 
 ## See also
 

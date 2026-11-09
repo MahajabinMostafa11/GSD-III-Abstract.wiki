@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/mechanisms, theme/genetics, theme/diagnosis, intervention/pharma, population/pediatric, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["10.1542/peds.38.1.111", "Enzyme induction in a case of glycogen storage disease (Pediatrics 38(1):111-121, 1966)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)", "WOS:A1969E044100002"]
+sources: ["10.1542/peds.38.1.111", "Enzyme induction in a case of glycogen storage disease (Pediatrics 38(1):111-121, 1966)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)", "WOS:A1969E044100002", "10.1016/0009-8981(76)90250-3", "PMID:1061645"]
 updated: 2026-11-09
 ontology_id: NCIT:C901
 ontology_label: Triamcinolone
@@ -118,6 +118,18 @@ also reported depressed.
   like general dysregulation than like coincident mutations. **No ingested
   record argues that**, and this wiki does not assert it.
 
+**C6.** Among five enzymatically confirmed type III patients, secondary
+hepatic enzyme decline was found in a minority: phosphorylase in 2 of 5,
+glucose-6-phosphatase in 1 of 5.
+- Subtype scope: mixed-pooled — five type III patients as one group
+- Supported by: [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD)
+- Contradicted or complicated by: this is a **smaller fraction** than the
+  "frequently" of C1, from the same disease but a different, independent
+  series
+- Evidence: C — the first ingested record to put an actual fraction on
+  secondary enzyme depression in type III, rather than "frequently" or a
+  bare title assertion. Five patients only.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. One of the two records describes
@@ -145,6 +157,11 @@ subtype-specific. See
 - **The rat evidence is borrowed.** Steroid induction and insulin suppression of
   glucose-6-phosphatase are cited from rat work, not shown here in humans
   except by the induction result itself.
+- **How common is secondary enzyme decline, really?** C1 says "frequently"
+  (unquantified, 1966); C6 says 1 of 5 for glucose-6-phosphatase and 2 of 5
+  for phosphorylase (1976, a different series). The two are not necessarily
+  inconsistent — "frequently" could describe a rate near 20-40% — but neither
+  record states a denominator large enough to settle it.
 - **Was the glucose-6-phosphatase finding the whole story?** C5 reports
   phosphorylase and phosphorylase kinase depressed too. If several hepatic
   glycogen enzymes are low in type III, a regulatory account becomes more
@@ -178,6 +195,8 @@ subtype-specific. See
   and phosphorylase kinase depressed too
 - [GSD VI](GSD-VI) — hepatic phosphorylase deficiency as a disease in its own
   right, which a depression of the same enzyme in type III must be kept apart from
+- [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD) — the first
+  quantified fraction (2 of 5, 1 of 5) for secondary enzyme decline in type III
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin),
   [Glucagon as treatment](Glucagon-As-Treatment),
   [Triiodothyronine](Triiodothyronine) — the agents given with therapeutic
