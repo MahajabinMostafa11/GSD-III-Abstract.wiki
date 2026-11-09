@@ -126,7 +126,7 @@ shown by three type I patients for whom it could not be introduced.
   — the same paper's other corpus record, from Google Scholar.
 - [GSD I](GSD-I) · [GSD III](GSD-III) · [Theme — Treatment and
   Management](Theme-Treatment-And-Management)
-- Later papers in this wiki: [Gremse, Bucuvalas & Balistreri 1990](Gremse-1990-Cornstarch-Therapy-Initial-Treatment).
+- Later papers in this wiki: [Gremse, Bucuvalas & Balistreri 1990](Gremse-1990-Cornstarch-Therapy-Initial-Treatment); [Gatti et al. 1990](Gatti-1990-Hepatic-Glycogenosis-36-Patients).
 
 ## Ontology terms
 

@@ -262,6 +262,30 @@ aminotransferases in all three.
   cornstarch-as-substitute results to cornstarch as a first-line choice
 - Evidence: C — 3 patients, no control group, no dose/schedule given.
 
+**C18.** In a 36-patient, four-subtype hepatic glycogenosis survey,
+uncooked cornstarch was an efficient alternative to gastric drip
+feeding for maintaining normoglycemia and growth in GSD I, but in
+debrancher (type III) deficiency specifically it had **no particular
+advantage**, because endogenous glucose production from
+non-carbohydrate substrates (gluconeogenesis) is intact in type III;
+cornstarch is nonetheless still warranted in young type III patients
+prone to hypoglycemia.
+- Subtype scope: mixed-reported — 11 of 36 patients had type III
+  (debrancher deficiency), not broken down by IIIa/b/c/d
+- Supported by: [Gatti, DiRocco, Barabino, Pesce, Canini & Borrone 1990](Gatti-1990-Hepatic-Glycogenosis-36-Patients)
+- Contradicted or complicated by: complicates, without flatly
+  contradicting, C14/C16/C17's cornstarch-is-beneficial results
+  ([Greene 1987](Greene-1987-Cornstarch-Therapy-Type-III);
+  [Ullrich 1988](Ullrich-1988-Long-Term-Uncooked-Cornstarch-PubMed-Record);
+  [Gremse 1990](Gremse-1990-Cornstarch-Therapy-Initial-Treatment)) by
+  offering a mechanistic reason (intact gluconeogenesis) why
+  cornstarch's benefit in type III may be narrower — hypoglycemia
+  prevention specifically — than in GSD I
+- Evidence: C — 11 type III patients within a larger mixed survey, no
+  individual values, no dose/schedule, and the mechanistic claim
+  (intact gluconeogenesis) is asserted rather than measured in this
+  record.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated

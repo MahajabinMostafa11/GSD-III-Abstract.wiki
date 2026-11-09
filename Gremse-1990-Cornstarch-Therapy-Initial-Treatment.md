@@ -119,7 +119,7 @@ replacement for nocturnal enteral formula infusion.
   — a longer-term cornstarch-therapy report in this corpus.
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) ·
   [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Gatti et al. 1990](Gatti-1990-Hepatic-Glycogenosis-36-Patients) — published the same year; order within 1990 not determinable from the records.
 
 ## Ontology terms
 
