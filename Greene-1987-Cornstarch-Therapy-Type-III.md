@@ -114,7 +114,7 @@ subset of type III patients.
   — the same nocturnal intragastric feeding approach, here switched away
   from due to compliance problems.
 - [GSD III](GSD-III) · [Theme — Treatment and Management](Theme-Treatment-And-Management)
-- Later papers in this wiki: [Ullrich, Schmidt & van Teeffelen-Heithoff 1988](Ullrich-1988-Long-Term-Uncooked-Cornstarch-PubMed-Record).
+- Later papers in this wiki: [Ullrich, Schmidt & van Teeffelen-Heithoff 1988](Ullrich-1988-Long-Term-Uncooked-Cornstarch-PubMed-Record); [Gremse, Bucuvalas & Balistreri 1990](Gremse-1990-Cornstarch-Therapy-Initial-Treatment).
 
 ## Ontology terms
 

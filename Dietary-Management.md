@@ -247,6 +247,21 @@ laboratory findings over up to 30 months of follow-up.
   no individual values or per-type breakdown of the "equivalent
   findings" claim.
 
+**C17.** Oral cornstarch can be effective as an **initial** treatment
+for GSD III, not only as a substitute for nocturnal enteral formula
+infusion after it has already been tried: in 3 patients with growth
+failure, elevated aminotransferases, and asymptomatic hypoglycemia,
+starting cornstarch directly was associated with maintained
+normoglycemia, increased growth velocity, and decreased
+aminotransferases in all three.
+- Subtype scope: unspecified
+- Supported by: [Gremse, Bucuvalas & Balistreri 1990](Gremse-1990-Cornstarch-Therapy-Initial-Treatment)
+- Contradicted or complicated by: none ingested; extends
+  [Greene & Borowitz 1987](Greene-1987-Cornstarch-Therapy-Type-III) and
+  [Ullrich, Schmidt & van Teeffelen-Heithoff 1988](Ullrich-1988-Long-Term-Uncooked-Cornstarch-PubMed-Record)'s
+  cornstarch-as-substitute results to cornstarch as a first-line choice
+- Evidence: C — 3 patients, no control group, no dose/schedule given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated

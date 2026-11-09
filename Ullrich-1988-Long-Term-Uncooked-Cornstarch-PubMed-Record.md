@@ -126,7 +126,7 @@ shown by three type I patients for whom it could not be introduced.
   — the same paper's other corpus record, from Google Scholar.
 - [GSD I](GSD-I) · [GSD III](GSD-III) · [Theme — Treatment and
   Management](Theme-Treatment-And-Management)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Gremse, Bucuvalas & Balistreri 1990](Gremse-1990-Cornstarch-Therapy-Initial-Treatment).
 
 ## Ontology terms
 
