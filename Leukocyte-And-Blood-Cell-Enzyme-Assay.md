@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/genetics, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: active
-sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1172/JCI105826", "PMID:5240360", "10.1159/000152128", "PMID:5243393", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)"]
+sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1172/JCI105826", "PMID:5240360", "10.1159/000152128", "PMID:5243393", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "Studies in Glycogen Storage Disease Type III: Kinetics of Amylo-1, 6-Glucosidase in Human Erythrocytes (Scandinavian Journal of Clinical and Laboratory Investigation 27(3):269-272, 1971)"]
 updated: 2026-11-09
 ---
 
@@ -232,6 +232,22 @@ degradation**, and carry out active glycogen turnover.
   reasonable rather than merely convenient, and it is demonstrated rather than
   assumed. No values or sample sizes reported.
 
+**C17.** Amylo-1,6-glucosidase is **lacking** in the leukocytes of patients
+with limit dextrinosis.
+- Subtype scope: unspecified
+- Supported by: [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells) —
+  within a five-enzyme leukocyte programme (phosphorylase, phosphorylase
+  kinase, glucose-6-phosphate dehydrogenase, amylo-1,6-glucosidase,
+  P-gal-uridyl-transferase) across three inherited diseases
+- Contradicted or complicated by:
+  [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study), whose
+  affected patient's leukocyte activity was **not** absent but "more in the
+  range thought to be characteristic of heterozygotes". **So the corpus holds
+  both an absent and a carrier-range leukocyte result in affected patients.**
+- Evidence: C — the clearest positive leukocyte result for GSD III in the
+  batch, with **no value, reference range or patient count**, and with one
+  record against it.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -259,10 +275,22 @@ tissue.
   reports that **no** leucocyte method detects carriers at all, in 31
   relatives. See C15 and the dispute table on
   [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III).
-- **The assay works better for diagnosis than for carriers.** Every ingested
-  record in which blood cell enzyme measurement **decided** something concerned
-  an **affected** patient. Every record in which it is contested concerns
-  **carriers**.
+- **The assay works better for diagnosis than for carriers — mostly.** Most
+  ingested records in which blood cell enzyme measurement **decided** something
+  concerned an **affected** patient, and most records in which it is contested
+  concern **carriers**. The exception is
+  [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study), where
+  an affected patient's leukocyte value read as a carrier's — against
+  [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells), where the enzyme
+  is simply **lacking** in patients' leukocytes. **Both are on record and the
+  corpus does not reconcile them.**
+- **Why normals vary so much may now be partly answerable.**
+  [Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes)
+  found a **common Km** across carriers and across normals with high and low
+  enzyme values, so the variation among normals is in **quantity of a normal
+  enzyme**, not in enzyme type. That is consistent with a wide reference range
+  being real rather than an artefact — which would make carrier detection
+  intrinsically hard. **Reasoning, not a finding in any record.**
 - **The reference range may be the real problem.** C13's range spans close to
   sevenfold, and a carrier at half of normal falls inside it. Whether the
   disagreement is about measurement or about where normal ends is not addressed

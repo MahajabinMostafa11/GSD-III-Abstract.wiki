@@ -38,6 +38,12 @@ claims live on the pages of the papers that made them.
   activities of other enzymes** — a secondary-inhibition model, distinct from
   the direct-blockage account used for the glycogenoses.
 
+- [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells) — during
+  incubation with galactose, **galactosemic leukocytes accumulate more
+  galactose-1-phosphate than normal leukocytes**, which converges with the
+  secondary-inhibition mechanism above and is a functional leukocyte test
+  rather than an activity measurement.
+
 A note on the binding: the record says "galactosemia" without qualification, so
 the unqualified term is bound. A more specific MONDO term, `MONDO:0009258`
 ("classic galactosemia"), also exists and is deliberately **not** used, because

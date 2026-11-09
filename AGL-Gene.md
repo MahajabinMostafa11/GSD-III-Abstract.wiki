@@ -5,7 +5,7 @@ description: "The gene encoding the glycogen debranching enzyme; biallelic loss-
 up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, status/needs-ontology]
 lifecycle: seed
-sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1159/000152128", "PMID:5243393"]
+sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1159/000152128", "PMID:5243393", "10.3109/00365517109080218", "PMID:5281102", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)"]
 updated: 2026-11-09
 ---
 
@@ -60,6 +60,25 @@ parents' leucocyte activity was reduced while their muscle activity was normal.
 carriers can be identified at all is contested in the corpus — see
 [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III).
 
+**Kinetic evidence that the defect is quantitative, not qualitative.** The
+affinity constant of amylo-1,6-glucosidase for glucose was the **same** in
+probable type III heterozygotes and in normal people with high and low enzyme
+values
+([Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes),
+also entered as a
+[PubMed record](GaratunTjeldsto-1971-Kinetics-PubMed-Record)). A common Km
+means the enzyme molecule behaves normally, so diminished activity points to
+**less of the normal enzyme** — or to noncompetitive inhibition, which the
+authors also allow. They found **no evidence of structural modification of the
+enzyme in a normal population**. No Km value or group size is reported.
+
+**And the enzyme is absent from the leukocytes of affected patients.**
+[Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells) states that
+amylo-1,6-glucosidase is **lacking** in the leukocytes of limit dextrinosis
+patients, and that the defect is **inherited as an autosomal recessive trait** —
+stated flatly, where the other two inheritance statements in the corpus are
+hedged.
+
 **A structural-versus-regulatory distinction was drawn before either gene was
 known.** [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) and
 [Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) argued, from
@@ -97,5 +116,9 @@ genetic claim about this gene, not because it is established:
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
 - [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) — "most of these
   diseases appear to be inherited as autosomal recessives"
+- [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells) — autosomal
+  recessive, stated without hedging
+- [Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes)
+  — the kinetic evidence
 - [GSD I](GSD-I) — the other locus in the proposed relationship above
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

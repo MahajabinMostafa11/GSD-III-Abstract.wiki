@@ -50,6 +50,13 @@ claims live on the pages of the papers that made them.
 
 - [GSD III](GSD-III) · [GSD I](GSD-I)
 - [Glycogenosis classification](Glycogenosis-Classification)
+- [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells) — leukocyte
+  phosphorylase **significantly decreased** in Hers disease (type VI); **type
+  VIa shows X-chromosomal inheritance, patients hemizygous deficient and
+  mothers heterozygotes**, which fits the Wallis 1966 observations better than
+  the "sex-linked dominant" label used there; and glucose-6-phosphate
+  dehydrogenase significantly increased in two female children with Hers'
+  glycogenosis, "possibly VIb".
 - [Larner 1969](Larner-1969-Liver-Phosphorylase-Depression-Type-3) — liver
   phosphorylase reported **depressed in type III**, which must be kept apart
   from phosphorylase deficiency as a disease in its own right

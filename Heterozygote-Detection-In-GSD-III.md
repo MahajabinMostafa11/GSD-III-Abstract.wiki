@@ -6,7 +6,7 @@ up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, theme/diagnosis, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: contested
-sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "PMID:5317551", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "WOS:A1968A557100007", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)", "10.1159/000152128", "PMID:5243393", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)"]
+sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "PMID:5317551", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "WOS:A1968A557100007", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)", "10.1159/000152128", "PMID:5243393", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)", "Studies in Glycogen Storage Disease Type III: Kinetics of Amylo-1, 6-Glucosidase in Human Erythrocytes (Scandinavian Journal of Clinical and Laboratory Investigation 27(3):269-272, 1971)", "10.3109/00365517109080218", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)"]
 updated: 2026-11-09
 ---
 
@@ -180,6 +180,18 @@ recessive pattern.
   from single families or unstated samples, with no values in one and no sample
   size in the other
 
+**C10.** The debranching enzyme is **lacking** in the leukocytes of affected
+limit dextrinosis patients, and the defect is inherited as an autosomal
+recessive trait.
+- Subtype scope: unspecified
+- Supported by: [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells)
+- Contradicted or complicated by: none ingested for the affected. **This claim
+  is about patients, not carriers**, and it does not bear on C5 to C7: an assay
+  that detects absence in homozygotes need not resolve a halving in
+  heterozygotes.
+- Evidence: C — a clear positive result within a five-enzyme programme across
+  three diseases, with **no values, no reference range and no patient count**.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.
@@ -202,6 +214,16 @@ recessive pattern.
     tissue variability (C8) would predict exactly such overlap. **This is
     reasoning about the published numbers, not a finding**, and no ingested
     record proposes it.
+  - **And the spread among normals is independently on record.**
+    [Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes)
+    deliberately recruited "normal persons with **high and low** values of the
+    enzyme" as study groups — so wide variation among unaffected people was
+    taken for granted by 1971. That study also found a **common Km** across
+    carriers and normals alike, meaning the low-normal people differ from the
+    high-normal people in **how much** enzyme they have, not in what kind. If
+    normals vary that much quantitatively, a carrier at half of normal is hard
+    to pick out, which is Huijing's result. **The connection is reasoning, not
+    a finding in any record.**
   - **Huijing's "in contrast with the…" is cut off** in the record, so we do not
     even have the authors' own account of whom they were disagreeing with.
   - A one-page **letter** titled "Limit dextrinosis" appeared in the Journal of

@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase (Archives of Neurology 9(4):325-342, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "PMID:4957138", "10.2337/diab.14.6.333", "10.1542/peds.38.1.111", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "PMID:5317551", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "High liver glycogen in hereditary fructose intolerance (Gut 12(11):929-932, 1971)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase (Archives of Neurology 9(4):325-342, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "PMID:4957138", "10.2337/diab.14.6.333", "10.1542/peds.38.1.111", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "PMID:5317551", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "High liver glycogen in hereditary fructose intolerance (Gut 12(11):929-932, 1971)", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)"]
 updated: 2026-11-09
 ---
 
@@ -253,7 +253,10 @@ tests may indicate the type but cannot settle it.
 
 **C19.** Most glycogenoses appear to be inherited as autosomal recessives.
 - Subtype scope: unspecified
-- Supported by: [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) —
+- Supported by: [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells) —
+  limit dextrinosis "a defect inherited as an autosomal recessive trait", and
+  type IV similarly, stated **without hedging**;
+  [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) —
   "appear to be" and "most" are both the authors';
   [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study) — a
   three-generation pedigree "most consistent with a simple Mendelian recessive
@@ -261,7 +264,12 @@ tests may indicate the type but cannot settle it.
 - Contradicted or complicated by:
   [Wallis 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood) — a
   **sex-linked dominant** mode postulated for hepatic phosphorylase defect,
-  which is one of the exceptions "most" leaves room for
+  which is one of the exceptions "most" leaves room for. **Wagner 1971 appears
+  to resolve that case**: it describes type VIa as **X-chromosomal, patients
+  hemizygous deficient and mothers heterozygotes**, which accounts for the 1966
+  observations — affected children, carrier mothers, normal fathers and male
+  siblings — without needing "dominant". Neither record cites the other, and the
+  two diseases are not established to be the same entity.
 - Evidence: D — a hedged review statement plus one family study
 
 ## Evidence by subtype

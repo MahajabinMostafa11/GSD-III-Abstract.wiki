@@ -44,6 +44,7 @@ Progressive and adult-onset myopathy; muscle histology and ultrastructure; creat
 - [Schapira, Dreyfus & Schapira 1970 — Biochemistry of striated muscle in human disease](Schapira-1970-Biochemistry-Striated-Muscle) — A review chapter on muscle biochemistry in disease, with emphasis on the glycogen storage diseases and progressive muscular dystrophy; the record carries two sentences and a truncated title.
 - [Vuust 1970 — Glycogenosis type 3, Forbes' disease](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease) — Metadata-only Danish paper on type 3 glycogenosis in an infant boy, indexed for biopsy, differential diagnosis, prognosis, and enzyme measurement in erythrocytes, leukocytes, liver and muscle.
 - [Drash & Field 1971 — The glycogen storage diseases](Drash-1971-The-Glycogen-Storage-Diseases) — A 40-page review whose conclusion ties symptomatology to the organ involved, states that conclusive diagnosis requires enzyme assay of the involved tissue, that most types are autosomal recessive and many become less severe with age, and that no specific therapy exists.
+- [Wagner 1971 — Enzyme studies on white blood cells and their significance for genetics](Wagner-1971-Enzyme-Studies-White-Blood-Cells) — A leukocyte enzyme programme across five enzymes and three inherited diseases, reporting amylo-1,6-glucosidase lacking in the leukocytes of limit dextrinosis patients and the defect inherited as an autosomal recessive trait.
 
 ## See also
 
