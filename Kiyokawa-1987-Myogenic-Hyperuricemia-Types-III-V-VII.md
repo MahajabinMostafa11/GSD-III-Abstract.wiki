@@ -125,7 +125,7 @@ not have hyperuricemia.
 - [Myopathy in GSD III](Myopathy-In-GSD-III) · [Glycogen debranching
   enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III) ·
   [Theme — Other Systems](Theme-Other-Systems)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Shimizu, Mineo, Tarui et al. 1987](Shimizu-1987-Myogenic-Hyperuricemia-Scholar-Record) (the same paper's other corpus record).
 
 ## Ontology terms
 
