@@ -154,4 +154,4 @@ at all. See [Cultured cell systems](Cultured-Cell-Systems).
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
 - [Glycogenosis classification](Glycogenosis-Classification)
-- Further papers (passing mentions, no distinct claim): [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Veath, Paa, O'Brien & Bernett 1975](Veath-1975-Lysosomal-Storage-Skin-Biopsy-Ultrastructure).
+- Further papers (passing mentions, no distinct claim): [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Veath, Paa, O'Brien & Bernett 1975](Veath-1975-Lysosomal-Storage-Skin-Biopsy-Ultrastructure), [Nadjari et al. 1989](Nadjari-1989-Hepatomegaly-In-Utero-Type-III).

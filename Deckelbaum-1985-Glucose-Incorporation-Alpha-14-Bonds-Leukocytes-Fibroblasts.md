@@ -159,7 +159,7 @@ reading for debranching enzyme activity.
   own reliability argument.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [AGL gene](AGL-Gene)
   · [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis) (same-year, parallel assay-interference finding), [Mathieu & Maire 1986](Mathieu-1986-Possible-Prenatal-Diagnosis-Type-III).
+- Later papers in this wiki: [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis) (same-year, parallel assay-interference finding), [Mathieu & Maire 1986](Mathieu-1986-Possible-Prenatal-Diagnosis-Type-III), [Nadjari et al. 1989](Nadjari-1989-Hepatomegaly-In-Utero-Type-III).
 
 ## Ontology terms
 
