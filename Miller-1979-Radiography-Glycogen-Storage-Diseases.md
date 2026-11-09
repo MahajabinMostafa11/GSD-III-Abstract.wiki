@@ -113,6 +113,7 @@ subset of cases.
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — cardiac/skeletal
   muscle glycogen deposition on imaging.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
+- Later papers in this wiki: [Heyman 1985](Heyman-1985-Liver-Spleen-Scintigraphy-GSD).
 
 ## Ontology terms
 

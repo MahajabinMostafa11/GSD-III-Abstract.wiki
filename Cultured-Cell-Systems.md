@@ -153,4 +153,5 @@ record addresses it.**
 - [Theme — Models](Theme-Models)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
-- Further papers (passing mentions, no distinct claim): [Canine glycogenosis](Canine-Glycogenosis), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Huijing 1975](Huijing-1975-Glycogen-Metabolism-And-GSD-Review).
+- [Canine glycogenosis](Canine-Glycogenosis)
+- Further papers (passing mentions, no distinct claim): [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Huijing 1975](Huijing-1975-Glycogen-Metabolism-And-GSD-Review), [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis).

@@ -171,4 +171,4 @@ anywhere in this wiki.
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 
-- Further papers (passing mentions, no distinct claim): [GSD in Israel (cohort)](GSD-In-Israel-Cohort).
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort)

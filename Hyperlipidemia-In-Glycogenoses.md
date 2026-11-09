@@ -219,4 +219,5 @@ mixed-disease patients.
 - [Theme — Other Systems](Theme-Other-Systems)
 - [Theme — Hepatic Manifestations](Theme-Hepatic)
 
-- Further papers (passing mentions, no distinct claim): [Greene 1982](Greene-1982-Glycogen-Storage-Disease-Review), [Hematologic findings in GSD III](Hematologic-Findings-In-GSD-III), [Porter, Putnam, Benichou & Starzl 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia).
+- [Hematologic findings in GSD III](Hematologic-Findings-In-GSD-III)
+- Further papers (passing mentions, no distinct claim): [Greene 1982](Greene-1982-Glycogen-Storage-Disease-Review), [Porter, Putnam, Benichou & Starzl 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia).

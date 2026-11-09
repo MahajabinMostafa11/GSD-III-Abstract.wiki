@@ -261,6 +261,39 @@ type III disease.
   useful"), but no sensitivity/specificity data or comparison against
   enzyme assay.
 
+**C19.** The U-14C-glucose incorporation method can give a **false normal**
+reading for debranching enzyme activity in leukocytes, erythrocytes and
+fibroblasts, because the label may be incorporated into alpha-1,4 bonds
+(ordinary glycogen synthesis) rather than through the alpha-1,6 debranching
+reaction the assay is meant to measure.
+- Subtype scope: unspecified
+- Supported by: [Deckelbaum et al. 1985](Deckelbaum-1985-Glucose-Incorporation-Alpha-14-Bonds-Leukocytes-Fibroblasts)
+  — two patients confirmed deficient in all tissues by the classical
+  phosphorylase-limit-dextrin assay, yet normal in leukocytes, erythrocytes
+  and fibroblasts by the [14C]glucose method; a beta-amylolysis experiment
+  showing most of the patients' label sits in outer, unbranched chains
+  rather than near a branch point
+- Contradicted or complicated by: this directly complicates C11
+  ([Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes)'s
+  finding that the U-14C-glucose method separated carriers more effectively
+  than the phosphorylase-limit-dextrin method) and C17
+  ([Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells)'s leukocyte
+  result): if the method can read normal in genuinely deficient cells, its
+  apparent sensitivity advantage for carrier detection, and any "activity
+  present" reading in a patient, both become harder to interpret. A second,
+  parallel assay-interference problem is reported the same year in
+  fibroblasts rather than blood cells: [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis)
+  find that the classical phosphorylase-limit-dextrin assay itself fails in
+  fibroblasts because acid alpha-glucosidase interferes with it — the
+  opposite failure direction (a false normal from interference, rather than
+  a false normal from measuring the wrong reaction), but the same lesson:
+  no single-tissue, single-method enzyme reading should be trusted without
+  ruling out interference.
+- Evidence: C — two patients with converging controls (Tris inhibition, pH
+  curve), but no numeric activity values are given, and the alpha-1,4
+  incorporation mechanism is the authors' interpretation rather than a
+  directly observed enzymatic species.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -377,4 +410,5 @@ tissue.
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
-- Further papers (passing mentions, no distinct claim): [Cohn, Henningsen, Wang, Jensen, Svejgaard & Hauge 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency), [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis), [Garatun-Tjeldstø & Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-PubMed-Record), [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III), [Hsia, Ryan, Krmpotik & Justice 1970](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts), [Huijing, Obbink & Van Creveld 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-PubMed-Record), [Leont'ev, Karmanskii, Rozenfel'd, Sheliapina & Chibisov 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III), [Limbeck & Kelley 1965](Limbeck-1965-Double-Barrel-Glucagon-Test), [Lundblad, Lundsten, Svensson, Hager & Lennartson 1978](Lundblad-1978-Urinary-Oligosaccharides-GSD-II-III), [Waaler, Garatun-Tjeldstø & Moe 1970](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record), [Moe, Waaler & Garatun-Tjeldstø 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus), [Pieniążek, Pronicka, Miłoszewska, Maciejko & Gruszczyńska 1983](Pieniazek-1983-Debranching-Enzyme-Leukocytes-Erythrocyte-Glycogen), [Sakurai, Tosaka, Mori, Imura & Aoki 1974](Sakurai-1974-Glycogenosis-Type-II-Fourth-Autopsy-Japan), [Shin, Ungar, Rieth & Endres 1984](Shin-1984-Simple-Assay-Heterozygotes-Erythrocytes), [Strande, Ceh, Svenkerud & Hauge 1976](Strande-1976-Glycogenosis-Type-III-In-The-Dog), [Taylor & Whelan 1966](Taylor-1966-New-Substrate-For-Amylo-16-Glucosidase).
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
+- Further papers (passing mentions, no distinct claim): [Cohn, Henningsen, Wang, Jensen, Svejgaard & Hauge 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency), [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis), [Garatun-Tjeldstø & Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-PubMed-Record), [Hsia, Ryan, Krmpotik & Justice 1970](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts), [Huijing, Obbink & Van Creveld 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-PubMed-Record), [Leont'ev, Karmanskii, Rozenfel'd, Sheliapina & Chibisov 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III), [Limbeck & Kelley 1965](Limbeck-1965-Double-Barrel-Glucagon-Test), [Lundblad, Lundsten, Svensson, Hager & Lennartson 1978](Lundblad-1978-Urinary-Oligosaccharides-GSD-II-III), [Waaler, Garatun-Tjeldstø & Moe 1970](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record), [Moe, Waaler & Garatun-Tjeldstø 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus), [Pieniążek, Pronicka, Miłoszewska, Maciejko & Gruszczyńska 1983](Pieniazek-1983-Debranching-Enzyme-Leukocytes-Erythrocyte-Glycogen), [Sakurai, Tosaka, Mori, Imura & Aoki 1974](Sakurai-1974-Glycogenosis-Type-II-Fourth-Autopsy-Japan), [Shin, Ungar, Rieth & Endres 1984](Shin-1984-Simple-Assay-Heterozygotes-Erythrocytes), [Strande, Ceh, Svenkerud & Hauge 1976](Strande-1976-Glycogenosis-Type-III-In-The-Dog), [Taylor & Whelan 1966](Taylor-1966-New-Substrate-For-Amylo-16-Glucosidase).

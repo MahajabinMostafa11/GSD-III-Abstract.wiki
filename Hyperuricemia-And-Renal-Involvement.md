@@ -135,4 +135,5 @@ unclassified, or comparator cases.
 - [Theme — Other Systems](Theme-Other-Systems)
 - [Theme — Hepatic Manifestations](Theme-Hepatic)
 
-- Further papers (passing mentions, no distinct claim): [Greene 1982](Greene-1982-Glycogen-Storage-Disease-Review), [Hematologic findings in GSD III](Hematologic-Findings-In-GSD-III), [Kao, Coleman & Pizzo 1980](Kao-1980-Bleeding-Diathesis-GSD-I-Platelet-Aggregation), [Miller, Stanley & Gates 1979](Miller-1979-Radiography-Glycogen-Storage-Diseases).
+- [Hematologic findings in GSD III](Hematologic-Findings-In-GSD-III)
+- Further papers (passing mentions, no distinct claim): [Greene 1982](Greene-1982-Glycogen-Storage-Disease-Review), [Kao, Coleman & Pizzo 1980](Kao-1980-Bleeding-Diathesis-GSD-I-Platelet-Aggregation), [Miller, Stanley & Gates 1979](Miller-1979-Radiography-Glycogen-Storage-Diseases).

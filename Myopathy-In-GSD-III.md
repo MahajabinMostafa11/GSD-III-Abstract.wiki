@@ -303,6 +303,18 @@ glycolytic block specific to glycogen-derived substrate.
   electrophysiological, histopathological and biochemical evidence,
   though individual numeric values are not given.
 
+**C20.** Excessive protein catabolism has been suggested as a possible
+explanation for the muscle weakness and wasting seen in debrancher
+deficiency (type III), alongside myophosphorylase (type V) and acid
+maltase (type II) deficiency.
+- Subtype scope: mixed-pooled
+- Supported by: [Cornelio & Di Donato 1985](Cornelio-1985-Myopathies-Due-To-Enzyme-Deficiencies)
+  — reported as a suggestion from elsewhere in the field, with no citation
+  or supporting data of its own
+- Contradicted or complicated by: none ingested
+- Evidence: D — a review's unsourced characterization, not a measured
+  result; no patient data in this record supports it directly
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested — **and this is now the sharpest
@@ -419,4 +431,5 @@ forbid. The observation is recorded; the inference is not made.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
-- Further papers (passing mentions, no distinct claim): [Brooks, Alleyne & Miller 1972](Brooks-1972-Gross-Cardiac-Involvement-GSD-III), [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III), [DiMauro & Rowland 1983](DiMauro-1983-Glycogen-Storage-Diseases-Muscle-Genetic-Problems), [Farmer 1982](Farmer-1982-Laboratory-Diagnosis-Neuromuscular-GSD), [Gautier, Loth & Pernot 1978](Gautier-1978-Myocardiopathies-Of-Glycogenosis), [Hoek, Rohm, Potgieter, Oosthuysen & de Waal 1984](Hoek-1984-Glycogen-Storage-Disease-Type-III-Case-Report), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Leont'ev, Karmanskii, Rozenfel'd, Sheliapina & Chibisov 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III), [McAdams, Hug & Bove 1974](McAdams-1974-Morphologic-Diagnosis-Criteria), [Miller, Alleyne & Brooks 1972](Miller-1972-Gross-Cardiac-Involvement-Full-Abstract), [Waaler, Garatun-Tjeldstø & Moe 1970](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record), [Rowland, Fahn & Schotland 1963](Rowland-1963-McArdles-Disease-Review), [Schapira, Dreyfus & Schapira 1970](Schapira-1970-Biochemistry-Striated-Muscle), [Slonim, Coleman & Moses 1984](Slonim-1984-Myopathy-Growth-Failure-High-Protein-Enteral-Therapy), [Strande, Rafiquzzaman, Svenkerud & Hauge 1976](Strande-1976-Glycogenosis-In-The-Dog), [Taylor & Whelan 1966](Taylor-1966-New-Substrate-For-Amylo-16-Glucosidase), [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease), [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record), [Yudkoff, Nissim, Stanley, Baker & Segal 1984](Yudkoff-1984-Glucose-Infusions-Glycine-Kinetics-Nitrogen-Metabolism).
+- [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
+- Further papers (passing mentions, no distinct claim): [Brooks, Alleyne & Miller 1972](Brooks-1972-Gross-Cardiac-Involvement-GSD-III), [DiMauro & De Vivo 1985](DeVivo-1985-Disorders-Of-Glycogen-Metabolism), [DiMauro & Rowland 1983](DiMauro-1983-Glycogen-Storage-Diseases-Muscle-Genetic-Problems), [Farmer 1982](Farmer-1982-Laboratory-Diagnosis-Neuromuscular-GSD), [Gautier, Loth & Pernot 1978](Gautier-1978-Myocardiopathies-Of-Glycogenosis), [Hoek, Rohm, Potgieter, Oosthuysen & de Waal 1984](Hoek-1984-Glycogen-Storage-Disease-Type-III-Case-Report), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Leont'ev, Karmanskii, Rozenfel'd, Sheliapina & Chibisov 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III), [McAdams, Hug & Bove 1974](McAdams-1974-Morphologic-Diagnosis-Criteria), [Miller, Alleyne & Brooks 1972](Miller-1972-Gross-Cardiac-Involvement-Full-Abstract), [Waaler, Garatun-Tjeldstø & Moe 1970](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record), [Rowland, Fahn & Schotland 1963](Rowland-1963-McArdles-Disease-Review), [Schapira, Dreyfus & Schapira 1970](Schapira-1970-Biochemistry-Striated-Muscle), [Slonim, Coleman & Moses 1984](Slonim-1984-Myopathy-Growth-Failure-High-Protein-Enteral-Therapy), [Strande, Rafiquzzaman, Svenkerud & Hauge 1976](Strande-1976-Glycogenosis-In-The-Dog), [Taylor & Whelan 1966](Taylor-1966-New-Substrate-For-Amylo-16-Glucosidase), [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease), [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record), [Yudkoff, Nissim, Stanley, Baker & Segal 1984](Yudkoff-1984-Glucose-Infusions-Glycine-Kinetics-Nitrogen-Metabolism).

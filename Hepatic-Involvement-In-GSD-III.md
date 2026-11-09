@@ -303,6 +303,18 @@ another disorder.
   confirmed type III patients in the corpus, in a series with consistent
   enzyme confirmation.
 
+**C23.** Liver-spleen scintigraphy (Tc-99m sulfur colloid scan), while not
+specific to any one GSD type, shows characteristic features useful for
+considering a liver glycogenosis diagnosis, is useful for sequential
+follow-up, and a focal defect on the scan should prompt long-term
+surveillance for hepatocellular adenocarcinoma.
+- Subtype scope: mixed-pooled — six patients with type I, III, IV, and
+  probably VI disease, not individuated by type
+- Supported by: [Heyman 1985](Heyman-1985-Liver-Spleen-Scintigraphy-GSD)
+- Contradicted or complicated by: none ingested
+- Evidence: C — a pooled series across GSD types, with no type-III-specific
+  breakdown, scan finding, or adenocarcinoma case count given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is

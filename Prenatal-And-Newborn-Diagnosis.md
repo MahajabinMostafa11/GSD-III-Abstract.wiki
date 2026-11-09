@@ -70,6 +70,19 @@ child.
   result** for GSD III, closing the open question C2 could only pose.
   One family, one pregnancy; not yet a validated test across a cohort.
 
+**C4.** The classical limit-dextrin debranching assay fails to detect the
+deficiency in cultured fibroblasts from type III patients because acid
+alpha-glucosidase interferes with the same substrate; removing that
+interference restores a clear patient/heterozygote/control split, and the
+same fix extends to amniotic fluid cells and chorionic villi, making both
+first- and second-trimester prenatal diagnosis feasible.
+- Subtype scope: unspecified
+- Supported by: [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a methods-demonstration result with a clear mechanistic
+  explanation, but no patient counts, numeric values, or an actual
+  pregnancy outcome are reported (contrast C3).
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. For GSD III as a whole, the
@@ -114,4 +127,5 @@ at all. See [Cultured cell systems](Cultured-Cell-Systems).
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
-- Further papers (passing mentions, no distinct claim): [Glycogenosis classification](Glycogenosis-Classification), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Veath, Paa, O'Brien & Bernett 1975](Veath-1975-Lysosomal-Storage-Skin-Biopsy-Ultrastructure).
+- [Glycogenosis classification](Glycogenosis-Classification)
+- Further papers (passing mentions, no distinct claim): [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Veath, Paa, O'Brien & Bernett 1975](Veath-1975-Lysosomal-Storage-Skin-Biopsy-Ultrastructure).
