@@ -315,6 +315,18 @@ surveillance for hepatocellular adenocarcinoma.
 - Evidence: C — a pooled series across GSD types, with no type-III-specific
   breakdown, scan finding, or adenocarcinoma case count given.
 
+**C24.** Hypoglycemia in type III can cause transient acute cortical
+blindness, with transient high-voltage EEG slowing over both occipital
+areas.
+- Subtype scope: unspecified
+- Supported by: [Dinari et al. 1987](Dinari-1987-Transient-Cortical-Blindness-Hypoglycemia)
+  — a 7-year-old boy, two episodes; the second such case the authors'
+  department had seen in 5 years (diagnosis of the first case not
+  stated)
+- Contradicted or complicated by: none ingested
+- Evidence: D — one patient, two episodes, no blood glucose values given
+  for either episode.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
