@@ -409,5 +409,10 @@ subtype distinction and treat type III as one group.
 - [Lemonnier 1984](Lemonnier-1984-Genetic-Heterogeneity-Diagnosis-Hepatic-Glycogenoses)
   — a further enzyme-based classificatory review of four hepatic GSD
   types
+- [Sanders 1984](Sanders-1984-Teenager-Hepatic-Filling-Defect) —
+  type I vs. type III as a differential diagnosis, worked up by CT
+  imaging
+- [Schaub 1984](Schaub-1984-Metabolic-Myopathies-Childhood-Review) —
+  a brief summarized review of hereditary muscle metabolic disorders
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

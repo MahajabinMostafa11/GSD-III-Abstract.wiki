@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/hepatic, intervention/diet, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590", "PMID:6813261", "WOS:A1982PG27800001", "10.1002/ana.410110417", "PMID:7049057", "PMID:6409953", "10.1016/0022-3913(83)90397-9", "PMID:6406667"]
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590", "PMID:6813261", "WOS:A1982PG27800001", "10.1002/ana.410110417", "PMID:7049057", "PMID:6409953", "10.1016/0022-3913(83)90397-9", "PMID:6406667", "10.1016/s0022-3476(84)80075-x", "PMID:6438290"]
 updated: 2026-11-09
 ---
 
@@ -154,6 +154,21 @@ patients (types I and III) has been described.
   outcome, tolerability, or comparison to nasogastric feeding
   recoverable.
 
+**C11.** In 7 patients with debrancher-deficiency myopathy (4 with
+growth failure), high-protein nocturnal enteral therapy for 8-42
+months produced improved activity/endurance in all 7, muscle strength
+improvement in 5 of 7, EMG normalization in 2 of 7, ECG normalization
+in 1 of 7, and dramatic growth-rate improvement in all 4
+growth-failure patients.
+- Subtype scope: unspecified
+- Supported by: [Slonim 1984](Slonim-1984-Myopathy-Growth-Failure-High-Protein-Enteral-Therapy)
+- Contradicted or complicated by: none ingested; confirms and
+  substantially extends C8 ([Burr 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition))
+  across a much larger series
+- Evidence: B — by far the corpus's largest treatment-reversal series
+  (7 patients), with multiple quantified sub-outcomes, though no
+  individual patient data or control group is given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
@@ -204,6 +219,8 @@ pooling with type I.
   and nocturnal intragastric infusion for life-threatening hepatomegaly
 - [Burr 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition)
   — high-protein nocturnal intragastric therapy reversing myopathy
+- [Slonim 1984](Slonim-1984-Myopathy-Growth-Failure-High-Protein-Enteral-Therapy)
+  — a seven-patient confirmation with a cardiac outcome dimension
 - [Janick 1983](Janick-1983-Diet-Growth-Children-GSD-I-III) — quantified
   body-composition shift (arm muscle area up, skinfold thickness down)
   from combined daytime/nocturnal feeding

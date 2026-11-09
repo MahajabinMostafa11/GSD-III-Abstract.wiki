@@ -154,6 +154,9 @@ myopathy workups.
 
 ## Connections
 
+- [Singer 1984](Singer-1984-Clinical-Varieties-Neuromuscular-Debrancher-Deficiency)
+  — the same research group's follow-up, with explicit misdiagnosis
+  examples and a congenital-onset counterpart case.
 - [Myopathy in GSD III](Myopathy-In-GSD-III) — the single strongest
   myopathy series in the corpus: 5 adults, multiple convergent
   histopathological and biochemical techniques, and an explicit argument

@@ -116,6 +116,9 @@ mechanism underlying debrancher deficiency myopathy.
 
 ## Connections
 
+- [Slonim 1984](Slonim-1984-Myopathy-Growth-Failure-High-Protein-Enteral-Therapy)
+  — the same research group's seven-patient confirmation, with
+  quantified sub-outcomes and a cardiac (ECG) dimension.
 - [Myopathy in GSD III](Myopathy-In-GSD-III) — the corpus's **first
   reported reversal**, rather than mere description, of a muscle
   manifestation of debrancher deficiency, substantially extending this
