@@ -143,6 +143,9 @@ and a trend toward normalization of the lipoprotein spectrum.
   [Tabolin 1977](Tabolin-1977-Diagnosis-Hepatic-Glycogen-Disease) — the
   other records from the same Rozenfel'd/Chibisov author circle; whether
   any share this patient is unresolved.
+- [Rosenfeld 1980](Rosenfeld-1980-Serum-Lipoproteins-GSD-17-Patients) —
+  the same circle's later, larger (5 type III patients) lipoprotein
+  series, possibly but not confirmedly overlapping in patients.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic) ·
   [Theme — Other Systems](Theme-Other-Systems) ·
   [Theme — Treatment and Management](Theme-Treatment-And-Management)

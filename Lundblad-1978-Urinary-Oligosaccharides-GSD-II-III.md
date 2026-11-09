@@ -134,6 +134,9 @@ generally assumed.
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
   — another accessible-specimen (here, urine rather than blood) diagnostic
   route, alongside this corpus's blood-cell-based approaches.
+- [Ng 1980](Ng-1980-Abnormal-Urinary-Oligosaccharide-Pattern-Type-III) —
+  a second, type-III-specific urinary oligosaccharide record, with no
+  structural or quantitative detail of its own.
 - [GSD III](GSD-III) · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
 ## Ontology terms

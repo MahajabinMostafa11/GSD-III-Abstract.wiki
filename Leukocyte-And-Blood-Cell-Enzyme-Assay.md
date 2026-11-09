@@ -325,6 +325,9 @@ tissue.
   record: a single adult female case diagnosed by glycoside hydrolase
   deficiency assayed in both erythrocytes and liver, with no values
   recoverable from the metadata-only abstract.
+- [Miyaji 1980](Miyaji-1980-Erythrocyte-Glycogen-Determination-Method) — a
+  metadata-only methods paper for erythrocyte glycogen (rather than
+  enzyme) measurement, with no application result recoverable.
 
 ## Related
 

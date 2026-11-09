@@ -405,6 +405,9 @@ applied.
   comparative statement for type III specifically
 - [Schaub 1979](Schaub-1979-Hereditary-Storage-Diseases-Liver) — spleen
   size normal in the beginning, for the glycogenoses as a class
+- [Méndez Aparicio 1980](MendezAparicio-1980-Glycogen-Storage-Disease-Amylo-16-Glucosidase)
+  — hepatomegaly at birth evolving to splenomegaly, with periportal
+  fibrosis on histology
 - [Inui 1980](Inui-1980-Alpha-Ketoglutaric-Aciduria-Type-I-Glycogenosis),
   [Kao 1980](Kao-1980-Bleeding-Diathesis-GSD-I-Platelet-Aggregation),
   [Lange 1980](Lange-1980-Type-Ib-GSD-Glucose-6-Phosphate-Translocase) —

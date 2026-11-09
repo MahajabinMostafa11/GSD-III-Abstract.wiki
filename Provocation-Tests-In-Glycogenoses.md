@@ -239,6 +239,18 @@ limit dextrinosis.
   test used and its result are unknown. This claim says that functional testing
   was part of the work, nothing about what it showed.
 
+**C18.** In a confirmed infant, glycolysis tests (hexose or alanine load)
+produced blood lactate elevation, and gluconeogenesis tests (hexose,
+alanine or glycerol load) produced blood glucose elevation, alongside the
+familiar fed/fasted glucagon-test dichotomy.
+- Subtype scope: unspecified
+- Supported by: [Méndez Aparicio 1980](MendezAparicio-1980-Glycogen-Storage-Disease-Amylo-16-Glucosidase)
+- Contradicted or complicated by: none ingested; it reproduces and extends
+  [Hug 1962](Hug-1962-Glucagon-Tolerance-Test)'s fed/fasted pattern with a
+  broader functional panel
+- Evidence: C — one confirmed patient, a full test panel, but no numeric
+  values given for any individual test.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -363,6 +375,7 @@ not have a debrancher defect at all.
 ## Related
 
 - [GSD III](GSD-III)
+- [Méndez Aparicio 1980](MendezAparicio-1980-Glycogen-Storage-Disease-Amylo-16-Glucosidase)
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)

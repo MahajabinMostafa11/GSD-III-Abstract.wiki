@@ -6,7 +6,7 @@ up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, theme/hepatic, subtype/unspecified]
 evidence: B
 lifecycle: active
-sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Glucose-6-Phosphatase deficiency and hyperlipaemia (Clinica Chimica Acta 30(3):775-778, 1970)", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "PMID:210590"]
+sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Glucose-6-Phosphatase deficiency and hyperlipaemia (Clinica Chimica Acta 30(3):775-778, 1970)", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "PMID:210590", "title:60b19be3e1e1"]
 updated: 2026-11-09
 ontology_id: HP:0003077
 ontology_label: Hyperlipidemia
@@ -149,11 +149,30 @@ normalization of the lipoprotein spectrum alongside clinical improvement.
   confirmed GSD III patient**, with a treatment response, but one patient,
   no values given beyond "increased," and no causal mechanism established.
 
+**C10.** Across a 17-patient series typed by tolerance-test curves and
+liver biopsy (7 type I, 5 type III, 1 type VI, 4 type IX/X),
+hyperlipoproteinaemia occurred in virtually all patients, with a
+type-specific pattern: type I showed Fredrickson HLP types 2b and 4 with
+markedly elevated Sf 100-400 and Sf 20-100 lipoprotein; type III showed
+HLP type 2b with a distinguishing enhancement of Sf 12-20 lipoprotein not
+seen in the other types; type VI and IX(X) showed HLP type 2a.
+- Subtype scope: mixed-reported — five type III patients within a
+  17-patient, four-type series
+- Supported by: [Rosenfeld 1980](Rosenfeld-1980-Serum-Lipoproteins-GSD-17-Patients)
+- Contradicted or complicated by: none ingested; it substantially extends
+  C9's single-patient LDL/VLDL elevation with a larger series and a
+  specific lipoprotein-fraction signature (Sf 12-20) for type III
+- Evidence: B — the corpus's best-powered confirmed-type-III lipid
+  finding (5 patients), with a specific, type-discriminating lipoprotein
+  signature; individual concentration values are not given, and possible
+  patient overlap with this group's earlier (1978) report is unresolved.
+
 ## Evidence by subtype
 
-**IIIa, IIIb, IIIc, IIId:** nothing ingested. **Type III as a whole:** C9 is
-now the one confirmed-type-III lipid finding on this page; C1-C8 concern
-other, unclassified, or mixed-disease patients.
+**IIIa, IIIb, IIIc, IIId:** nothing ingested. **Type III as a whole:** C9
+and C10 are now the confirmed-type-III lipid findings on this page, with
+C10 by far the larger series; C1-C8 concern other, unclassified, or
+mixed-disease patients.
 
 ## Open questions and disputes
 
@@ -190,6 +209,9 @@ other, unclassified, or mixed-disease patients.
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Leont'ev 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III) — the
   first confirmed-type-III lipid measurement in the corpus
+- [Rosenfeld 1980](Rosenfeld-1980-Serum-Lipoproteins-GSD-17-Patients) — a
+  17-patient series from the same research circle, by far the
+  best-powered type III lipid finding in the corpus
 - [Dietary management](Dietary-Management) — cholestyramine as a new
   treatment element
 - [Theme — Other Systems](Theme-Other-Systems)
