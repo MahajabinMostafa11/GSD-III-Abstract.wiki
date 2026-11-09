@@ -6,7 +6,7 @@ up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, theme/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)"]
+sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919"]
 updated: 2026-11-09
 ontology_id: HP:0002149
 ontology_label: Hyperuricemia
@@ -43,6 +43,18 @@ glycogenosis.
   "several", and **no established disease type**. Nothing here applies to GSD
   III without further evidence.
 
+**C2.** Gout, clinically and radiologically evident, occurred in an adult with
+glucose-6-phosphatase deficiency.
+- Subtype scope: other-disease — the patient had **type I**, not type III
+- Supported by: [Brombacher 1964](Brombacher-1964-Two-Adult-Patients-GSD) — the
+  second of two adult women in that report; uric acid is a major-topic MeSH
+  heading for the record
+- Contradicted or complicated by: the **type III** patient in the same report,
+  in whom **no gout or urate abnormality is reported**. The two patients are
+  the contrast, and the finding belongs to the type I one.
+- Evidence: D — one patient, no urate value, and explicitly not a GSD III
+  finding
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. Nor is there any evidence for
@@ -52,7 +64,10 @@ unclassified glycogenosis.
 ## Open questions and disputes
 
 - **Does hyperuricemia occur in GSD III at all?** The corpus as ingested does
-  not say. The one record here is not a GSD III case.
+  not say. Neither record here is a GSD III case: one patient was never
+  classified, and the other had type I. In the single report that studied a
+  type III and a type I patient side by side, the urate findings were in the
+  **type I** patient.
 - **No mechanism is on record.** Nothing ingested links glycogen metabolism,
   lactate, or purine turnover to urate production or renal handling in these
   diseases.
@@ -69,7 +84,8 @@ unclassified glycogenosis.
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — the
   other metabolic derangement in the same patient
-- [GSD I](GSD-I) — the type the one record's clinical picture suggested
+- [GSD I](GSD-I) — the type both records point to
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Theme — Other Systems](Theme-Other-Systems)
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

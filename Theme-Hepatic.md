@@ -25,6 +25,7 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) — What the corpus reports about the liver in GSD III: hepatomegaly, hypoglycemia, liver histology and the hepatic presentation of the disease.
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — Raised blood lipids reported in glycogen storage disease, and what the corpus does and does not establish about them in GSD III.
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement) — Raised serum uric acid, uric acid calculi and other renal findings reported in the glycogenoses.
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome) — How GSD III evolves over a patient's life: survival into adulthood, the course of hepatomegaly, and what the corpus does and does not record about long-term outcome.
 
 ### Entities
 
@@ -37,6 +38,8 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
 - [Hug, Krill, Perrin & Guest 1963 — Cori's disease: report of a case](Hug-1963-Coris-Disease-Case-Report) — A 3-year-old girl presenting with hepatomegaly, diagnosed as amylo-1,6-glucosidase deficiency by repeated glucagon tolerance tests, a galactose tolerance test, histology and biochemical tissue analysis.
 - [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
+- [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
+- [Clement 1964 — Cori's type III glycogenosis and hypoglycemia caused by hypersensitivity to insulin](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity) — Metadata-only French report linking Cori's type III glycogenosis to hypoglycemia from insulin hypersensitivity, indexed for insulin antibodies.
 
 ## See also
 

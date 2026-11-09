@@ -6,7 +6,7 @@ up: "[[Theme-Hepatic]]"
 tags: [theme/hepatic, system/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)"]
+sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401"]
 updated: 2026-11-09
 ontology_id: HP:0002240
 ontology_label: Hepatomegaly
@@ -108,6 +108,28 @@ as type I and still yield no demonstrable enzyme defect on liver biopsy.
   enzyme was among them — which is what would be needed to exclude type III —
   is not stated.
 
+**C7.** Hepatomegaly in GSD III can regress over years while metabolic
+abnormality persists.
+- Subtype scope: unspecified
+- Supported by: [Brombacher 1964](Brombacher-1964-Two-Adult-Patients-GSD) — an
+  adult woman with type III whose originally very big liver had decreased in
+  volume, with "important abnormalities in the metabolism" still present
+- Contradicted or complicated by: the type I patient in the same report, whose
+  liver remained enlarged
+- Evidence: C — one patient, no liver measurement, no interval given. Developed
+  further on [Natural history and adult outcome](Natural-History-And-Adult-Outcome).
+
+**C8.** Hypoglycemia in type III has been attributed to hypersensitivity to
+insulin.
+- Subtype scope: unspecified
+- Supported by: [Clement 1964](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity)
+  — the claim is made **in the paper's title**, and the record is indexed for
+  insulin and insulin antibodies
+- Contradicted or complicated by: none ingested
+- Evidence: D — **metadata-only.** The record has no abstract, so there is no
+  patient, no measurement and no argument behind the assertion. It is recorded
+  because the claim was made, and it is not treated as established.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
@@ -132,6 +154,11 @@ applied.
   to being demonstrable on provocation (C4). One record reports "profound
   hypoglycemia" and recurrent acidotic attacks, but in an unclassified patient
   ([Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect)).
+- **An endocrine thread the corpus opens and drops.** C8 attributes
+  hypoglycemia in type III to insulin hypersensitivity, in a title and nothing
+  more. Several later records in this batch are titled for insulin and glucagon
+  secretion and for endocrine change in the hepatic glycogenoses, and belong
+  here when ingested.
 - **A diagnostic gap the corpus states plainly.** C6 is a case the enzymatic
   classification could not place at all. It is a caution against reading the
   classification of this period as complete, and against treating a clinical
@@ -146,6 +173,7 @@ applied.
   — the attempt to avoid liver biopsy
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Myopathy in GSD III](Myopathy-In-GSD-III) — the other half of the tissue question
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement)
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
 - [GSD I](GSD-I) — the other hepatic glycogenosis, and the main differential

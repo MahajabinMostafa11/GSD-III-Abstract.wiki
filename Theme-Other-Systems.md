@@ -28,6 +28,8 @@ Growth and endocrine changes; bone and dental findings; renal involvement; repro
 ### Source summaries
 
 - [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
+- [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
+- [Clement 1964 — Cori's type III glycogenosis and hypoglycemia caused by hypersensitivity to insulin](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity) — Metadata-only French report linking Cori's type III glycogenosis to hypoglycemia from insulin hypersensitivity, indexed for insulin antibodies.
 
 ## See also
 

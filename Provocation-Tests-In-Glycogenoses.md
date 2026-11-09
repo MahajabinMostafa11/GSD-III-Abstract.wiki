@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)"]
+sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919"]
 updated: 2026-11-09
 ---
 
@@ -211,6 +211,13 @@ not have a debrancher defect at all.
   faithfully ([Hug 1962](Hug-1962-Glucagon-Tolerance-Test),
   [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)). Both sides
   are small and uncontrolled; the corpus does not settle it.
+- **A third record indexes all three agents and reports none of their
+  results.** [Brombacher 1964](Brombacher-1964-Two-Adult-Patients-GSD) carries
+  `*Epinephrine`, `*Galactose` and `*Glucagon` as major-topic MeSH headings, so
+  all three challenges were part of its "thorough biochemical investigation" of
+  an adult type III patient and an adult type I patient — and **not one result
+  appears in the abstract**. The corpus keeps showing these tests being used
+  and keeps withholding what they showed.
 - **Adrenalin joins glucagon and epinephrine as a challenge agent** in
   [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect).
   The corpus uses "adrenalin" and "epinephrine" for what is presumably the same

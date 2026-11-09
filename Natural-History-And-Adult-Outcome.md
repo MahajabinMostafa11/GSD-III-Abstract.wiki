@@ -1,0 +1,115 @@
+---
+type: concept
+title: "Natural history and adult outcome"
+description: "How GSD III evolves over a patient's life: survival into adulthood, the course of hepatomegaly, and what the corpus does and does not record about long-term outcome."
+up: "[[Theme-Epidemiology-And-Natural-History]]"
+tags: [theme/epidemiology, theme/hepatic, population/adult, subtype/unspecified]
+evidence: C
+lifecycle: seed
+sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)"]
+updated: 2026-11-09
+---
+
+# Natural history and adult outcome
+
+What happens to people with [GSD III](GSD-III) over time: whether they reach
+adulthood, what changes, and what does not.
+
+## Overview
+
+Almost all of the corpus's early patients are small children — three years old
+in several records — which makes the one ingested report of **adult** patients
+disproportionately informative. In it, a woman with established debranching
+enzyme deficiency was restudied after "an interval of many years", and her
+liver, **originally very big, had decreased in volume** while her metabolic
+abnormalities persisted
+([Brombacher 1964](Brombacher-1964-Two-Adult-Patients-GSD)).
+
+That single observation is the whole of the corpus's natural-history content
+for GSD III so far, apart from one reviewer's hedged impression that the
+disease is milder than type II and that "the outlook is also more" — a sentence
+the record cuts off before its adjective
+([McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review)).
+
+The page is a seed, graded **C** on the strength of one longitudinal
+observation in one patient, and should not be read as describing a course.
+
+## Claims
+
+**C1.** People with GSD III survive into adulthood.
+- Subtype scope: unspecified
+- Supported by: [Brombacher 1964](Brombacher-1964-Two-Adult-Patients-GSD) — an
+  adult woman with type III debranching enzyme deficiency, established by
+  biochemical investigation
+- Contradicted or complicated by: none ingested
+- Evidence: C — one patient, but the observation is direct and the diagnosis is
+  stated as the conclusion of a thorough investigation. Survival to adulthood
+  is not a quantity here: **no age, survival figure or cohort is reported.**
+
+**C2.** Hepatomegaly in GSD III can regress: a liver originally described as
+very big had decreased in volume when restudied many years later.
+- Subtype scope: unspecified
+- Supported by: [Brombacher 1964](Brombacher-1964-Two-Adult-Patients-GSD)
+- Contradicted or complicated by: the **type I** patient in the same report,
+  whose liver was **still enlarged** at the later study — a contrast within one
+  paper, and the reason the observation is interesting
+- Evidence: C — a single patient, with **no liver size measurement, no method
+  of assessment, and no interval length** given. "Very big" and "decreased in
+  volume" are the record's only quantities.
+
+**C3.** Metabolic abnormality persists even where hepatomegaly regresses.
+- Subtype scope: unspecified
+- Supported by: [Brombacher 1964](Brombacher-1964-Two-Adult-Patients-GSD) —
+  "important abnormalities in the metabolism" still existed alongside the
+  reduced liver volume
+- Contradicted or complicated by: none ingested
+- Evidence: C — same patient; the abnormalities are named only as "important"
+  and no value is given. The claim's value is that **organ size and
+  biochemistry dissociate**, which is a warning against reading clinical
+  improvement as biochemical correction.
+
+**C4.** The outlook in type III appears better than in type II.
+- Subtype scope: unspecified
+- Supported by: [McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review) —
+  "would appear to be similar although milder than that seen in type II. The
+  outlook is also more"
+- Contradicted or complicated by: the same record states in the same breath
+  that the clinical picture in type III "is not well defined"
+- Evidence: D — **the sentence is cut off before its adjective.** "The outlook
+  is also more" is as much as the corpus carries, so even the direction of the
+  comparison is supplied by the reader. Recorded at D as a period impression
+  only, and not to be cited as prognosis.
+
+## Evidence by subtype
+
+**IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
+distinguishes a subtype. Given that the subtypes differ in which tissues are
+involved, a natural history that does not distinguish them cannot be assumed to
+apply to any of them.
+
+## Open questions and disputes
+
+- **Why would a liver get smaller?** No mechanism is offered in the record, and
+  no other ingested record bears on it.
+- **Is C2 typical or exceptional?** One patient. The corpus contains no cohort,
+  no registry and no series followed over time.
+- **Nothing on the adult phenotype beyond the liver.** No ingested record
+  reports muscle, cardiac, growth or neurological status in an adult with
+  confirmed GSD III.
+- **Nothing on mortality.** No deaths, survival curves or causes of death
+  appear in the ingested records for GSD III.
+- **C4 is an artefact of truncation** as much as a finding. It is flagged here
+  so that no later page treats it as a prognostic statement.
+
+## Related
+
+- [GSD III](GSD-III)
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) — the organ
+  whose course C2 describes
+- [Myopathy in GSD III](Myopathy-In-GSD-III) — where the same reviewer's
+  "milder" impression is recorded
+- [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
+- [GSD I](GSD-I) — the contrast case in C2
+- [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the comparator in C4
+- [Glycogenosis classification](Glycogenosis-Classification)
+- [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)

@@ -52,6 +52,8 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 - [Hug, Krill, Perrin & Guest 1963 — Cori's disease: report of a case](Hug-1963-Coris-Disease-Case-Report) — A 3-year-old girl presenting with hepatomegaly, diagnosed as amylo-1,6-glucosidase deficiency by repeated glucagon tolerance tests, a galactose tolerance test, histology and biochemical tissue analysis.
 - [Huijing, Van Creveld & Losekoot 1963 — Leukocyte α-glucosidase in the diagnosis of Pompe's disease](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) — Extremely low leukocyte α-glucosidase in one patient with generalized glycogen storage disease, proposed as a diagnostic measurement; a truncated passage extends the leukocyte approach to phosphorylase and debranching enzyme deficiency.
 - [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
+- [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
+- [Hers 1964 — Glycogen storage disease (book chapter)](Hers-1964-Glycogen-Storage-Disease-Chapter) — A 44-page review chapter whose surviving fragment distinguishes limit dextrinosis A from limit dextrinosis B; the record's main abstract field holds a modern molecular paper's text.
 
 ## See also
 

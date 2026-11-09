@@ -37,6 +37,7 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
 - [Field, Williams & Kendig 1963 — Leukocyte debranching enzyme in glycogen storage disease](Field-1963-Leukocyte-Debranching-Enzyme) — Leukocyte debranching enzyme measured in a 3-year-old girl with type III glycogenosis and her family against NIH control subjects aged 3 to 45; the record is truncated before any result.
 - [Rowland, Fahn & Schotland 1963 — McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase](Rowland-1963-McArdles-Disease-Review) — A review of McArdle's disease whose surviving text is a historical account of its discovery; no GSD III content, and the record's disease assignment is wrong.
+- [Hers 1964 — Glycogen storage disease (book chapter)](Hers-1964-Glycogen-Storage-Disease-Chapter) — A 44-page review chapter whose surviving fragment distinguishes limit dextrinosis A from limit dextrinosis B; the record's main abstract field holds a modern molecular paper's text.
 
 ## See also
 

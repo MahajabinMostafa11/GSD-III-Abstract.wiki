@@ -50,6 +50,13 @@ claims live on the pages of the papers that made them.
 - [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — raised
   fasting blood lactate, a modest glucose rise and a marked lactate rise after
   glucagon; glucagon treatment failed in 2 such patients.
+- [Brombacher 1964](Brombacher-1964-Two-Adult-Patients-GSD) — an adult woman
+  with a persistently enlarged liver and clinical and radiological gout,
+  classified as type I on glucose-6-phosphatase deficiency; studied alongside an
+  adult type III patient whose liver had shrunk.
+- [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter) — a review chapter
+  whose surviving fragment places limit dextrinosis alongside "the two other
+  forms of von Gierke's disease".
 - [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) —
   a newborn whose severity, profound hypoglycemia, hyperlactataemia,
   hyperlipemia, failed adrenalin and glucagon responses and impaired galactose
@@ -65,6 +72,8 @@ claims live on the pages of the papers that made them.
 - [Glucagon as treatment](Glucagon-As-Treatment)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement)
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·

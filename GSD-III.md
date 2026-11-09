@@ -41,6 +41,8 @@ synonymous in every author's intent.
 | dysglucogenosis (as the category term) | [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) | 1961 |
 | Cori's type 3 | [Huijing 1963](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) | 1963 |
 | Forbes' disease | [McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review) | 1963 |
+| limit dextrinosis A / limit dextrinosis B | [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter) | 1964 |
+| Cori's type III glycogenosis | [Clement 1964](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity) | 1964 |
 | Type III glycogenosis | [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme) | 1963 |
 | Glycogen Debranching Enzyme System (MEDLINE indexing) | [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) | 1961 |
 
@@ -72,6 +74,7 @@ identity anchor and the hub of hubs. Current entry points:
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)

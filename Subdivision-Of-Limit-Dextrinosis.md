@@ -6,7 +6,7 @@ up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, theme/mechanisms, subtype/unspecified, status/contested]
 evidence: D
 lifecycle: contested
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease (Advances in Metabolic Disorders 1:1-44, 1964)", "A CASE OF LIMIT DEXTRINOSIS (Biochemical Journal 79(3):P18, 1961)"]
 updated: 2026-11-09
 ---
 
@@ -19,16 +19,26 @@ as the question was posed in the earliest corpus literature.
 
 This page exists because the corpus contains an explicit, named disagreement
 from 1961, and because the question it asks has an obvious descendant in the
-modern IIIa/IIIb/IIIc/IIId subtypes. The two should not be run together: the
-1961 dispute is about a proposed **trans-α-glucosylase** and three subgroups,
-not about the tissue-distribution subtypes used today. Nothing on this page
-licenses a claim about IIIa or IIIb.
+modern IIIa/IIIb/IIIc/IIId subtypes. **The proposals here are not those
+subtypes**, and nothing on this page licenses a claim about IIIa or IIIb.
 
-Only one side of the dispute is ingested so far, and it is ingested
-secondhand: Illingworth reports the Manners and Wright proposal in order to
-reject it. The proposal's own paper is not yet in the wiki, so this page
-presents the case against more fully than the case for — a gap, not a verdict.
-The page is `lifecycle: contested`.
+Two **separate and unrelated** subdivision proposals are on record, three years
+apart, and they must not be merged:
+
+- **A three-way division** on the basis of a presumed **trans-α-glucosylase**,
+  attributed to Manners and Wright and rejected by the paper that reports it
+  (C1, C2).
+- **A two-way division into "limit dextrinosis A" and "limit dextrinosis B"**,
+  used as settled terminology in a 1964 review chapter and distinguished by an
+  unnamed concentration — elevated in A, nearly normal in B (C3).
+
+They share only the question. The grounds, the number of groups and the authors
+are all different.
+
+Both are ingested in damaged form: the first secondhand, through its critic;
+the second as a truncated, spliced fragment of a 44-page chapter. The page is
+`lifecycle: contested`, and it presents a question the corpus raises without
+settling.
 
 ## Claims
 
@@ -59,10 +69,25 @@ degradation, so subdividing limit dextrinosis on that basis is unwarranted.
 - Evidence: D — a negative finding with no method stated in the record, used
   to support a classificatory argument
 
+**C3.** Limit dextrinosis divides into two forms, "A" and "B", distinguished
+by a concentration that is elevated in A and nearly normal in B.
+- Subtype scope: unspecified — **the record's A and B are not established to be
+  IIIa and IIIb**, and the record says nothing that would map them
+- Supported by: [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter) — used
+  as settled terminology within the chapter, alongside a reference to "the two
+  other forms of von Gierke's disease"
+- Contradicted or complicated by: none ingested. It neither supports nor
+  opposes C1 and C2, which concern a different division on different grounds.
+- Evidence: D — **what is measured is cut off in the record**, so the analyte,
+  tissue, units and values behind the distinction are all unavailable. A Tier 3
+  book chapter, sole source, with a spliced fragment as its only usable text.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The modern subtypes do not
-appear in the records on this page, and the 1961 subgroups are not them.
+appear in the records on this page. Neither the 1961 three-way subgroups nor
+the 1964 A/B forms are established to be them, and neither is treated as such
+anywhere in this wiki.
 
 ## Open questions and disputes
 
@@ -76,6 +101,14 @@ appear in the records on this page, and the 1961 subgroups are not them.
   that the enzyme plays no role, and C2's step from the negative finding to the
   classificatory conclusion is the author's argument rather than a result.
 - Whether any later-ingested evidence bears on a trans-α-glucosylase at all.
+- **What the A/B distinction was actually measuring.** This is the single most
+  answerable open question on the page: the record states that a concentration
+  differed between the two forms and then truncates before naming it. Any later
+  record that names an analyte separating two forms of limit dextrinosis
+  belongs here.
+- **Whether the 1964 A/B division and the modern IIIa/IIIb subtypes are the
+  same distinction.** The corpus as ingested does not say, and this wiki does
+  not assume it.
 
 ## Related
 
@@ -83,6 +116,8 @@ appear in the records on this page, and the 1961 subgroups are not them.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Manners & Wright 1961](Manners-1961-Case-Of-Limit-Dextrinosis) — unresolved identification
+- [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter) — the A/B division
+- [GSD I](GSD-I) — "von Gierke's disease" in the 1964 chapter's wording
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

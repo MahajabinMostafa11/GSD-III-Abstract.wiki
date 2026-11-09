@@ -115,6 +115,8 @@ subtype label, and the label is not applied here.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) — the other
   half of the tissue question
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome) — where
+  the same reviewer's prognosis fragment is recorded
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — the muscle glycogenosis
   differential
