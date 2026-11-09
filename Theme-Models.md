@@ -20,7 +20,13 @@ Canine and other spontaneous animal glycogenoses; engineered rodent models; cult
 
 ## Pages
 
-*No member pages yet.*
+### Concepts
+
+- [Cultured cell systems](Cultured-Cell-Systems) — Growing patient cells in culture to measure the debranching enzyme: skin fibroblasts and other cultured lines, as diagnostic material and as models.
+
+### Source summaries
+
+- [Hsia, Ryan, Krmpotik & Justice 1970 — Amylo-1,6-glucosidase in human fibroblasts: studies in type III glycogen storage disease](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts) — Metadata-only: amylo-1,6-glucosidase studied in cultured human fibroblasts in type III disease, with the record indexed for amniotic fluid, pregnancy and fetal disease diagnosis.
 
 ## See also
 

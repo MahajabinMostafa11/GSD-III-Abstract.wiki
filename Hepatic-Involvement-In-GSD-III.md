@@ -6,7 +6,7 @@ up: "[[Theme-Hepatic]]"
 tags: [theme/hepatic, system/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.2337/diab.17.1.13", "WOS:A1969E044100002", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)"]
+sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.2337/diab.17.1.13", "WOS:A1969E044100002", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Fasting hypoglycaemia and metabolic acidosis associated with deficiency of hepatic fructose-1, 6-diphosphatase activity (The Lancet 296(7662):13-16, 1970)"]
 updated: 2026-11-09
 ontology_id: HP:0002240
 ontology_label: Hepatomegaly
@@ -188,6 +188,20 @@ type III disease, associated with hypoglycemia.
   [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
   documents for glucose-6-phosphatase.
 
+**C13.** Fasting hypoglycaemia with metabolic acidosis — the type III
+presentation — can arise from a **gluconeogenic** defect with entirely normal
+glycogen and normal activity of every hepatic glycogen enzyme.
+- Subtype scope: other-disease — hepatic fructose-1,6-diphosphatase deficiency
+- Supported by: [Baker & Winegrad 1970](Baker-1970-Fructose-16-Diphosphatase-Deficiency)
+  — a child in whom **limit dextrinosis was the working diagnosis** until liver
+  biopsy excluded it; oral fructose and glycerol provoked hypoglycaemia while
+  glucose and galactose loads were normal
+- Contradicted or complicated by: none ingested
+- Evidence: C — one case, but with the most complete glycogen-enzyme exclusion
+  in the batch and a discriminating provocation pattern. **No values are
+  given.** It constrains C4 and C9: this presentation does not identify a
+  glycogenosis.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
@@ -229,6 +243,11 @@ applied.
   ingested record follows it up. One record reports "profound
   hypoglycemia" and recurrent acidotic attacks, but in an unclassified patient
   ([Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect)).
+- **The gluconeogenic account cuts both ways.** C10 proposes that fasting
+  hypoglycaemia in type III reflects gluconeogenesis unable to keep pace, and
+  C13 is a disease in which impaired gluconeogenesis is the **primary** lesion
+  and presents the same way. **No ingested record compares them**, and the
+  comparison would be the obvious test of C10.
 - **An endocrine thread the corpus opens and drops.** C8 attributes
   hypoglycemia in type III to insulin hypersensitivity, in a title and nothing
   more. Several later records in this batch are titled for insulin and glucagon
@@ -256,6 +275,7 @@ applied.
 - [Diabetes mellitus](Diabetes-Mellitus) — the glycogenosis mimic of C11
 - [Portacaval shunt](Portacaval-Shunt) — the surgical response to the severe end
   of the hepatic glycogenosis presentation
+- [Fructose-1,6-bisphosphatase deficiency](Fructose-16-Bisphosphatase-Deficiency) — the sharpest differential in the corpus
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance) — the other enzyme defects cited as causes of hypoglycemia
 - [GSD I](GSD-I) — the other hepatic glycogenosis, and the main differential
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

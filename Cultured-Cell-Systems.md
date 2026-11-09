@@ -1,0 +1,88 @@
+---
+type: concept
+title: "Cultured cell systems"
+description: "Growing patient cells in culture to measure the debranching enzyme: skin fibroblasts and other cultured lines, as diagnostic material and as models."
+up: "[[Theme-Models]]"
+tags: [theme/models, theme/diagnosis, subtype/unspecified]
+evidence: D
+lifecycle: seed
+sources: ["10.1016/0006-291x(70)90576-0", "PMID:5270292"]
+updated: 2026-11-09
+---
+
+# Cultured cell systems
+
+Measuring the debranching enzyme in **cells grown in culture** rather than in
+freshly drawn blood or biopsy tissue.
+
+## Overview
+
+The attraction is different from the one that drove the blood-cell work. Blood
+is easy to obtain; a **culture can be grown from almost nothing** — which is
+what makes a sample as small as an amniocentesis usable, and what makes a
+patient's cells available for experiment indefinitely.
+
+One ingested record so far, and it is **metadata-only**: amylo-1,6-glucosidase
+studied in cultured human skin fibroblasts in type III disease
+([Hsia 1970](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts)), with that
+record's MeSH also carrying **Amniotic Fluid**, **Pregnancy** and **Fetal
+Diseases/diagnosis**. **No result is available from the corpus**, so the page
+is a seed, graded **D**, and exists so that later cultured-cell records have
+somewhere to land.
+
+This is also the first page under [Theme — Models](Theme-Models), which until
+now had no members.
+
+## Claims
+
+**C1.** Amylo-1,6-glucosidase can be studied in cultured human skin
+fibroblasts in type III glycogen storage disease.
+- Subtype scope: unspecified
+- Supported by: [Hsia 1970](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts)
+  — asserted by the paper's title, with `Fibroblasts/*enzymology`, `Skin` and
+  `Carbon Isotopes` among its MeSH headings
+- Contradicted or complicated by: none ingested
+- Evidence: D — **metadata-only.** This claim records that the measurement was
+  made in that material. **It does not say the enzyme was deficient, by how
+  much, or whether the assay discriminated anything**, because the record
+  carries no abstract.
+
+**There is no claim on this page about diagnostic performance**, in culture or
+otherwise, because the corpus contains no result.
+
+## Evidence by subtype
+
+**IIIa, IIIb, IIIc, IIId:** nothing ingested.
+
+**A tissue question this approach inherits.** The corpus reports that the
+enzyme's expression **varies by tissue** within one person — an affected
+patient's leucocyte activity read as a carrier's while his liver and muscle
+were markedly reduced
+([Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study)).
+Whether a cultured fibroblast reflects liver, muscle, both or neither is
+**exactly** the question a fibroblast-based test depends on, and **no ingested
+record addresses it.**
+
+## Open questions and disputes
+
+- **Is the enzyme reliably deficient in patient fibroblasts?** The premise any
+  fibroblast test needs, and the corpus gives no result.
+- **Does a fibroblast value reflect liver or muscle?** See above.
+- **Was prenatal diagnosis actually achieved?** The 1970 record's indexing
+  points at it; **no outcome is on record.** See
+  [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis).
+- **What about muscle in culture?** Later records in this batch are titled for
+  debrancher deficiency reproduced in muscle culture and for
+  amylo-1,6-glucosidase in cultured cells, and belong here when ingested.
+
+## Related
+
+- [GSD III](GSD-III)
+- [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis) — the use
+  this material makes possible
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+  — the other accessible-tissue strand
+- [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
+- [Theme — Models](Theme-Models)
+- [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

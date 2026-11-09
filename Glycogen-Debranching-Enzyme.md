@@ -6,7 +6,7 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, theme/diagnosis]
 lifecycle: active
 evidence: C
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Degradation of glycogen in tissues from generalized glycogen storage disease", "PMID:14485050", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "10.1172/JCI104561", "PMID:5317552", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(67)80077-5", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Degradation of glycogen in tissues from generalized glycogen storage disease", "PMID:14485050", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "10.1172/JCI104561", "PMID:5317552", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(67)80077-5", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/0006-291x(70)90576-0", "PMID:5270292"]
 updated: 2026-11-09
 ---
 
@@ -38,7 +38,8 @@ record also indexes the heading "Glycogen Debranching Enzyme System", the name
 MEDLINE uses for the enzyme.
 
 **Tissues it has been measured in, per the corpus so far:** liver, skeletal
-muscle, erythrocyte and leukocyte blood fractions. Which record reports which
+muscle, erythrocyte and leukocyte blood fractions, and **cultured skin
+fibroblasts**. Which record reports which
 tissue is given in the claims below and on each source page. The move toward
 blood fractions has its own page:
 [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay).
@@ -187,6 +188,7 @@ here may be read as subtype-specific.
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
+- [Cultured cell systems](Cultured-Cell-Systems)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

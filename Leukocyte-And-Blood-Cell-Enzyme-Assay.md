@@ -307,6 +307,11 @@ tissue.
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
 - [Glycogenosis classification](Glycogenosis-Classification)
+- [Cultured cell systems](Cultured-Cell-Systems) — the next accessible tissue,
+  which can be grown rather than drawn
+- [Szabó & Cholnoky 1970](Szabo-1970-Laboratory-Tests-Type-3-Diagnosis) — a
+  paper on how far these tests can be relied on, whose content the corpus does
+  not carry
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) · [GSD VI](GSD-VI)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

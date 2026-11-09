@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: active
-sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14237418", "WOS:A19656233900012", "10.2337/diab.14.6.333", "10.1172/JCI105826", "PMID:5240360", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)"]
+sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14237418", "WOS:A19656233900012", "10.2337/diab.14.6.333", "10.1172/JCI105826", "PMID:5240360", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Fasting hypoglycaemia and metabolic acidosis associated with deficiency of hepatic fructose-1, 6-diphosphatase activity (The Lancet 296(7662):13-16, 1970)"]
 updated: 2026-11-09
 ---
 
@@ -202,6 +202,17 @@ demonstrable enzyme defect**.
   result for the specificity of these tests, and alongside C1 it is the second
   such case in the corpus.
 
+**C17.** Oral **fructose** and **glycerol** provoke hypoglycaemia in
+gluconeogenic defect, while oral **glucose** and **galactose** loads are
+normal — a discriminating pattern against the glycogenoses.
+- Subtype scope: other-disease — hepatic fructose-1,6-diphosphatase deficiency
+- Supported by: [Baker & Winegrad 1970](Baker-1970-Fructose-16-Diphosphatase-Deficiency)
+- Contradicted or complicated by: none ingested
+- Evidence: C — one patient, no doses stated, but a four-test pattern with a
+  clear rationale: both provoking substrates enter metabolism below the blocked
+  step. **This is also the corpus's first reported galactose tolerance
+  result** — earlier records name that test without saying what it showed.
+
 **C16.** Venous blood lactate measured **before and after "ischaemic
 exercise"** is a useful screening test for the muscle glycogenoses, and an
 absent rise should prompt muscle biopsy.
@@ -274,13 +285,16 @@ not have a debrancher defect at all.
   fasted — and those are the only protocol numbers the corpus supplies.
 - **No numerical thresholds, and no sensitivity or specificity**, from any
   record. "Normal rise" is nowhere defined.
-- **The galactose tolerance test is a loose end.** It appears in
-  [Hug 1963](Hug-1963-Coris-Disease-Case-Report) as one of four diagnostic
+- **The galactose tolerance test is a loose end, partly tied off.** It appears
+  in [Hug 1963](Hug-1963-Coris-Disease-Case-Report) as one of four diagnostic
   methods, and in
   [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect)
-  as an "apparent inability to convert galactose to glucose". **Neither record
-  states a dose, a measured response, or how the result is interpreted**, so
-  what the test shows remains unknown in this corpus.
+  as an "apparent inability to convert galactose to glucose", in both cases
+  without a dose or a stated interpretation.
+  [Baker & Winegrad 1970](Baker-1970-Fructose-16-Diphosphatase-Deficiency) at
+  last reports a **result** — normal — but in a patient who turned out not to
+  have a glycogenosis. **What a galactose load shows in GSD III remains
+  unknown in this corpus.**
 - **Specificity is the recurring problem.** Two of the ingested records report
   abnormal provocation results in patients who did **not** have a debranching
   enzyme defect — one with a normal enzyme assay
@@ -298,8 +312,9 @@ not have a debrancher defect at all.
   an adult type III patient and an adult type I patient — and **not one result
   appears in the abstract**. The corpus keeps showing these tests being used
   and keeps withholding what they showed.
-- **Four provocations, no protocols.** Glucagon, epinephrine/adrenalin,
-  galactose and now **ischaemic exercise** all appear in the corpus as tests,
+- **Six provocations, no protocols.** Glucagon, epinephrine/adrenalin,
+  galactose, **ischaemic exercise**, **oral fructose** and **glycerol** all
+  appear in the corpus as tests,
   and the only protocol parameters stated anywhere are Hug's two timings. No
   dose, no cuff pressure, no sampling schedule and no numerical threshold
   appears for any of them.
@@ -328,5 +343,6 @@ not have a debrancher defect at all.
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — the enzymatic alternative
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III) — why the fast must be long
+- [Fructose-1,6-bisphosphatase deficiency](Fructose-16-Bisphosphatase-Deficiency)
 - [GSD I](GSD-I) · [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

@@ -22,6 +22,7 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 
 ### Concepts
 
+- [Cultured cell systems](Cultured-Cell-Systems) — Growing patient cells in culture to measure the debranching enzyme: skin fibroblasts and other cultured lines, as diagnostic material and as models.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase.
 - [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — Attempts in the corpus to identify carriers of the debranching enzyme defect, and the markers proposed for it.
@@ -36,6 +37,7 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 ### Entities
 
 - [Diabetes mellitus](Diabetes-Mellitus) — A comparison disease in this corpus: brittle diabetes can produce hepatomegaly with high liver glycogen and no enzyme deficiency.
+- [Fructose-1,6-bisphosphatase deficiency](Fructose-16-Bisphosphatase-Deficiency) — An inherited gluconeogenic defect first defined in a child in whom limit dextrinosis had been suspected; a differential for the GSD III presentation.
 - [Galactosemia](Galactosemia) — An inherited enzyme defect cited alongside the glycogenoses as a cause of hypoglycemia, with a secondary-inhibition mechanism.
 - [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature.
@@ -85,6 +87,9 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 - [Salter 1968 — Occasional Survey: the muscle glycogenoses](Salter-1968-Muscle-Glycogenoses-Survey) — A Lancet survey proposing a diagnostic pathway for the muscle glycogenoses: suspect them in exertional pain, stiffness and weakness; screen with venous lactate before and after ischaemic exercise; biopsy if no rise.
 - [Williams & Field 1968 — Studies in glycogen storage disease 3. Limit dextrinosis: a genetic study](Williams-1968-Limit-Dextrinosis-Genetic-Study) — A three-generation family study finding tissue variability in the expression of both the homozygous and heterozygous states, with a patient whose leukocyte enzyme fell in the carrier range, and concluding simple Mendelian recessive inheritance.
 - [Williams & Field 1968 — Studies in glycogen storage disease III. Limit dextrinosis: a genetic study (Scholar record)](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record) — The same 1968 paper as the PubMed/Web of Science record, entered a second time from Google Scholar; this record supplies the authors' full forenames and a cleaner abstract text.
+- [Baker & Winegrad 1970 — Fasting hypoglycaemia and metabolic acidosis with deficiency of hepatic fructose-1,6-diphosphatase](Baker-1970-Fructose-16-Diphosphatase-Deficiency) — A child in whom limit dextrinosis was first suspected but all glycogen enzymes were normal; hepatic fructose-1,6-diphosphatase was strikingly deficient, defining a new syndrome of impaired gluconeogenesis.
+- [Hsia, Ryan, Krmpotik & Justice 1970 — Amylo-1,6-glucosidase in human fibroblasts: studies in type III glycogen storage disease](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts) — Metadata-only: amylo-1,6-glucosidase studied in cultured human fibroblasts in type III disease, with the record indexed for amniotic fluid, pregnancy and fetal disease diagnosis.
+- [Szabó & Cholnoky 1970 — Assessability of laboratory tests in the diagnosis of type 3 (limit dextrinosis) glycogen storage disease](Szabo-1970-Laboratory-Tests-Type-3-Diagnosis) — Metadata-only Hungarian case report on how far laboratory tests can be relied on in diagnosing type 3 disease, in an adult male; indexed for clinical laboratory techniques and differential diagnosis.
 
 ## See also
 

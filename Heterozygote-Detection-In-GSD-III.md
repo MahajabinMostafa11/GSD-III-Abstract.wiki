@@ -264,6 +264,9 @@ recessive pattern.
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort) — the families C5 and C6 come from
+- [Cultured cell systems](Cultured-Cell-Systems) · [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
+- [Waaler 1970](Waaler-1970-Genetic-Studies-GSD-Type-III) — a 1970 genetic study
+  of type III whose content the corpus does not carry
 - [GSD VI](GSD-VI) — the disease in which carrier detection succeeded first
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
