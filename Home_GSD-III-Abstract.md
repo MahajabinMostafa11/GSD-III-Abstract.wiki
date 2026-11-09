@@ -29,34 +29,48 @@ One paper gets one page; every claim is attributed to the paper it came from.
 ### Genetics and AGL
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL) — hub
 - [AGL gene](AGL-Gene)
+- [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
 
 ### Enzyme and mechanisms
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms) — hub
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 
 ### Hepatic manifestations
 - [Theme — Hepatic Manifestations](Theme-Hepatic) — hub
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 
 ### Cardiac manifestations
 - [Theme — Cardiac Manifestations](Theme-Cardiac) — hub
+- [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
 
 ### Muscle and neuromuscular
 - [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular) — hub
+- [Myopathy in GSD III](Myopathy-In-GSD-III)
 
 ### Other systems
 - [Theme — Other Systems](Theme-Other-Systems) — hub
+- [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
+- [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement)
 
 ### Diagnosis and biomarkers
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) — hub
+- [Glycogenosis classification](Glycogenosis-Classification)
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 
 ### Treatment and management
 - [Theme — Treatment and Management](Theme-Treatment-And-Management) — hub
+- [Dietary management](Dietary-Management)
 
 ### Models
 - [Theme — Models](Theme-Models) — hub
+- [Canine glycogenosis](Canine-Glycogenosis)
+- [Cultured cell systems](Cultured-Cell-Systems)
 
 ### Epidemiology and natural history
 - [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History) — hub
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 
 ## How this wiki is built
 
