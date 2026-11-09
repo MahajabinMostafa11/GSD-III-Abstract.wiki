@@ -153,9 +153,13 @@ reading for debranching enzyme activity.
   [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study) —
   the other leukocyte-activity results in affected patients and relatives
   this record's methodological critique bears on.
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis) — a
+  1986 prenatal-diagnosis record on that page cites this record's method
+  (via a comparison against [14C]glucose incorporation) as part of its
+  own reliability argument.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [AGL gene](AGL-Gene)
   · [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis) (same-year, parallel assay-interference finding).
+- Later papers in this wiki: [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis) (same-year, parallel assay-interference finding), [Mathieu & Maire 1986](Mathieu-1986-Possible-Prenatal-Diagnosis-Type-III).
 
 ## Ontology terms
 

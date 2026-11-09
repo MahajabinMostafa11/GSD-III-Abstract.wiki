@@ -292,7 +292,12 @@ reaction the assay is meant to measure.
 - Evidence: C — two patients with converging controls (Tris inhibition, pH
   curve), but no numeric activity values are given, and the alpha-1,4
   incorporation mechanism is the authors' interpretation rather than a
-  directly observed enzymatic species.
+  directly observed enzymatic species. A 1986 prenatal-diagnosis record,
+  [Mathieu & Maire 1986](Mathieu-1986-Possible-Prenatal-Diagnosis-Type-III),
+  independently reports that a comparative hydrolysis-rate test in
+  amniotic fluid cells is more reliable than [14C]glucose incorporation
+  in leukocytes and cultured cells — consistent with, though not citing,
+  this claim's mechanism.
 
 ## Evidence by subtype
 

@@ -83,6 +83,21 @@ first- and second-trimester prenatal diagnosis feasible.
   explanation, but no patient counts, numeric values, or an actual
   pregnancy outcome are reported (contrast C3).
 
+**C5.** A test comparing the rates of glycogen versus phosphorylase-limit-dextrin
+hydrolysis in cultured amniotic fluid cells is more reliable for
+detecting amylo-1,6-glucosidase deficiency than either the classical
+single-endpoint phosphorylase-limit-dextrin assay or [14C]glucose
+incorporation in leukocytes and cultured cells, and was used for a
+reported first prenatal diagnosis of type III glycogenosis.
+- Subtype scope: unspecified
+- Supported by: [Mathieu & Maire 1986](Mathieu-1986-Possible-Prenatal-Diagnosis-Type-III)
+- Contradicted or complicated by: none ingested; consistent with
+  [Deckelbaum et al. 1985](Deckelbaum-1985-Glucose-Incorporation-Alpha-14-Bonds-Leukocytes-Fibroblasts)'s
+  finding that [14C]glucose incorporation can give a false normal
+  reading, though this record does not cite that mechanism
+- Evidence: C — one pregnancy, "possible" is the paper's own hedge, and
+  no numeric reliability data or confirmed pregnancy outcome is given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. For GSD III as a whole, the

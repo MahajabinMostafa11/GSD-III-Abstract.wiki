@@ -138,7 +138,7 @@ second-trimester prenatal diagnosis of glycogenosis III feasible.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [AGL gene](AGL-Gene)
   · [Cultured cell systems](Cultured-Cell-Systems) · [GSD III](GSD-III) ·
   [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Mathieu & Maire 1986](Mathieu-1986-Possible-Prenatal-Diagnosis-Type-III).
 
 ## Ontology terms
 
