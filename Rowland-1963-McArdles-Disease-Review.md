@@ -128,6 +128,8 @@ Not stated in the record.
 - [GSD III](GSD-III) ·
   [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- Later papers in this wiki: [Larner, Loe & Nelson 1969](Larner-1969-Liver-Phosphorylase-Depression-Type-3), [Lubran 1975](Lubran-1975-McArdles-Disease-Review).
+
 ## Ontology terms
 
 - Disease (the paper's actual subject): `MONDO:0009293` — glycogen storage

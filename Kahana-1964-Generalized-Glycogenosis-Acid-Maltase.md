@@ -146,6 +146,9 @@ and muscle while the other candidate defects — including the debrancher enzyme
 - [GSD III](GSD-III) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
+- Later papers in this wiki: [Brooks, Alleyne & Miller 1972](Brooks-1972-Gross-Cardiac-Involvement-GSD-III), [Moses, Levin, Chayoth & Steinitz 1966](Moses-1966-Enzyme-Induction-Triamcinolone), [Sakurai, Tosaka, Mori, Imura & Aoki 1974](Sakurai-1974-Glycogenosis-Type-II-Fourth-Autopsy-Japan).
+
 ## Ontology terms
 
 - Disease (the paper's actual subject): `MONDO:0009290` — glycogen storage

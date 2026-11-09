@@ -90,41 +90,35 @@ Not applicable and not stated; a review chapter with two sentences available.
   issue of its own.
 - **No type specificity.** "Glycogen storage diseases" as a group; nothing
   about type III.
+- **A note on the corpus's own search strategy.** This record's Google
+  Scholar `paper_url` is a Google Books link whose query string **contains
+  the search query used to assemble this corpus**. It is recorded here
+  because it is a fact about the corpus that no other record exposes, and
+  because it explains features of the batch that are otherwise puzzling:
 
-## A note on the corpus's own search strategy
+  ```
+  (GSDIII OR "GSD III" OR "GSD-III" OR "Glycogen Storage Disease Type III"
+   OR "GSD Type III" OR "GSD Type 3" OR "Cori disease" OR "Forbes disease"
+   OR "Glycogenosis III" OR "Limit Dextrinosis" OR "Debranching enzyme deficiency"
+   OR "Glycogen debranching enzyme deficiency")
+  -cancer -tumor -implant -implanter -wafer -beam -ion -semiconductor
+  -arsenic -germanium
+  ```
 
-This record's Google Scholar `paper_url` is a Google Books link whose query
-string **contains the search query used to assemble this corpus**. It is
-recorded here because it is a fact about the corpus that no other record
-exposes, and because it explains features of the batch that are otherwise
-puzzling:
-
-```
-(GSDIII OR "GSD III" OR "GSD-III" OR "Glycogen Storage Disease Type III"
- OR "GSD Type III" OR "GSD Type 3" OR "Cori disease" OR "Forbes disease"
- OR "Glycogenosis III" OR "Limit Dextrinosis" OR "Debranching enzyme deficiency"
- OR "Glycogen debranching enzyme deficiency")
--cancer -tumor -implant -implanter -wafer -beam -ion -semiconductor
--arsenic -germanium
-```
-
-Two things follow, and both are observations about the corpus rather than
-claims about any paper:
-
-- **The positive terms are broad.** A record mentioning "glycogen storage
-  disease" or "limit dextrinosis" anywhere — including in a literature review,
-  a differential diagnosis, or a single background sentence — can enter the
-  corpus. That is consistent with the many records in this batch whose own
-  subject is [GSD I](GSD-I), [GSD II](GSD-II-Pompe-Disease),
-  [GSD V](GSD-V-McArdle-Disease) or another disease entirely, and which this
-  wiki tags `status/needs-review`.
-- **The negative terms are about semiconductors and oncology**, not about
-  medicine's own ambiguities. "GSD" and "ion implantation" collide in materials
-  science, and the exclusions target that. **Nothing in the query distinguishes
-  glycogen storage disease type III from the other glycogenoses**, which is why
-  that distinction has had to be made record by record during ingest.
-
-This is recorded on the batch log as a corpus-level observation.
+  Two things follow, and both are observations about the corpus rather than
+  claims about any paper: **the positive terms are broad** — a record
+  mentioning "glycogen storage disease" or "limit dextrinosis" anywhere,
+  including in a literature review, a differential diagnosis, or a single
+  background sentence, can enter the corpus, consistent with the many
+  records in this batch whose own subject is [GSD I](GSD-I),
+  [GSD II](GSD-II-Pompe-Disease), [GSD V](GSD-V-McArdle-Disease) or another
+  disease entirely, tagged `status/needs-review`; and **the negative terms
+  are about semiconductors and oncology**, not about medicine's own
+  ambiguities — "GSD" and "ion implantation" collide in materials science,
+  and the exclusions target that, so **nothing in the query distinguishes
+  glycogen storage disease type III from the other glycogenoses**, which is
+  why that distinction has had to be made record by record during ingest.
+  This was recorded on the batch-1 log as a corpus-level observation.
 
 ## Connections
 

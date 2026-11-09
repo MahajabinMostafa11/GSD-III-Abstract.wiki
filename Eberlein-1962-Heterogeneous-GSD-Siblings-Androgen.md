@@ -165,6 +165,13 @@ worth considering.
 - [AGL gene](AGL-Gene) · [GSD III](GSD-III) ·
   [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+- [Myopathy in GSD III](Myopathy-In-GSD-III)
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
+- Later papers in this wiki: [Chayoth, Moses & Steinitz 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes), [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis), [Field, Williams & Kendig 1963](Field-1963-Leukocyte-Debranching-Enzyme), [Maki, Nakajima, Iida, Tarui & Ikura 1965](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase), [Moses, Levin, Chayoth & Steinitz 1966](Moses-1966-Enzyme-Induction-Triamcinolone), [Wallis, Sidbury & Harris 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (the female

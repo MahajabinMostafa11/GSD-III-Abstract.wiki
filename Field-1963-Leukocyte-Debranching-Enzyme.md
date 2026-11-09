@@ -144,6 +144,9 @@ Introduction and Materials and Methods only.
 - [GSD III](GSD-III) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- [Myopathy in GSD III](Myopathy-In-GSD-III)
+- Later papers in this wiki: [Chayoth, Moses & Steinitz 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes), [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases), [Huijing, Van Creveld & Losekoot 1963](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis), [Wallis, Sidbury & Harris 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood), [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study), [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

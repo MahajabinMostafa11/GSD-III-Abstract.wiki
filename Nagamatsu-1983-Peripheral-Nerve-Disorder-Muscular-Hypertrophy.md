@@ -102,6 +102,8 @@ Not stated in the abstract (none exists).
   wasting rather than hypertrophy.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- Later papers in this wiki: [Maruyama, Sekiguchi, Osawa, Yamane & Haruta 1984](Maruyama-1984-Neuromuscular-Disorders-Type-III-Cori-Forbes), [Singer, Cornelio, Bresolin, DiMauro & Rowland 1984](Singer-1984-Clinical-Varieties-Neuromuscular-Debrancher-Deficiency), [Takemura, Ugawa & Inoue 1983](Takemura-1983-Adult-Onset-Type-III-Glycogenosis-Case).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

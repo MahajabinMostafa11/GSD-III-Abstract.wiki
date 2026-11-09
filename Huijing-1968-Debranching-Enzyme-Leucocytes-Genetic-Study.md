@@ -173,6 +173,8 @@ agreed. This contrasts with other reports.
 - [AGL gene](AGL-Gene) · [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
   · [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
+- Later papers in this wiki: [Cohn, Henningsen, Wang, Jensen, Svejgaard & Hauge 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency), [Garatun-Tjeldstø & Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Huijing 1973](Huijing-1973-Hepatic-Glycogen-Synthetase-Deficiency-Letter), [Huijing 1975](Huijing-1975-Glycogen-Metabolism-And-GSD-Review), [Moses, Levin & Chayoth 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel), [Waaler, Garatun-Tjeldstø & Moe 1970](Waaler-1970-Genetic-Studies-GSD-Type-III), [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

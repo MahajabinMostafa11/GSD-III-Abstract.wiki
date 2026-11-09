@@ -122,6 +122,8 @@ corrupted sentence available.
 - [GSD III](GSD-III) · [Glycogenosis classification](Glycogenosis-Classification)
   · [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 
+- Later papers in this wiki: [Mahler 1976](Mahler-1976-Disorders-Of-Glycogen-Metabolism).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

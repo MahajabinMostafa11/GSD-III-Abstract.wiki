@@ -148,6 +148,9 @@ rather than enzyme kinetics.
 - [GSD III](GSD-III) · [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
   · [Theme — Models](Theme-Models)
 
+- [Myopathy in GSD III](Myopathy-In-GSD-III)
+- Later papers in this wiki: none yet link to this record specifically.
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

@@ -149,6 +149,8 @@ Not stated in the record.
   — the same paper's other corpus record, which carries the actual findings.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
+- Later papers in this wiki: [Gautier, Loth & Pernot 1978](Gautier-1978-Myocardiopathies-Of-Glycogenosis), [Palcoux, Meyer, Rossignol, Raynaud & Bost 1979](Palcoux-1979-Glycogenosis-Type-III-Myocardiopathy).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

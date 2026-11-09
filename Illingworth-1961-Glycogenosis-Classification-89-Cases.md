@@ -154,6 +154,11 @@ be demonstrated in glycogen degradation.
 - [GSD III](GSD-III) · [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
   · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
+- [Myopathy in GSD III](Myopathy-In-GSD-III)
+- Later papers in this wiki: [Eberlein, Illingworth & Sidbury 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen), [Illingworth & Brown 1962](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates), [Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia), [Manners & Wright 1961](Manners-1961-Case-Of-Limit-Dextrinosis), [Rowland, Fahn & Schotland 1963](Rowland-1963-McArdles-Disease-Review).
+
 ## Ontology terms
 
 - `MONDO:0009291` — glycogen storage disease III (the record's assigned

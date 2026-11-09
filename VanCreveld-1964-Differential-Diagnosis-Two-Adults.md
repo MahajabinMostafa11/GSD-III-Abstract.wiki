@@ -132,6 +132,8 @@ content is among the indications pointing to the debranching enzyme defect.
 - [GSD III](GSD-III) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- Later papers in this wiki: [Huijing, Klein Obbink & Van Creveld 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study), [Huijing, Obbink & Van Creveld 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-PubMed-Record), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Huijing 1973](Huijing-1973-Hepatic-Glycogen-Synthetase-Deficiency-Letter), [Huijing 1975](Huijing-1975-Glycogen-Metabolism-And-GSD-Review), [Wallis, Sidbury & Harris 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III, the diagnosis the

@@ -39,6 +39,10 @@ with abnormal mitochondria.**
 
 `review`. Source quality **Tier 2.**
 
+## Population or sample
+
+**Not applicable and not stated.** A review; no series of its own.
+
 ## Key findings
 
 - The review's main subject is **diabetic angiopathy and neuropathy** —
@@ -52,9 +56,19 @@ with abnormal mitochondria.**
   mitochondrial myopathy is relevant background for any muscle glycogenosis
   investigation.
 
-## Methods detail / Authors' conclusions
+## Methods detail
 
-Not applicable; a review with no stated conclusion specific to GSD III.
+Not applicable; a review. No literature search method, inclusion criterion
+or citation count is given in the abstract.
+
+## Authors' conclusions
+
+Not applicable; the abstract gives no stated conclusion specific to GSD
+III. Its overall point is that muscle pathology significant enough to
+mention occurs not only in diabetes but also in types II, III and VII
+glycogen storage disease, named together with no individual description of
+type III's pathology, and that myopathy with abnormal mitochondria is a
+related topic worth reviewing.
 
 ## Limitations and caveats
 
@@ -74,6 +88,8 @@ Not applicable; a review with no stated conclusion specific to GSD III.
   bound in this wiki) — the two co-named diseases.
 - [Diabetes mellitus](Diabetes-Mellitus) — the review's primary subject.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
+
+- Later papers in this wiki: [Bosch & Munsat 1979](Bosch-1979-Metabolic-Myopathies), [Eastwood & DiMauro 1977](Eastwood-1977-Disorders-Glycogen-Lipid-Metabolism).
 
 ## Ontology terms
 

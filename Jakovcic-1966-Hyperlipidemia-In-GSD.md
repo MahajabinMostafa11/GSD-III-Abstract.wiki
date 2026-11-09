@@ -110,6 +110,8 @@ range or control data is given.
 - [GSD I](GSD-I) · [GSD III](GSD-III) ·
   [Theme — Other Systems](Theme-Other-Systems)
 
+- Later papers in this wiki: [Hülsmann, Eijkenboom, Koster & Fernandes 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III, the corpus's

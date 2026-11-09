@@ -119,6 +119,8 @@ Not stated in the record.
   [GSD III](GSD-III) · [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
   · [Theme — Models](Theme-Models)
 
+- Later papers in this wiki: [Rozenfel'd & Popova 1980](Rozenfeld-1980-Differential-Diagnosis-Glycogenoses).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III.

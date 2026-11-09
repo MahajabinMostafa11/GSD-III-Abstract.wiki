@@ -138,3 +138,5 @@ type-III-isolated result to confirm or quantify it.
   alternative or adjuvant to shunt surgery
 - [Porter 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia)
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)
+
+- Further papers (passing mentions, no distinct claim): [Mahler 1976](Mahler-1976-Disorders-Of-Glycogen-Metabolism).

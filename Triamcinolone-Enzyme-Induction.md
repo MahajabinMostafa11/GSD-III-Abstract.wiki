@@ -220,3 +220,5 @@ subtype-specific. See
   intent, as against this one
 - [GSD I](GSD-I)
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)
+
+- Further papers (passing mentions, no distinct claim): [Dietary management](Dietary-Management), [GSD in Israel (cohort)](GSD-In-Israel-Cohort), [Garatun-Tjeldstø & Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes), [Iwamasa, Fukuda, Tokumitsu, Ninomiya, Matsuda & Osame 1983](Iwamasa-1983-Myopathy-Glycogenosome-Formation), [Mostafa 1970](Mostafa-1970-Glycogenic-Cardiomegaly-In-A-Dog), [Myopathy in GSD III](Myopathy-In-GSD-III), [Özand, Tokatli & Amiri 1967](Ozand-1967-Combined-Glycogenosis-Myopathy), [Portacaval shunt](Portacaval-Shunt).

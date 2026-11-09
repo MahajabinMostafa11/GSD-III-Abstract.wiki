@@ -148,6 +148,8 @@ glycogen's own abnormal structure.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- Later papers in this wiki: [Rosenfield, Popova & Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

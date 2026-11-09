@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "Hereditary fructose intolerance"
 description: "An inherited aldolase deficiency cited alongside the glycogenoses as a cause of hypoglycemia, and a differential for high liver glycogen."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"

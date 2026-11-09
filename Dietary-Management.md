@@ -254,3 +254,5 @@ pooling with type I.
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — the
   fat-tolerance-guided proposal of C4
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)
+
+- Further papers (passing mentions, no distinct claim): [Benke & Gold 1978](Benke-1978-Uric-Acid-Metabolism-GSD-I-Therapy), [Mahoney 1984](Mahoney-1984-Diagnosing-Managing-GSD-I-III), [Yedwab, Lidor, Confino, David & Pauzner 1984](Yedwab-1984-Pregnancy-Amylo-16-Glucosidase-Deficiency).

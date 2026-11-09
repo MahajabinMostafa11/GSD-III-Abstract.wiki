@@ -142,6 +142,8 @@ in the plasma of four type III glycogen storage disease patients tested.
   Scholar excerpt.
 - [GSD III](GSD-III) · [Theme — Other Systems](Theme-Other-Systems)
 
+- Later papers in this wiki: [Lange, Arion & Beaudet 1980](Lange-1980-Type-Ib-GSD-Glucose-6-Phosphate-Translocase).
+
 ## Ontology terms
 
 - Disease (the corpus's assignment; the paper's main subject is type I,

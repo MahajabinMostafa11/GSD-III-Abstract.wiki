@@ -129,6 +129,8 @@ structural and enzymatic characterization appears in the companion paper.
   muscle glycogen deposition noted here, in a non-human case.
 - [GSD III](GSD-III) · [Theme — Models](Theme-Models)
 
+- Later papers in this wiki: [Mochizuki & Otani 1977](Mochizuki-1977-Glycogen-Storage-Disease-Dogs), [Walvoort 1983](Walvoort-1983-GSD-Animal-Models-Review).
+
 ## Ontology terms
 
 - Disease (the authors' own provisional identification, not a MONDO

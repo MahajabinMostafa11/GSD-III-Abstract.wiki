@@ -167,6 +167,8 @@ fluctuations and frequent soluble insulin.
   this record, which is the gap in its exclusion.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- Later papers in this wiki: [Baker & Winegrad 1970](Baker-1970-Fructose-16-Diphosphatase-Deficiency), [Cain & Ryman 1971](Cain-1971-High-Liver-Glycogen-In-HFI), [Rosenfield, Popova & Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Moe, Waaler & Garatun-Tjeldstø 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus).
+
 ## Ontology terms
 
 - Disease (the patients' disease): `MONDO:0005015` — diabetes mellitus. The

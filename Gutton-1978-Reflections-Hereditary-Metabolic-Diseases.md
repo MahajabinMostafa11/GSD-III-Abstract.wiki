@@ -106,6 +106,8 @@ Not stated in the abstract (none exists).
   other named disease in this paper's scope.
 - [GSD III](GSD-III) · [Theme — Other Systems](Theme-Other-Systems)
 
+- Later papers in this wiki: [Mahoney 1984](Mahoney-1984-Diagnosing-Managing-GSD-I-III).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

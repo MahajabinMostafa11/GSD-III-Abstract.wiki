@@ -184,6 +184,9 @@ leukocytes accumulate galactose-1-phosphate on galactose incubation.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
+- [Glycogenosis classification](Glycogenosis-Classification)
+- Later papers in this wiki: [Fernandes, Koster, Grose & Sorgedrager 1974](Fernandes-1974-Hepatic-Phosphorylase-Deficiency-Differentiation).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (limit dextrinosis,

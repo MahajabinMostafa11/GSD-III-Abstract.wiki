@@ -60,9 +60,17 @@ terminology, and possibly reflects genuine diagnostic uncertainty in a very
 young infant — exactly the age range where the two diseases' presentations
 (cardiomegaly, hypotonia) can overlap most.
 
-## Methods detail / Authors' conclusions
+## Methods detail
 
-Not stated.
+**Not stated.** No abstract exists; the MeSH `Glucosidases/*metabolism`
+heading indicates an enzyme measurement was part of the workup, but no
+protocol, value or tissue is recoverable from this record.
+
+## Authors' conclusions
+
+**Not available in this record.** No abstract exists, so no conclusion
+text is present. Whether the paper settles on type II, type III, or
+reports diagnostic difficulty between the two is not recoverable.
 
 ## Limitations and caveats
 

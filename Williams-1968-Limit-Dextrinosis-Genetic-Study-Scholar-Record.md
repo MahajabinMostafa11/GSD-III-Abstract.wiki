@@ -45,44 +45,73 @@ record adds and the evidence that they are the same paper.
   Elsevier)
 - **DOI:** none in the record. **PubMed ID:** none in the record. Both are on
   the companion record (10.1016/s0022-3476(68)80311-7; PMID 5236009).
+- **Why this is the same paper as the companion record:** journal, year,
+  volume, issue and pages match exactly: The Journal of Pediatrics, 1968,
+  72(2), 214–221. The author set is identical. **The abstracts are the same
+  text**, 1153 characters here against 1154 on the companion record,
+  differing only in optical-character artefacts — this record has clean
+  apostrophes in "father's" and "patient's" where the other has doubled ones,
+  and spells out "eight other relatives" where the other has "8 other
+  relatives"; this record runs "amylo-1,-6-glucosidaseactivity" together
+  where the other separates it. There is no ambiguity. **What this record
+  adds** that the companion lacks: the authors' full forenames, Christine
+  Williams and James B Field (the only place in the corpus they appear), and
+  a cleaner abstract text with fewer OCR artefacts. **What it lacks** that the
+  companion has: the DOI, the PubMed ID, the Web of Science ID, any citation
+  count, and all MeSH terms.
 
-## Why this is the same paper
+## Study type and design
 
-Journal, year, volume, issue and pages match exactly: The Journal of
-Pediatrics, 1968, 72(2), 214–221. The author set is identical. **The abstracts
-are the same text**, 1153 characters here against 1154 on the companion
-record, differing only in optical-character artefacts — this record has clean
-apostrophes in "father's" and "patient's" where the other has doubled ones, and
-spells out "eight other relatives" where the other has "8 other relatives";
-this record runs "amylo-1,-6-glucosidaseactivity" together where the other
-separates it. There is no ambiguity.
+Single case report with family enzyme assays across three tissues
+(`case-report`), per this record's own abstract. GS Document Types
+(derived): "Journal article (BibTeX)". Source quality Tier 1 (peer-reviewed
+clinical report).
 
-## What this record adds
+## Population or sample
 
-- **The authors' full forenames**: Christine Williams and James B Field. This
-  is the only place in the corpus they appear.
-- **A cleaner abstract text**, with fewer optical-character artefacts than the
-  companion record's, and "eight" written out.
-- **Nothing else.** No DOI, no PubMed ID, no Web of Science ID, no citation
-  count, no MeSH terms, no publication types — all of which the companion
-  record has and this one lacks. In every respect but the forenames and the
-  text quality, this is the poorer of the two records.
+One type III patient and their family: both parents, both grandfathers, both
+grandmothers, and **eight other relatives**, per this record's abstract
+(which spells out "eight" where the companion gives "8"). Age and sex of the
+index patient are **not stated** in the abstract. No MeSH exists on this
+record to supply them; see the companion page's MeSH for the only corpus
+indexing of this family.
 
-## Findings, methods and conclusions
+## Key findings
 
-**Reported on the companion page**, not restated here:
-[Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study). In
-summary, so that this page is not empty of substance: a type III patient with
-amylo-1,6-glucosidase markedly reduced in **liver and muscle** but whose
-**leukocyte** activity was higher than in previous cases and "more in the range
-thought to be characteristic of heterozygotes"; both parents with some
-reduction in leukocyte activity but **normal muscle** activity, normal hepatic
-activity in the father and "probably reduced" in the mother; **tissue
-variability in the expression of both the homozygotic and the heterozygotic
-state**, for which "the reasons … are not apparent"; carrier-level activity in
-**both grandfathers** with normal levels in both grandmothers; and, with
-leukocyte assays in **eight other relatives**, a pattern "most consistent with
-a simple Mendelian recessive mode of inheritance … in this patient".
+This record's abstract is the same text as the companion page's (differing
+only in the OCR artefacts noted above), so the same findings are reported
+here:
+
+- The patient's amylo-1,6-glucosidase activity was **markedly reduced in
+  liver and muscle**, but **leukocyte** activity was higher than in previous
+  cases and "more in the range thought to be characteristic of
+  heterozygotes."
+- **Both parents** showed some reduction in leukocyte activity but **normal
+  muscle** activity; normal hepatic activity in the father and "probably
+  reduced" in the mother.
+- **Tissue variability in the expression of both the homozygotic and the
+  heterozygotic state**, for which "the reasons … are not apparent."
+- Carrier-level activity in **both grandfathers**, with normal levels in
+  both grandmothers.
+- Leukocyte assays in **eight other relatives** produced a pattern "most
+  consistent with a simple Mendelian recessive mode of inheritance … in this
+  patient."
+
+## Methods detail
+
+Per the abstract: amylo-1,6-glucosidase activity was assayed in **liver,
+muscle and leukocytes** of the index patient, and in **leukocytes** of both
+parents, both grandparents, and eight other relatives; hepatic activity was
+also assessed in the father and mother. **Not stated:** the assay protocol,
+any numeric value, unit or reference range for any tissue or family member.
+
+## Authors' conclusions
+
+Per this record's (same) abstract: the family's enzyme pattern across three
+tissues shows substantial variability in both the homozygous and
+heterozygous state that is not readily explained; nonetheless, the pattern
+of leukocyte activity across the extended family is most consistent with
+simple Mendelian recessive inheritance in this patient.
 
 ## Limitations and caveats
 
@@ -119,6 +148,9 @@ a simple Mendelian recessive mode of inheritance … in this patient".
   · [Myopathy in GSD III](Myopathy-In-GSD-III) ·
   [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) ·
   [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
+- Later papers in this wiki: [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases).
+  (later papers on this topic link to the companion PubMed/WoS record
+  instead).
 
 ## Ontology terms
 

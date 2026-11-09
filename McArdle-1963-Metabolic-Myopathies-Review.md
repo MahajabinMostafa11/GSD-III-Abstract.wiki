@@ -127,6 +127,9 @@ comparative remark.
 - [GSD III](GSD-III) ·
   [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
+- Later papers in this wiki: [Lubran 1975](Lubran-1975-McArdles-Disease-Review), [Rowland, Fahn & Schotland 1963](Rowland-1963-McArdles-Disease-Review), [Salter 1968](Salter-1968-Muscle-Glycogenoses-Survey), [Schapira, Dreyfus & Schapira 1970](Schapira-1970-Biochemistry-Striated-Muscle), [Taricco Lavin & Repetto 1965](TariccoLavin-1965-Forbes-Disease-Triiodothyronine), [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (the record's

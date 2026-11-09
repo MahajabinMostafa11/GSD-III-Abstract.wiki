@@ -135,6 +135,8 @@ conclusion beyond the hedge about the cause of death.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
+- Later papers in this wiki: [Gautier, Loth & Pernot 1978](Gautier-1978-Myocardiopathies-Of-Glycogenosis), [Palcoux, Meyer, Rossignol, Raynaud & Bost 1979](Palcoux-1979-Glycogenosis-Type-III-Myocardiopathy).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

@@ -165,6 +165,8 @@ no structural modification was found in a normal population.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
+- Later papers in this wiki: [Moe, Waaler & Garatun-Tjeldstø 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

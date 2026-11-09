@@ -1,5 +1,6 @@
 ---
 type: concept
+hub: true
 title: "Glycogen debranching enzyme"
 description: "The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase."
 up: "[[Theme-Enzyme-And-Mechanisms]]"

@@ -122,6 +122,9 @@ Not stated in the record, beyond the title's assertion.
   [GSD I](GSD-I) · [AGL gene](AGL-Gene) · [GSD III](GSD-III) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
+- Later papers in this wiki: [Moses, Levin, Chayoth & Steinitz 1966](Moses-1966-Enzyme-Induction-Triamcinolone).
+
 ## Ontology terms
 
 - Disease (the title's diagnosis, and the corpus's assignment):

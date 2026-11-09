@@ -132,6 +132,8 @@ Not stated in the record, beyond the association the title asserts.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 
+- Later papers in this wiki: [Rosenfield, Popova & Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD), [Fernandes, Koster, Grose & Sorgedrager 1974](Fernandes-1974-Hepatic-Phosphorylase-Deficiency-Differentiation), [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

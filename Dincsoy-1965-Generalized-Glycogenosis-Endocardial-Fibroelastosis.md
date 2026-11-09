@@ -152,6 +152,8 @@ than previously thought.
 - [Glycogenosis classification](Glycogenosis-Classification) ·
   [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
+- Later papers in this wiki: [Gautier, Loth & Pernot 1978](Gautier-1978-Myocardiopathies-Of-Glycogenosis), [Hsia, Ryan, Krmpotik & Justice 1970](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts), [Sakurai, Tosaka, Mori, Imura & Aoki 1974](Sakurai-1974-Glycogenosis-Type-II-Fourth-Autopsy-Japan), [Toussaint & Danis 1965](Toussaint-1965-Ocular-Histopathology-Generalized-Glycogenosis), [Wallis, Sidbury & Harris 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood).
+
 ## Ontology terms
 
 - Disease (the paper's subject): `MONDO:0009290` — glycogen storage disease II,

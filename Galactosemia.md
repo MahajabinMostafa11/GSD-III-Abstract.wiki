@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "Galactosemia"
 description: "An inherited enzyme defect cited alongside the glycogenoses as a cause of hypoglycemia, with a secondary-inhibition mechanism."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"

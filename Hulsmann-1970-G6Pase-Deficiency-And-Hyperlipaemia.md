@@ -156,6 +156,8 @@ levels, but may correlate positively with blood lactate.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Other Systems](Theme-Other-Systems)
 
+- Later papers in this wiki: [Begemann, Fernandes & Forget 1974](Begemann-1974-Triglyceride-Clearing-GSD).
+
 ## Ontology terms
 
 - Disease: `MONDO:0002413` — glycogen storage disease I (the

@@ -157,6 +157,8 @@ glucose and ketone bodies moving in opposite directions.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- Later papers in this wiki: [Begemann, Fernandes & Forget 1974](Begemann-1974-Triglyceride-Clearing-GSD), [Dosman, Crawhall, Klassen, Mamer & Neumann 1974](Dosman-1974-Urinary-Dicarboxylic-Acids-GSD-I-III), [Fernandes, Koster, Grose & Sorgedrager 1974](Fernandes-1974-Hepatic-Phosphorylase-Deficiency-Differentiation).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (debranching enzyme

@@ -123,6 +123,8 @@ factors the authors identify.
   "generalized glycogenosis" in 1960 does not map cleanly onto one modern type.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
+- Later papers in this wiki: [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis).
+
 ## Ontology terms
 
 - Disease (the cardiac pathology): `MONDO:0009169` — endocardial

@@ -66,10 +66,20 @@ diagnosis needs enzyme assay.
   qualifier**, unlike the others, which carry qualifiers like `*enzymology`;
   it is unclear what, if anything, that difference signifies.
 
-## Methods detail / Authors' conclusions
+## Methods detail
 
-Not applicable; a narrative review making a general diagnostic argument
-about this disease class as a whole.
+Not applicable; a narrative review. No literature search method, inclusion
+criterion or citation count is given in the abstract.
+
+## Authors' conclusions
+
+Per the abstract: prominent clinical symptoms and the role of food as a
+pathological agent make it possible to suspect the various inborn errors of
+carbohydrate metabolism, type III among them, before the results of
+biochemical determinations are available; because of the sometimes
+striking clinical course, this presumptive diagnosis lets therapy start at
+the earliest possible moment. This is a general diagnostic argument about
+the disease class as a whole, not a type-III-specific conclusion.
 
 ## Limitations and caveats
 
@@ -99,6 +109,8 @@ about this disease class as a whole.
   — the comparison diseases this review also covers.
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease) · [GSD VI](GSD-VI)
 - [GSD III](GSD-III) · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
+
+- Later papers in this wiki: [Schaub 1979](Schaub-1979-Hereditary-Storage-Diseases-Liver), [Schaub 1984](Schaub-1984-Metabolic-Myopathies-Childhood-Review).
 
 ## Ontology terms
 

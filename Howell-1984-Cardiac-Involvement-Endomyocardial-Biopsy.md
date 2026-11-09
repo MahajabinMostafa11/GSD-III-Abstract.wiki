@@ -112,6 +112,9 @@ morphologically and biochemically, by endomyocardial biopsy.
   used direct myocardial biopsy.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
+- Later papers in this wiki: [Yedwab, Lidor, Confino, David & Pauzner 1984](Yedwab-1984-Pregnancy-Amylo-16-Glucosidase-Deficiency).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

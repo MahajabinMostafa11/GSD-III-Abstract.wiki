@@ -163,6 +163,7 @@ Each hub page lists its member pages, grouped sensibly, and is mirrored on `Home
 Similar findings from different papers are gathered as **claims** on concept, treatment and synthesis pages, while each paper keeps its own source-summary page. Every such page has a `## Claims` section:
 
 ```markdown
+
 ## Claims
 
 **C1.** <one-sentence claim, specific and testable>

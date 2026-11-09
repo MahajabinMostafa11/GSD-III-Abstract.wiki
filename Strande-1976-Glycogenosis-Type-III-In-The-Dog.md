@@ -145,6 +145,8 @@ leukocyte debranching enzyme assay may permit heterozygote identification.
 - [GSD III](GSD-III) · [Theme — Models](Theme-Models) ·
   [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
+- Later papers in this wiki: [Mochizuki & Otani 1977](Mochizuki-1977-Glycogen-Storage-Disease-Dogs), [Rozenfel'd 1981](Rozenfeld-1981-Models-Enzymopathies-Enzyme-Therapy), [Walvoort 1983](Walvoort-1983-GSD-Animal-Models-Review).
+
 ## Ontology terms
 
 - Disease (the authors' own stated identification, recorded per

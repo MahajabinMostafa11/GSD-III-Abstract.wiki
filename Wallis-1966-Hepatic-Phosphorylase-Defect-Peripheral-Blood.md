@@ -158,6 +158,8 @@ record at all.
   · [GSD III](GSD-III) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- Later papers in this wiki: [Chayoth, Moses & Steinitz 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes), [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases), [Fernandes, Koster, Grose & Sorgedrager 1974](Fernandes-1974-Hepatic-Phosphorylase-Deficiency-Differentiation), [Hülsmann, Eijkenboom, Koster & Fernandes 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia), [Mahler 1969](Mahler-1969-Glycogen-Storage-Diseases), [Manderson, McKiddie, Manners & Stark 1968](Manderson-1968-Liver-Glycogen-Unstable-Diabetes), [Moses, Chayoth, Levin, Lazarovitz & Rubinstein 1968](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes), [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells).
+
 ## Ontology terms
 
 - Disease (the paper's subject): `MONDO:0009294` — glycogen storage disease VI.

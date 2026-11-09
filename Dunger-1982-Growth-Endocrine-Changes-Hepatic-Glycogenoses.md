@@ -128,6 +128,8 @@ defect.
   series.
 - [GSD III](GSD-III) · [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
 
+- Later papers in this wiki: [Janick, Kramish, Daeschel & Coleman 1983](Janick-1983-Diet-Growth-Children-GSD-I-III), [Slonim, Coleman, Moses, Bashan, Shipp & Mushlin 1983](Slonim-1983-Amino-Acid-Disturbances-Type-III-Glycogenosis).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

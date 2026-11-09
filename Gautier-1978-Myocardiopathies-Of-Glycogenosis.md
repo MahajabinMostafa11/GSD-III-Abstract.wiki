@@ -144,6 +144,8 @@ it did in 2 of this series' 6 type III patients.
   for skeletal myopathy in type III.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
+- Later papers in this wiki: [Howell, Noller, Michels, Olson, Edwards & Reeder 1984](Howell-1984-Cardiac-Involvement-Endomyocardial-Biopsy), [Palcoux, Meyer, Rossignol, Raynaud & Bost 1979](Palcoux-1979-Glycogenosis-Type-III-Myocardiopathy).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (this record's

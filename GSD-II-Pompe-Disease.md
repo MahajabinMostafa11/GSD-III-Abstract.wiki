@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "GSD II (Pompe disease)"
 description: "Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"

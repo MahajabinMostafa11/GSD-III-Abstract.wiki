@@ -117,6 +117,8 @@ welcoming the earlier paper.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 
+- Later papers in this wiki: [Huijing 1975](Huijing-1975-Glycogen-Metabolism-And-GSD-Review).
+
 ## Ontology terms
 
 - Disease (the corpus's assignment, recorded and **not** endorsed):

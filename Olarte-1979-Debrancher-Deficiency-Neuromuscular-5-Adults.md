@@ -185,6 +185,8 @@ myopathy workups.
   provocation-protocol data point.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- Later papers in this wiki: [Burr, Weisberg, Slonim, Evans & Benke 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition), [DiMauro & Rowland 1983](DiMauro-1983-Glycogen-Storage-Diseases-Muscle-Genetic-Problems), [Howell, Noller, Michels, Olson, Edwards & Reeder 1984](Howell-1984-Cardiac-Involvement-Endomyocardial-Biopsy), [Hübner & Pongratz 1984](Hubner-1984-Morphology-Metabolic-Myopathies), [Miranda, DiMauro, Antler, Rowland & Stern 1981](Miranda-1981-Glycogen-Debrancher-Deficiency-Muscle-Culture), [Miyaji & Fujisawa 1980](Miyaji-1980-Erythrocyte-Glycogen-Determination-Method), [Nagamatsu, Hokezu, Ohnishi, Osame & Nakagawa 1983](Nagamatsu-1983-Peripheral-Nerve-Disorder-Muscular-Hypertrophy), [Takemura, Ugawa & Inoue 1983](Takemura-1983-Adult-Onset-Type-III-Glycogenosis-Case).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

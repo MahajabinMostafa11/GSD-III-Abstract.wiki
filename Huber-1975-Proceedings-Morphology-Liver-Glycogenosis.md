@@ -137,6 +137,9 @@ this wiki.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
+- Later papers in this wiki: none yet link to this record specifically.
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

@@ -105,6 +105,9 @@ pathogenesis.
   — the other glycogen-metabolism myopathies this review spans.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- [Glycogenosis classification](Glycogenosis-Classification)
+- Later papers in this wiki: none yet link to this record specifically.
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

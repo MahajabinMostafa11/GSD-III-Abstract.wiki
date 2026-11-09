@@ -142,6 +142,8 @@ defect then identified biochemically and histochemically.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- Later papers in this wiki: [Lubran 1975](Lubran-1975-McArdles-Disease-Review), [Schapira, Dreyfus & Schapira 1970](Schapira-1970-Biochemistry-Striated-Muscle).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III, the corpus's

@@ -145,6 +145,8 @@ Not stated in the record.
   [AGL gene](AGL-Gene) · [GSD III](GSD-III) ·
   [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
 
+- Later papers in this wiki: [Moses, Levin & Chayoth 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (a MeSH heading on

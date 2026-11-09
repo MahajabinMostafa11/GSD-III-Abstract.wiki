@@ -98,6 +98,8 @@ Not stated in the abstract (none exists).
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
+- Later papers in this wiki: [Howell, Noller, Michels, Olson, Edwards & Reeder 1984](Howell-1984-Cardiac-Involvement-Endomyocardial-Biopsy).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

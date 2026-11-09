@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "GSD I"
 description: "Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"

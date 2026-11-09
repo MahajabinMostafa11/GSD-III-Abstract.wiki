@@ -93,6 +93,8 @@ Not stated in the record.
   [GSD III](GSD-III) ·
   [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 
+- Later papers in this wiki: [Manderson, McKiddie, Manners & Stark 1968](Manderson-1968-Liver-Glycogen-Unstable-Diabetes).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

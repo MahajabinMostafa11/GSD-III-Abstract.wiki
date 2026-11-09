@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "Fructose-1,6-bisphosphatase deficiency"
 description: "An inherited gluconeogenic defect first defined in a child in whom limit dextrinosis had been suspected; a differential for the GSD III presentation."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"

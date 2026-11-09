@@ -289,3 +289,5 @@ apply to any of them.
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the comparator in C4
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
+
+- Further papers (passing mentions, no distinct claim): [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement), [Janick, Kramish, Daeschel & Coleman 1983](Janick-1983-Diet-Growth-Children-GSD-I-III), [Levin, Moses, Chayoth, Jagoda & Steinitz 1967](Levin-1967-GSD-In-Israel), [Waaler, Garatun-Tjeldstø & Moe 1970](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record), [Moses, Levin & Chayoth 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel), [Szabó & Cholnoky 1970](Szabo-1970-Laboratory-Tests-Type-3-Diagnosis).

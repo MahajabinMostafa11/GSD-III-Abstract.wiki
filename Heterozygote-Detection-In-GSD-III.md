@@ -371,3 +371,5 @@ detect heterozygous carriers of type III disease.
   three
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
+
+- Further papers (passing mentions, no distinct claim): [Canine glycogenosis](Canine-Glycogenosis), [Garatun-Tjeldstø & Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-PubMed-Record), [Impero, Harrison & Nelson 1981](Impero-1981-Salivary-Factor-Cystic-Fibrosis), [Levin, Moses, Chayoth, Jagoda & Steinitz 1967](Levin-1967-GSD-In-Israel), [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin), [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults).

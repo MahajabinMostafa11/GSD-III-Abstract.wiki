@@ -147,6 +147,9 @@ symptoms.
   primarily about, under its modern name.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
+- [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
+- Later papers in this wiki: none yet link to this record specifically.
+
 ## Ontology terms
 
 - Disease (primary subject of the paper): `MONDO:0009290` — glycogen storage

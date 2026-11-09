@@ -96,6 +96,8 @@ Not stated in the record.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) ·
   [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
+- Later papers in this wiki: [Moses, Levin & Chayoth 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

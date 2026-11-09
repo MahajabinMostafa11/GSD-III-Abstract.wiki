@@ -115,6 +115,8 @@ finding statement.
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
+- Later papers in this wiki: [Shin, Ungar, Rieth & Endres 1984](Shin-1984-Simple-Assay-Heterozygotes-Erythrocytes).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

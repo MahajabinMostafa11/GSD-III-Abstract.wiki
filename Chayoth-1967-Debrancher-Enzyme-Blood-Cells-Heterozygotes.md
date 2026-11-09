@@ -173,6 +173,8 @@ used to distinguish normals from carriers on a statistical basis.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
+- Later papers in this wiki: [Chayoth & Moses 1968](Chayoth-1968-Limit-Dextrinosis-Letter), [Cohn, Henningsen, Wang, Jensen, Svejgaard & Hauge 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency), [Hsia, Ryan, Krmpotik & Justice 1970](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts), [Huijing, Klein Obbink & Van Creveld 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study), [Huijing, Obbink & Van Creveld 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-PubMed-Record), [Moses, Chayoth, Levin, Lazarovitz & Rubinstein 1968](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes), [Waaler, Garatun-Tjeldstø & Moe 1970](Waaler-1970-Genetic-Studies-GSD-Type-III), [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study), [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

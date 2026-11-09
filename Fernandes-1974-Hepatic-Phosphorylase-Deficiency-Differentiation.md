@@ -163,6 +163,8 @@ simple hexose-plus-glucagon screen can tentatively flag the diagnosis.
 - [GSD I](GSD-I) · [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
   · [GSD III](GSD-III) · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- Later papers in this wiki: [Huber, Koster, Fernandes & De Bruijn 1975](Huber-1975-Liver-Glycogenosis-Biochemical-Ultrastructural).
+
 ## Ontology terms
 
 - Disease (the paper's primary subject): `MONDO:0009294` — glycogen storage

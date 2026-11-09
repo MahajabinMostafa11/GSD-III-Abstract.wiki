@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "GSD V (McArdle disease)"
 description: "Glycogen storage disease V, muscle phosphorylase deficiency, the main muscle-glycogenosis differential for GSD III myopathy."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"

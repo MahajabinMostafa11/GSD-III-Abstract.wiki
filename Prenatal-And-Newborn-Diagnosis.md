@@ -113,3 +113,5 @@ at all. See [Cultured cell systems](Cultured-Cell-Systems).
   — the corpus's first successful prenatal diagnosis result for GSD III
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
+
+- Further papers (passing mentions, no distinct claim): [Glycogenosis classification](Glycogenosis-Classification), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Veath, Paa, O'Brien & Bernett 1975](Veath-1975-Lysosomal-Storage-Skin-Biopsy-Ultrastructure).

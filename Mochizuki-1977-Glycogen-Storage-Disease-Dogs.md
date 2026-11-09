@@ -89,6 +89,8 @@ self-qualification that the type III identification is tentative.
   report, its identification explicitly unresolved even by its own authors.
 - [GSD III](GSD-III) · [Theme — Models](Theme-Models)
 
+- Later papers in this wiki: [Walvoort 1983](Walvoort-1983-GSD-Animal-Models-Review).
+
 ## Ontology terms
 
 - Disease (the corpus's assignment; the authors' own title marks it

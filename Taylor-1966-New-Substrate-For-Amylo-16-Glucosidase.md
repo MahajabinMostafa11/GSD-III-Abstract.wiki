@@ -120,6 +120,8 @@ developed and applied.
 - [GSD III](GSD-III) ·
   [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 
+- Later papers in this wiki: [Hsia, Ryan, Krmpotik & Justice 1970](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. Both the corpus

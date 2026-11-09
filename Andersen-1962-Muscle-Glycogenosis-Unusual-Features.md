@@ -147,6 +147,9 @@ cases.
 - [GSD III](GSD-III) ·
   [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- [Myopathy in GSD III](Myopathy-In-GSD-III)
+- Later papers in this wiki: [McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review), [Salter 1968](Salter-1968-Muscle-Glycogenoses-Survey).
+
 ## Ontology terms
 
 - Disease (corpus assignment, recorded but **contradicted by the paper's own

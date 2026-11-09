@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "GSD VI"
 description: "Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"

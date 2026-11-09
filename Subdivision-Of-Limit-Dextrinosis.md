@@ -170,3 +170,5 @@ anywhere in this wiki.
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
+
+- Further papers (passing mentions, no distinct claim): [GSD in Israel (cohort)](GSD-In-Israel-Cohort).

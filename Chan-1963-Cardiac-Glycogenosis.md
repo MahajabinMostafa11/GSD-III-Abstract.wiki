@@ -107,6 +107,8 @@ conclusion, and the paper's own conclusions are unavailable.
   ante-mortem diagnostic routes the "only at autopsy" assertion sits against.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
+- Later papers in this wiki: [Brooks, Alleyne & Miller 1972](Brooks-1972-Gross-Cardiac-Involvement-GSD-III), [Kahana, Telem, Steinitz & Solomon 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase), [Miller, Alleyne & Brooks 1972](Miller-1972-Gross-Cardiac-Involvement-Full-Abstract), [Mostafa 1970](Mostafa-1970-Glycogenic-Cardiomegaly-In-A-Dog).
+
 ## Ontology terms
 
 - Disease (corpus assignment, recorded and **not** endorsed):

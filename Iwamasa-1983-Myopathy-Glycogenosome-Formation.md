@@ -130,6 +130,8 @@ pathway of glycogenosome formation.
   corpus's muscle/liver enzyme material.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- Later papers in this wiki: [Nagamatsu, Hokezu, Ohnishi, Osame & Nakagawa 1983](Nagamatsu-1983-Peripheral-Nerve-Disorder-Muscular-Hypertrophy).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

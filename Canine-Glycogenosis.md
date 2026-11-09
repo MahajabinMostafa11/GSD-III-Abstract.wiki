@@ -91,3 +91,5 @@ an animal as having a human disease term.
   the preliminary canine leukocyte-based carrier-detection signal
 - [AGL gene](AGL-Gene) — the 0-7%-of-normal canine debrancher deficit
 - [Theme — Models](Theme-Models)
+
+- [Brooks, Alleyne & Miller 1972](Brooks-1972-Gross-Cardiac-Involvement-GSD-III), [Huijing 1975](Huijing-1975-Glycogen-Metabolism-And-GSD-Review), [Rozenfel'd 1981](Rozenfeld-1981-Models-Enzymopathies-Enzyme-Therapy), [Sakurai, Tosaka, Mori, Imura & Aoki 1974](Sakurai-1974-Glycogenosis-Type-II-Fourth-Autopsy-Japan) — also reference this page.

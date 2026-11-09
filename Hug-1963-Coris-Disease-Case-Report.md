@@ -146,6 +146,8 @@ and regarded the four-method combination as what made it definite.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- Later papers in this wiki: [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect), [McAdams, Hug & Bove 1974](McAdams-1974-Morphologic-Diagnosis-Criteria).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

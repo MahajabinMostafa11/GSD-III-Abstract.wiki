@@ -95,6 +95,8 @@ Not stated (no abstract published).
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [GSD III](GSD-III) · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- Later papers in this wiki: [Lundblad, Zopf, Sjöblad, Chester, Tager, Loonen & Hager 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

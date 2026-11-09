@@ -135,6 +135,9 @@ truncation removes.
   [GSD III](GSD-III) ·
   [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
+- Later papers in this wiki: [Moses, Levin, Chayoth & Steinitz 1966](Moses-1966-Enzyme-Induction-Triamcinolone).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (limit dextrinosis,

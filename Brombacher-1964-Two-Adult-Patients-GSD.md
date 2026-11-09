@@ -150,6 +150,8 @@ persistently enlarged liver and gout.
   [GSD III](GSD-III) ·
   [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
 
+- Later papers in this wiki: [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases), [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (patient 1).

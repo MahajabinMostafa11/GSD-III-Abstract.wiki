@@ -166,6 +166,9 @@ relieve the exercise limitation.
 - [GSD III](GSD-III) ·
   [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
+- Later papers in this wiki: [Moses, Levin & Chayoth 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel), [Salter 1968](Salter-1968-Muscle-Glycogenoses-Survey).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (limit dextrinosis,

@@ -139,6 +139,12 @@ give equivocal results.
 - [GSD III](GSD-III) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
+- [Dietary management](Dietary-Management)
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
+- [Portacaval shunt](Portacaval-Shunt)
+- Later papers in this wiki: [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis), [Fernandes, Koster, Grose & Sorgedrager 1974](Fernandes-1974-Hepatic-Phosphorylase-Deficiency-Differentiation), [Hermann & Mercer 1969](Hermann-1969-Portacaval-Shunt-GSD), [Hug, Krill, Perrin & Guest 1963](Hug-1963-Coris-Disease-Case-Report), [Limbeck & Kelley 1965](Limbeck-1965-Double-Barrel-Glucagon-Test), [McAdams, Hug & Bove 1974](McAdams-1974-Morphologic-Diagnosis-Criteria), [Méndez Aparicio 1980](MendezAparicio-1980-Glycogen-Storage-Disease-Amylo-16-Glucosidase), [Moses, Chayoth, Levin, Lazarovitz & Rubinstein 1968](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes), [Perkoff, Parker & Hahn 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III ("Cori's disease").

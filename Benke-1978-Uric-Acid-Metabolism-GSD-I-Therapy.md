@@ -133,6 +133,8 @@ interpretation.
 - [GSD I](GSD-I) — the disease actually under therapeutic study.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- Later papers in this wiki: [Cohen & Friedman 1979](Cohen-1979-Renal-Tubular-Acidosis-Type-III-Glycogenosis), [Kao, Coleman & Pizzo 1980](Kao-1980-Bleeding-Diathesis-GSD-I-Platelet-Aggregation), [Lange, Arion & Beaudet 1980](Lange-1980-Type-Ib-GSD-Glucose-6-Phosphate-Translocase).
+
 ## Ontology terms
 
 - Disease (the corpus's assignment; the actual subject of therapeutic

@@ -119,6 +119,8 @@ diagnosis, with a definitive procedure specified for each type.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- Later papers in this wiki: [Osang & Schaub 1976](Osang-1976-Congenital-Enzyme-Deficiency-Carbohydrate-Metabolism).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III, the corpus's

@@ -198,6 +198,12 @@ the expression varies by tissue is not apparent.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 
+- [Cultured cell systems](Cultured-Cell-Systems)
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
+- [Glycogenosis classification](Glycogenosis-Classification)
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
+- Later papers in this wiki: [Besley, Cohen, Faed & Wolstenholme 1983](Besley-1983-Amylo-16-Glucosidase-Cultured-Cells-Prenatal), [Cohn, Henningsen, Wang, Jensen, Svejgaard & Hauge 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency), [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases), [Huijing, Obbink & Van Creveld 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-PubMed-Record), [Lemonnier, Moatti & Baussan 1984](Lemonnier-1984-Genetic-Heterogeneity-Diagnosis-Hepatic-Glycogenoses), [Moses, Chayoth, Levin, Lazarovitz & Rubinstein 1968](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes), [Moses, Levin & Chayoth 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel), [Waaler, Garatun-Tjeldstø & Moe 1970](Waaler-1970-Genetic-Studies-GSD-Type-III), [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

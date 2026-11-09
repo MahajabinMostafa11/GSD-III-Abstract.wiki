@@ -99,6 +99,8 @@ Not applicable to this wiki's subject.
   MeSH heading with no recoverable connection to this wiki's subject.
 - [GSD III](GSD-III) · [Theme — Other Systems](Theme-Other-Systems)
 
+- Later papers in this wiki: [Dietl, Riede, Kuhls & Sasse 1977](Dietl-1977-Fructose-Induced-Glycogenosis-Mouse-Liver).
+
 ## Ontology terms
 
 - Disease (the corpus's assignment, recorded and **not** endorsed as

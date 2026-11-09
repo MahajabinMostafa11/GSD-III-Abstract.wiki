@@ -135,6 +135,8 @@ Belgian series, which otherwise matches closely.
   tracked qualitatively.
 - [GSD III](GSD-III) · [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
 
+- Later papers in this wiki: [Osang & Schaub 1976](Osang-1976-Congenital-Enzyme-Deficiency-Carbohydrate-Metabolism), [Schaub 1979](Schaub-1979-Hereditary-Storage-Diseases-Liver), [Schaub 1984](Schaub-1984-Metabolic-Myopathies-Childhood-Review).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III.

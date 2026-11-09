@@ -81,3 +81,5 @@ Storage Disease".
 - [Glucagon as treatment](Glucagon-As-Treatment) — reported to fail in four
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)
+
+- Further papers (passing mentions, no distinct claim): [Böhles, Scharf & Dick 1982](Bohles-1982-TPN-Intragastric-Feeding-D-Thyroxine), [Dietary management](Dietary-Management), [Hermann & Mercer 1969](Hermann-1969-Portacaval-Shunt-GSD), [Portacaval shunt](Portacaval-Shunt), [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction).

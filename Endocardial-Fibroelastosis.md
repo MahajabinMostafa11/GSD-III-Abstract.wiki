@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "Endocardial fibroelastosis"
 description: "Endocardial pathology reported at necropsy alongside myocardial glycogen storage in one corpus record."
 up: "[[Theme-Cardiac]]"

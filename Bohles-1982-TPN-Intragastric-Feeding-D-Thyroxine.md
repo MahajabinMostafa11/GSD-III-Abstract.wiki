@@ -124,6 +124,8 @@ as treatment options when urgent liver-size reduction is needed.
   alternative to portacaval shunt).
 - [GSD III](GSD-III) · [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
+- Later papers in this wiki: [Burr, Weisberg, Slonim, Evans & Benke 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition), [Rhead & LaVelle 1983](Rhead-1983-Intraoral-Nighttime-Feeding-Attachment).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

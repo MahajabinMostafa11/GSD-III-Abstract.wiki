@@ -132,6 +132,8 @@ as well, including Cori's type 3.
   [GSD III](GSD-III) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- Later papers in this wiki: [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964](Brombacher-1964-Two-Adult-Patients-GSD), [Huijing, Klein Obbink & Van Creveld 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study), [Huijing, Obbink & Van Creveld 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-PubMed-Record), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Huijing 1973](Huijing-1973-Hepatic-Glycogen-Synthetase-Deficiency-Letter), [Kahana, Telem, Steinitz & Solomon 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase), [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults).
+
 ## Ontology terms
 
 - Disease (the paper's subject): `MONDO:0009290` — glycogen storage disease II.

@@ -121,6 +121,8 @@ patient, rather than by the glycogenosis producing the multicore change.
   biopsy also confirmed the diagnosis in this patient.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- Later papers in this wiki: [Olarte, DiMauro, Hartwig, Hays, Eastwood, Franco, Chang, Roses, Fetell, Schoenfeldt & Stern 1979](Olarte-1979-Debrancher-Deficiency-Neuromuscular-5-Adults).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

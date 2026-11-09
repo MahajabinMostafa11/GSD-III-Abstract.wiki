@@ -44,46 +44,49 @@ and a MeSH list that fills real gaps.
   (PubMed abbreviation: Scand J Clin Lab Invest), 1971 May; 27(3): 269–272
 - **DOI:** 10.3109/00365517109080218 · **PubMed ID:** 5281102
 - **Country of publication:** England
+- **Why this is the same paper as the companion record:** journal, year,
+  volume, issue and pages match exactly (27(3): 269–272), and the author set
+  is identical. The titles differ only in "type 3" against "Type III" and in
+  capitalization. There is no ambiguity. **What this record adds** that the
+  companion lacks: the DOI, the PubMed ID, the month of publication (May
+  1971), the country (England), and the full MeSH list below.
 
-## Why this is the same paper
+## Study type and design
 
-Journal, year, volume, issue and pages match exactly (27(3): 269–272), and the
-author set is identical. The titles differ only in "type 3" against "Type III"
-and in capitalization. There is no ambiguity.
+`in-vitro` (enzyme kinetics), per the MeSH headings `Kinetics` and
+`Isoenzymes`. Source quality: Tier 1 (peer-reviewed journal), though with no
+abstract this supports nothing above grade C regardless, and that grade
+rests on the companion record's fuller text.
 
-## What this record adds
+## Population or sample
 
-- **DOI:** 10.3109/00365517109080218 — the other record has none.
-- **PubMed ID:** 5281102 — the other record has none.
-- **Month of publication:** May 1971. **Country:** England.
-- **MeSH terms**, which the other record lacks entirely:
-  - **Adult**, **Middle Aged**, **Female**, **Male** — so the subjects were
-    **adults of both sexes**, spanning into middle age. The companion abstract
-    describes them only as heterozygotes and normal persons.
-  - **Heterozygote** — indexed, confirming the carrier focus.
-  - **Kinetics** — indexed, confirming the design.
-  - **Isoenzymes** — indexed. **This is the most interesting heading**: the
-    companion abstract's conclusion is precisely that **no structural
-    modification of the enzyme** was found in a normal population, and an
-    isoenzyme question is what that conclusion answers. The record does not say
-    what was found about isoenzymes, and nothing is concluded.
-  - **Carbon Isotopes** — a radiolabel assay, as in the same group's and
-    Chayoth's other work.
-  - **Erythrocytes/enzymology**, **Glucosidases/\*metabolism**,
-    **Glucose/\*metabolism**, **Glycogen/physiology**, **Glycogen Storage
-    Disease/\*enzymology/genetics**.
-  - Registry number: `IY9XDZ35W2 (Glucose)`.
+Per MeSH: **Adult**, **Middle Aged**, **Female**, **Male** — adults of both
+sexes, spanning into middle age — and **Heterozygote**, confirming a
+carrier-focused study. The companion record's abstract describes the
+subjects only as heterozygotes and normal persons, without ages or sex; this
+record's MeSH fills that gap.
 
-## Findings, methods and conclusions
+## Key findings
 
-**Reported on the companion page.** In summary, so that this page is not empty
-of substance: the affinity constant of amylo-1,6-glucosidase for glucose was
-determined in hemolyzed erythrocytes from probable type III heterozygote
-carriers and from normal persons with high and low enzyme values; **a common Km
-was demonstrated in all cases**, indicating that diminished activity may reflect
-reduced production of the normal enzyme or noncompetitive inhibition rather
-than a structural change; and **no evidence for structural modifications of the
-enzyme in a normal population was obtained.**
+**Not available in this record** — no abstract exists, so no finding text
+is present. The MeSH headings confirm the study examined **Isoenzymes**:
+whether the enzyme shows structural variation is the question the headings
+point to, but **no result is stated here**. See the companion page for the
+full findings (common Km across groups; no structural modification found).
+
+## Methods detail
+
+Per MeSH: a **Carbon Isotopes** radiolabel assay — consistent with the same
+research group's and Chayoth's other kinetic work — applied to
+**Erythrocytes/enzymology** and **Glucosidases/\*metabolism**. **Not
+stated in this record:** the specific isotope, assay protocol, or any
+numeric value; these appear, where available at all, on the companion page.
+
+## Authors' conclusions
+
+**Not available in this record** — no abstract exists. See the companion
+page: a common Km was demonstrated across carrier and normal groups, and no
+evidence of structural enzyme modification was found.
 
 ## Limitations and caveats
 
@@ -115,6 +118,8 @@ enzyme in a normal population was obtained.**
   tissue used for mechanism.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
+- Later papers in this wiki: [Moe, Waaler & Garatun-Tjeldstø 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus).
+  (later papers on this topic link to the companion Scholar record instead).
 
 ## Ontology terms
 

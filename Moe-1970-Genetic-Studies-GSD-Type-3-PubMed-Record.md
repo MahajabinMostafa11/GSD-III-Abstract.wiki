@@ -49,51 +49,66 @@ the corpus holds about this paper.
   Paediatr Scand), 1970 Sep; 59(5): **529–535**
 - **DOI:** 10.1111/j.1651-2227.1970.tb16803.x
 - **PubMed ID:** 5272597 · **Country of publication:** Sweden
+- **Why this is the same paper as the companion record:** journal, year,
+  volume and issue match exactly (Acta Paediatrica Scandinavica, 1970,
+  59(5)), the author set is identical, and the **starting page is the same**:
+  the companion record gives page 529 with no end page, and this record gives
+  529–535. The titles differ only in capitalization and in "TYPE-III" against
+  "type 3." There is no ambiguity. **What this record adds** that the
+  companion lacks: the DOI, the PubMed ID, the full page range 529–535 (the
+  companion gave only a start page with `page_count: 0`, leaving open whether
+  it was a short item), the month of publication (September 1970), the second
+  author's surname uncorrupted, and the full MeSH list below.
 
-## Why this is the same paper
+## Study type and design
 
-Journal, year, volume and issue match exactly (Acta Paediatrica Scandinavica,
-1970, 59(5)), the author set is identical, and the **starting page is the
-same**: the companion record gives page 529 with no end page, and this record
-gives 529–535. The titles differ only in capitalization and in "TYPE-III"
-against "type 3." There is no ambiguity.
+`genetic-survey`, per MeSH `Pedigree` and `Consanguinity`. Source quality
+Tier 1 (peer-reviewed journal), though with no abstract this supports
+nothing above grade D regardless; neither corpus record carries the paper's
+own findings.
 
-## What this record adds
+## Population or sample
 
-- **DOI:** 10.1111/j.1651-2227.1970.tb16803.x — the other record has none.
-- **PubMed ID:** 5272597 — the other record has none.
-- **The full page range, 529–535**, so a seven-page paper. The companion record
-  gave only a start page with `page_count: 0`, which had left open whether it
-  was a short item.
-- **Month of publication:** September 1970.
-- **The second author's surname, uncorrupted.**
-- **MeSH terms**, which the other record lacks entirely, and which sketch the
-  study the corpus otherwise knows nothing about:
-  - **Consanguinity** — indexed. **This is the corpus's first appearance of
-    consanguinity in any record**, and in a recessive disease it is the
-    classical genetic observation. **What was found is unknown.**
-  - **Pedigree** — family structures were constructed.
-  - **Glucosidases/\*blood** — a major heading: the enzyme was measured in
-    **blood**, which places this study in the same methodological dispute as
-    the 1967–1968 carrier work.
-  - **Glycogen/blood** and **Liver Glycogen/analysis** — blood glycogen and
-    liver glycogen both measured.
-  - **Liver Diseases/enzymology/\*genetics** and **Muscular
-    Diseases/enzymology/genetics** — **both** liver and muscle indexed, so
-    muscle involvement was part of the study. Given that the corpus
-    simultaneously holds thirty type III patients with **no** muscular
-    involvement ([Moses 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel)) and
-    one with a frank myopathy, a 1970 genetic study indexed for both tissues is
-    exactly the record that might have spoken to that split.
-  - **Age headings:** Infant; Child, Preschool; Child; **Adult** — so the
-    series spans infancy to adulthood.
-  - **Male** — indexed; no Female heading.
-  - Registry number: `EC 3.2.1.- (Glucosidases)`.
+Per MeSH age headings: **Infant; Child, Preschool; Child; Adult** — so the
+series spans infancy to adulthood — and **Male** is indexed, with no Female
+heading. **Consanguinity** is indexed, the corpus's first appearance of
+consanguinity in any record, and the classical genetic observation in a
+recessive disease; **what degree of consanguinity, and in how many
+families, is not stated by either record.** **Pedigree** confirms family
+structures were constructed. No sample size is given in either record.
 
-## Findings, methods and conclusions
+## Key findings
 
-**Not available from either record.** Both corpus entries for this paper lack
-an abstract. Everything above is title and indexing.
+**Not available from either record.** Both corpus entries for this paper
+lack an abstract. The MeSH headings below sketch what the study addressed,
+but assert no result:
+
+- **Glucosidases/\*blood** — a major heading: the enzyme was indexed as
+  measured in **blood**, which places this study in the same methodological
+  dispute as the 1967–1968 carrier work, but **no value or conclusion is
+  recorded**.
+- **Glycogen/blood** and **Liver Glycogen/analysis** — blood glycogen and
+  liver glycogen both indexed as measured, with **no value given**.
+- **Liver Diseases/enzymology/\*genetics** and **Muscular
+  Diseases/enzymology/genetics** — **both** liver and muscle indexed, so
+  muscle involvement was part of the study. Given that the corpus
+  simultaneously holds thirty type III patients with **no** muscular
+  involvement ([Moses 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel)) and
+  one with a frank myopathy, a 1970 genetic study indexed for both tissues is
+  exactly the record that might have spoken to that split, **but what it
+  found is not available from either corpus record.**
+
+## Methods detail
+
+Registry number `EC 3.2.1.- (Glucosidases)`, consistent with a glucosidase
+assay. **Not stated in either record:** the specific assay protocol, or any
+numeric value.
+
+## Authors' conclusions
+
+**Not available from either record.** Both corpus entries for this paper
+lack an abstract, so no conclusion text exists anywhere in the corpus for
+this paper.
 
 ## Limitations and caveats
 
@@ -133,6 +148,9 @@ an abstract. Everything above is title and indexing.
   headings from infant to adult.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
+- Later papers in this wiki: [Garatun-Tjeldstø & Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes), [Moe, Waaler & Garatun-Tjeldstø 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus).
+  (later papers on this topic link to the companion Web of Science record
+  instead).
 
 ## Ontology terms
 

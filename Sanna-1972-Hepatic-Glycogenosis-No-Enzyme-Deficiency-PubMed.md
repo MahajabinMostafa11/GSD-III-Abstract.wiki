@@ -51,19 +51,17 @@ and is the main reason this page exists.
   to an eight-page paper.
 - **DOI:** none in the record. **PubMed ID:** 4341584.
 - **Country of publication:** France.
-
-## Why this is the same paper
-
-Journal (Annales de Pédiatrie / Semaine des Hôpitaux — see note below), year
-(1972), the starting page (507), and the author set are identical, and the
-titles match save for "biological" against "laboratory" and the garbled
-fourth author's name. **One discrepancy is worth flagging rather than
-resolving**: the companion Web of Science record gives the journal as
-**Semaine des Hôpitaux**, while this PubMed record gives **Annales de
-Pédiatrie**. Both records agree on everything else (authors, year, title,
-starting page), so they are treated as the same paper, and the journal
-discrepancy is recorded as an unresolved inconsistency between the two
-database entries rather than silently resolved in either direction.
+- **Why this is the same paper as the companion record:** journal (Annales
+  de Pédiatrie / Semaine des Hôpitaux — see note below), year (1972), the
+  starting page (507), and the author set are identical, and the titles
+  match save for "biological" against "laboratory" and the garbled fourth
+  author's name. **One discrepancy is worth flagging rather than
+  resolving**: the companion Web of Science record gives the journal as
+  **Semaine des Hôpitaux**, while this PubMed record gives **Annales de
+  Pédiatrie**. Both records agree on everything else (authors, year, title,
+  starting page), so they are treated as the same paper, and the journal
+  discrepancy is recorded as an unresolved inconsistency between the two
+  database entries rather than silently resolved in either direction.
 
 ## Study type and design
 

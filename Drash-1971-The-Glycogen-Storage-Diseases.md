@@ -181,6 +181,8 @@ Reported above in full — the abstract **is** the authors' conclusion.
 - [GSD III](GSD-III) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- Later papers in this wiki: [Badoual, Sanna, Tichet, Lestrade & Grenet 1972](Badoual-1972-Hepatic-Glycogenoses-Without-Known-Enzyme-Deficiency), [Chibisov, Akhmina, Barashnev, Popova & Rozenfel'd 1972](Chibisov-1972-Significance-Of-Type-3-GSD), [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis), [McAdams, Hug & Bove 1974](McAdams-1974-Morphologic-Diagnosis-Criteria), [Osang & Schaub 1976](Osang-1976-Congenital-Enzyme-Deficiency-Carbohydrate-Metabolism), [Sanna, Lestradet, Tichet, Grenet & Badoual 1972](Sanna-1972-Hepatic-Glycogenosis-No-Enzyme-Deficiency-PubMed), [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III, the corpus's

@@ -158,6 +158,8 @@ by diverting portal blood around the liver.
 - [GSD I](GSD-I) · [GSD III](GSD-III)
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
+- Later papers in this wiki: [Benke & Gold 1978](Benke-1978-Uric-Acid-Metabolism-GSD-I-Therapy), [Böhles, Scharf & Dick 1982](Bohles-1982-TPN-Intragastric-Feeding-D-Thyroxine), [Burr, Weisberg, Slonim, Evans & Benke 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition), [Chibisov & Karmanskii 1982](Chibisov-1982-Hyperlipoproteinemia-Glycogenosis-Treatment), [Rhead & LaVelle 1983](Rhead-1983-Intraoral-Nighttime-Feeding-Attachment).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (the corpus's

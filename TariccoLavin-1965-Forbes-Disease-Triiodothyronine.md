@@ -111,6 +111,8 @@ Not stated in the record.
   [GSD III](GSD-III) ·
   [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
+- Later papers in this wiki: [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

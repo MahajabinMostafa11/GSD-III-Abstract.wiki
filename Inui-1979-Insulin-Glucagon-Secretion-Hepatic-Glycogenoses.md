@@ -122,6 +122,8 @@ beta-cell function for growth management in these patients.
 - [GSD I](GSD-I) · [GSD III](GSD-III) ·
   [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- Later papers in this wiki: [Dunger, Preece, Holder, Okae & Leonard 1982](Dunger-1982-Growth-Endocrine-Changes-Hepatic-Glycogenoses), [Dunger, Preece & Leonard 1984](Dunger-1984-Patterns-Growth-Hepatic-Glycogenoses), [Inui, Okada, Yabuuchi, Yutaka & Kodama 1980](Inui-1980-Alpha-Ketoglutaric-Aciduria-Type-I-Glycogenosis), [Janick, Kramish, Daeschel & Coleman 1983](Janick-1983-Diet-Growth-Children-GSD-I-III), [Slonim, Coleman, Moses, Bashan, Shipp & Mushlin 1983](Slonim-1983-Amino-Acid-Disturbances-Type-III-Glycogenosis).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

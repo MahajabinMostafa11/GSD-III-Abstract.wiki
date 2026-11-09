@@ -103,6 +103,8 @@ confirmation implied by the title and MeSH.
   without resolving, whether a similar risk exists in type III.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- Later papers in this wiki: [Fellows, Lowe, Ogilvie, Stevens, Toghill & Atkinson 1983](Fellows-1983-Type-III-Liver-Disease-Adults-Atypical-Histology).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

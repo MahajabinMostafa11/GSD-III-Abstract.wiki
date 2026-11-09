@@ -134,6 +134,8 @@ enzyme's genetic expression is developmentally stable in muscle.
   paper's background section echoes.
 - [GSD III](GSD-III) · [Theme — Models](Theme-Models)
 
+- Later papers in this wiki: [DiMauro & Rowland 1983](DiMauro-1983-Glycogen-Storage-Diseases-Muscle-Genetic-Problems).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

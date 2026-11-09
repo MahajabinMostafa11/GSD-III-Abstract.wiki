@@ -144,6 +144,8 @@ disease's muscle phenotype.
   records.
 - [GSD III](GSD-III) · [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
+- Later papers in this wiki: [Yudkoff, Nissim, Stanley, Baker & Segal 1984](Yudkoff-1984-Glucose-Infusions-Glycine-Kinetics-Nitrogen-Metabolism).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

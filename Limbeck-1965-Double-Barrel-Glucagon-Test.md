@@ -161,6 +161,9 @@ disease.
   [GSD III](GSD-III) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
+- Later papers in this wiki: [Larner, Loe & Nelson 1969](Larner-1969-Liver-Phosphorylase-Depression-Type-3), [Mahler 1969](Mahler-1969-Glycogen-Storage-Diseases), [McAdams, Hug & Bove 1974](McAdams-1974-Morphologic-Diagnosis-Criteria), [Szabó & Cholnoky 1970](Szabo-1970-Laboratory-Tests-Type-3-Diagnosis).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

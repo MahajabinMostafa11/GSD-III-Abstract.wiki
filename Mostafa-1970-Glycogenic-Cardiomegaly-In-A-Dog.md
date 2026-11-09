@@ -143,6 +143,8 @@ and a distinctive pattern of glycogen in capillaries and all arterial media.
 - [GSD I](GSD-I) — the "von Gierke-like syndrome" of the review.
 - [GSD III](GSD-III) · [Theme — Models](Theme-Models)
 
+- Later papers in this wiki: [Chibisov, Akhmina, Barashnev, Popova & Rozenfel'd 1972](Chibisov-1972-Significance-Of-Type-3-GSD), [Strande, Rafiquzzaman, Svenkerud & Hauge 1976](Strande-1976-Glycogenosis-In-The-Dog).
+
 ## Ontology terms
 
 - Disease (what the histochemistry conformed to): `MONDO:0009290` — glycogen

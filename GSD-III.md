@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "GSD III (glycogen storage disease III)"
 description: "The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291."
 up: "[[Home_GSD-III-Abstract]]"

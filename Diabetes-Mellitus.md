@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "Diabetes mellitus"
 description: "A comparison disease in this corpus: brittle diabetes can produce hepatomegaly with high liver glycogen and no enzyme deficiency."
 up: "[[Theme-Hepatic]]"

@@ -115,6 +115,26 @@ proceedings).
 Not stated, and not applicable to a narrative review at this depth. No
 literature search method, inclusion criterion or citation count is given.
 
+## Authors' conclusions
+
+The abstract states no single summary conclusion separate from the findings
+above; as a symposium review, its conclusions are the characterizations
+themselves. Read together, the record's conclusion is that **hypoglycemia in
+the enzymatic disorders has distinct, enzyme-specific mechanisms rather than
+one shared explanation**: fixed and severe in type I glycogenosis (glucose-
+6-phosphatase deficiency), intermittent in the other glycogenoses including
+type III, and in very young children with limit dextrinosis specifically a
+tendency to fasting hypoglycemia that the author attributes to gluconeogenic
+mechanisms unable to keep pace, a sentence that is cut off before stating
+with what. The review also concludes, on the hormonal side, that diminished
+epinephrine or glucagon production may explain hypoglycemia in "certain
+cases" through impaired phosphorylase activation, and, on the comparison
+diseases, that galactosemia and fructose intolerance cause hypoglycemia by a
+different, secondary-inhibition mechanism (toxic metabolite accumulation)
+rather than the glycogenoses' direct enzyme blockage. The author explicitly
+does not extend her review to the general role of gluconeogenesis in blood
+sugar maintenance, even though she invokes it for limit dextrinosis.
+
 ## Limitations and caveats
 
 - **A review, so nothing here is primary evidence.** Every statement is the
@@ -158,6 +178,10 @@ literature search method, inclusion criterion or citation count is given.
   — the same author's earlier work in this corpus.
 - [GSD I](GSD-I) · [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) ·
   [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
+
+- [Dietary management](Dietary-Management)
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
+- Later papers in this wiki: [Baker & Winegrad 1970](Baker-1970-Fructose-16-Diphosphatase-Deficiency), [Cain & Ryman 1971](Cain-1971-High-Liver-Glycogen-In-HFI), [Chibisov, Akhmina, Barashnev, Popova & Rozenfel'd 1972](Chibisov-1972-Significance-Of-Type-3-GSD), [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis), [Moses, Levin, Chayoth & Steinitz 1966](Moses-1966-Enzyme-Induction-Triamcinolone), [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells).
 
 ## Ontology terms
 

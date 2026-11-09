@@ -95,6 +95,8 @@ Not stated in the abstract (none exists).
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- Later papers in this wiki: [Rosenfeld, Chibisov, Karmansky, Tabolin, Chistova & Leontiev 1980](Rosenfeld-1980-Serum-Lipoproteins-GSD-17-Patients).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

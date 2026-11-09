@@ -122,6 +122,8 @@ Not stated in the record.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
+- Later papers in this wiki: [Chibisov, Leont'ev & Rozenfel'd 1975](Chibisov-1975-Liver-Glycogen-Metabolism-Type-III-PubMed), [Tabolin, Korneeva, Mukhina, Rozenfel'd & Chibisov 1977](Tabolin-1977-Diagnosis-Hepatic-Glycogen-Disease).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

@@ -168,6 +168,8 @@ given an affected sibling.
 - [Glycogenosis classification](Glycogenosis-Classification) · [GSD III](GSD-III)
   · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- Later papers in this wiki: [Cain & Ryman 1971](Cain-1971-High-Liver-Glycogen-In-HFI), [Rosenfield, Popova & Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD), [Dosman, Crawhall, Klassen, Mamer & Neumann 1974](Dosman-1974-Urinary-Dicarboxylic-Acids-GSD-I-III), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation).
+
 ## Ontology terms
 
 - Disease (the paper's subject): `MONDO:0009251` —

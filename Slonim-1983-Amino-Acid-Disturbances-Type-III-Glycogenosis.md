@@ -139,6 +139,8 @@ type I.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
   · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- Later papers in this wiki: [Slonim, Coleman & Moses 1984](Slonim-1984-Myopathy-Growth-Failure-High-Protein-Enteral-Therapy).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

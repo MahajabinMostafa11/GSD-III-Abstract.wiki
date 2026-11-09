@@ -51,55 +51,58 @@ ingested and none is merged. **The 31 relatives are counted once.**
 - **DOI:** 10.1159/000152128
 - **PubMed ID:** 5243393
 - **Country of publication:** Switzerland
+- **Why this is the same paper as the companion record:** the **pages match
+  exactly** (128–136), as do the **journal**, the **year** and the **author
+  set**. The titles differ only in that the other record's Google Scholar
+  form uses a colon where PubMed uses a full stop. There is no ambiguity.
+  **What this record adds** that the other lacks: the DOI, the PubMed ID,
+  volume 18 issue 2 (the Google Scholar record carries no volume or issue at
+  all), the country of publication, and the full MeSH list below.
 
-## Why this is the same paper
+## Study type and design
 
-The **pages match exactly** (128–136), as do the **journal**, the **year** and
-the **author set**. The titles differ only in that the other record's Google
-Scholar form uses a colon where PubMed uses a full stop. There is no ambiguity.
+`genetic-survey`, per MeSH `Pedigree` and `Heterozygote`. Source quality:
+Tier 1 (peer-reviewed journal), though with no abstract this supports
+nothing above grade C regardless, resting on the companion record's fuller
+text.
 
-## What this record adds
+## Population or sample
 
-Everything here is metadata absent from the other record:
+Per MeSH: **Adult**, **Female**, **Male** — so the 31 relatives (per the
+companion record) were **adults of both sexes**; the companion record itself
+says only "relatives", without ages or sex. **Pedigree** is also indexed,
+confirming that family structures were constructed — information the
+companion abstract does not mention.
 
-- **DOI:** 10.1159/000152128 — the other record has none.
-- **PubMed ID:** 5243393 — the other record has none.
-- **Volume 18, issue 2.** The Google Scholar record carries **no volume and no
-  issue at all**, which left that page unable to cite the article fully. This
-  record supplies both.
-- **Country of publication: Switzerland.**
-- **MeSH terms**, which the other record lacks entirely, and which fill real
-  gaps in the companion page's account of the sample:
-  - **Adult** — so the 31 relatives were **adults**. The companion record says
-    only "relatives".
-  - **Female** and **Male** — both sexes.
-  - **Heterozygote** — indexed explicitly, confirming carrier detection as the
-    paper's subject.
-  - **Pedigree** — so family structures were constructed, which the companion
-    abstract does not mention.
-  - **Leukocytes/\*enzymology**, **Glycoside Hydrolases/\*metabolism**,
-    **Glucosyltransferases/\*metabolism**, and **Glycogen Storage
-    Disease/\*enzymology/genetics**.
-  - Registry number: `EC 3.2.1.- (Glycoside Hydrolases)`.
-- **The `Glucosyltransferases/*metabolism` heading is worth noting**: a
-  glucosyltransferase is the **transferase** activity of the debranching enzyme
-  system, as distinct from the glucosidase. Together with the companion
-  record's phrase "overall activity of the **system**", it suggests the paper
-  measured the system rather than the glucosidase alone — which is one of the
-  candidate explanations for why its result disagrees with others. **This is an
-  inference from an indexing term, and is not asserted.**
+## Key findings
 
-## Findings, methods and conclusions
+**Not available in this record** — no abstract exists, so no finding text
+is present. The MeSH heading `Glucosyltransferases/*metabolism` indicates
+the **transferase** activity of the debranching enzyme system (distinct
+from the glucosidase activity) was indexed as a subject of the paper; taken
+with the companion record's phrase "overall activity of the **system**",
+this suggests the paper may have measured the system rather than the
+glucosidase alone — a candidate explanation for why its result disagrees
+with others, but this is an inference from an indexing term and **is not
+asserted as a finding here**. See the companion page for the actual
+findings.
 
-**Reported on the companion page**, not restated here:
-[Huijing 1968 — The activity of the debranching-enzyme system in leucocytes](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study).
-In summary, so that this page is not empty of substance: leucocyte
-debranching-enzyme activity was measured in **31 relatives** of patients with a
-deficiency of the system, by a previously described method and a new simplified
-one which **agreed**; **all** relatives fell within the normal range of
-**0.12–0.80 mU/mg protein**; and the authors conclude that **"it is not
-possible to detect heterozygotes"**, stating this is "in contrast with" other
-reports — a clause the companion record truncates.
+## Methods detail
+
+Per MeSH: assays of `Leukocytes/*enzymology`, `Glycoside
+Hydrolases/*metabolism`, and `Glucosyltransferases/*metabolism`, registry
+EC 3.2.1.- (Glycoside Hydrolases). **Not stated in this record:** the
+specific assay protocol or any numeric value; these appear, where
+available, on the companion page (a previously described method and a new
+simplified one, which agreed).
+
+## Authors' conclusions
+
+**Not available in this record** — no abstract exists. See the companion
+page: leucocyte debranching-enzyme activity was measured in 31 relatives,
+all fell within the normal range of 0.12–0.80 mU/mg protein, and the
+authors conclude "it is not possible to detect heterozygotes," stating this
+is "in contrast with" other reports.
 
 ## Limitations and caveats
 
@@ -137,6 +140,8 @@ reports — a clause the companion record truncates.
   same investigators' earlier work.
 - [AGL gene](AGL-Gene) · [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
   · [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
+- Later papers in this wiki: none yet link to this record specifically
+  (later papers on this topic link to the companion Scholar record instead).
 
 ## Ontology terms
 

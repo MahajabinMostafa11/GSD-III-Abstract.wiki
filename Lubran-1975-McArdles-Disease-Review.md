@@ -37,6 +37,10 @@ glycogenosis surveys of
 
 `review`. Source quality **Tier 2** (narrative review).
 
+## Population or sample
+
+**Not applicable and not stated.** A review; no series of its own.
+
 ## Key findings
 
 - **Clinical features of McArdle's disease (inherited deficiency of skeletal
@@ -49,10 +53,17 @@ glycogenosis surveys of
   primary defect of motoneurons"** — an alternative, neurogenic hypothesis for
   McArdle's disease, offered as a possibility rather than a finding.
 
-## Methods detail / Authors' conclusions
+## Methods detail
 
-Not applicable; a review. The motoneuron hypothesis is the paper's most
-distinctive proposal, and it is presented as speculative.
+Not applicable; a review. No literature search method, inclusion criterion
+or citation count is given in the abstract.
+
+## Authors' conclusions
+
+The abstract gives no separate summary conclusion beyond the findings above.
+The motoneuron hypothesis is the paper's most distinctive proposal, and it is
+presented as speculative ("attention is drawn to the possibility"), not as a
+settled conclusion.
 
 ## Limitations and caveats
 

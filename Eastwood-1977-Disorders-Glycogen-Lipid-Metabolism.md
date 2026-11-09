@@ -93,6 +93,8 @@ Not stated in the abstract.
   — the other muscle glycogenoses this review spans
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- Later papers in this wiki: [Bosch & Munsat 1979](Bosch-1979-Metabolic-Myopathies).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

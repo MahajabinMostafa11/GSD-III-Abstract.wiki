@@ -41,6 +41,13 @@ same subject by the same author, seven years later.
 `review`, confirmed by PubMed Publication Types: "Journal Article; Review."
 Source quality **Tier 1** nominally, graded D for lack of abstract content.
 
+## Population or sample
+
+**Not stated in this record.** MeSH indexes **Adult**, **Child**,
+**Female**, **Male**, so the review covers both pediatric and adult patients
+of both sexes across the glycogenoses it surveys, but no numbers or series
+of its own are given; it is a review, not a primary study.
+
 ## Key findings
 
 No findings recoverable; the MeSH shows scope:
@@ -58,6 +65,17 @@ No findings recoverable; the MeSH shows scope:
 - **`Glycogen Storage Disease Type I/physiopathology/surgery`** — surgery is
   indexed for type I specifically (consistent with the corpus's one
   portacaval shunt record), not for type III.
+
+## Methods detail
+
+**Not stated in this record.** No abstract exists; no literature search
+method, inclusion criterion or citation count is given anywhere in the
+record.
+
+## Authors' conclusions
+
+**Not available in this record.** No abstract exists, so no conclusion
+text is present; only the title and MeSH terms above are recoverable.
 
 ## Limitations and caveats
 

@@ -142,6 +142,9 @@ enzyme in glycogen storage disease.
 - [GSD III](GSD-III) ·
   [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 
+- [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
+- Later papers in this wiki: [Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia), [Moses, Chayoth, Levin, Lazarovitz & Rubinstein 1968](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes), [Moses, Levin & Chayoth 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel), [Taylor & Whelan 1966](Taylor-1966-New-Substrate-For-Amylo-16-Glucosidase).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. Both the corpus

@@ -145,6 +145,9 @@ sustained on a regular diet.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
+- [Dietary management](Dietary-Management)
+- Later papers in this wiki: [Hülsmann, Eijkenboom, Koster & Fernandes 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia), [Porter, Putnam, Benichou & Starzl 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia).
+
 ## Ontology terms
 
 - Disease (the patient's disease): `MONDO:0002413` — glycogen storage disease

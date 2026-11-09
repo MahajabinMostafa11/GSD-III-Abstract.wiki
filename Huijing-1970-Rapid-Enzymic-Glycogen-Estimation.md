@@ -119,6 +119,8 @@ liver or under 10 mg of muscle.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
+- Later papers in this wiki: [Huijing 1973](Huijing-1973-Hepatic-Glycogen-Synthetase-Deficiency-Letter), [Huijing 1975](Huijing-1975-Glycogen-Metabolism-And-GSD-Review), [Hülsmann, Eijkenboom, Koster & Fernandes 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III, the corpus's

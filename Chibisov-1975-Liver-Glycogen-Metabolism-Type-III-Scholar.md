@@ -36,44 +36,69 @@ PubMed record for the complete text.**
   publisher given** in the BibTeX.
 - **DOI:** none. **PubMed ID:** none in this record; the companion gives
   **166513**.
+- **Why this is the same paper as the companion record:** journal, year,
+  volume, issue and page range match exactly, the author set is identical,
+  and the abstract text is **word-for-word identical up to the point this
+  record's text stops** (526 characters here against 658 on the companion).
+  There is no ambiguity. This record **lacks** the PubMed ID (166513), the
+  Web of Science ID (WOS:A1975W194300012), the full MeSH panel, and the
+  institutional addresses that the PubMed record carries.
 
-## Why this is the same paper
+## Study type and design
 
-Journal, year, volume, issue and page range match exactly, the author set is
-identical, and the abstract text is **word-for-word identical up to the point
-this record's text stops** (526 characters here against 658 on the companion).
-There is no ambiguity.
+`case-report`, a single-patient biochemical study. Source quality: Tier 3
+(Google Scholar Only; no PubMed or Web of Science entry for this record).
 
-## What this record adds / lacks
+## Population or sample
 
-- **Adds:** nothing beyond what the PubMed record already carries more fully.
-- **Lacks:** the PubMed ID (166513), the Web of Science ID
-  (WOS:A1975W194300012), the full MeSH panel, the institutional addresses,
-  and — most importantly — **the erythrocyte structural comparison**, which is
-  exactly the sentence this record's text is cut off before completing.
+One patient with type III glycogenosis (limit dextrinosis). No age, sex or
+further detail is stated in this record's (truncated) abstract text.
 
-## Findings, methods and conclusions
+## Key findings
 
-**Reported on the companion page.** In summary: absence of hepatic
-amylo-1,6-glucosidase with anomalous liver glycogen structure in a needle
-biopsy; galactose and adrenaline loading typical for type III; oral glucose
-and protein tolerance tests; and an erythrocyte polysaccharide structure
-anomalous and resembling the patient's own liver glycogen structure — this
-last point available only on the companion page.
+- **Absence of amylo-1,6-glucosidase activity** in a liver tissue punctate
+  (needle biopsy).
+- **Significant accumulation of glycogen, anomalous in structure**, in the
+  same liver tissue.
+- **Galactose and adrenaline loading caused alterations typical for type
+  III glycogenosis.**
+- **Blood glucose and lactate content were studied** in response to peroral
+  (oral) administration of glucose and protein.
+- **The text breaks off mid-sentence** at "In erythrocytes of the patient
+  the" — the erythrocyte structural finding itself is **not available in
+  this record**; it is completed only on the companion PubMed page.
+
+## Methods detail
+
+Liver tissue punctate (needle biopsy) with amylo-1,6-glucosidase assay and
+glycogen structural examination; galactose and adrenaline loading tests;
+oral glucose and protein tolerance tests with blood glucose and lactate
+measurement. **Not stated in the abstract:** specific enzyme activity
+values, loading doses, or glucose/lactate values.
+
+## Authors' conclusions
+
+Not available in this record — the abstract is truncated before the
+authors' conclusions are reached. See the companion PubMed record for the
+complete text.
 
 ## Limitations and caveats
 
-- **Truncated**, tagged `status/truncated-abstract`, at precisely the sentence
-  the companion record completes.
-- **Duplicated within the corpus**, tagged `status/possible-duplicate`. **The
-  patient is counted once.**
-- All the limitations of the underlying paper apply and are set out on the
-  companion page.
+- **Truncated**, tagged `status/truncated-abstract`, at precisely the
+  sentence the companion record completes.
+- **Duplicated within the corpus**, tagged `status/possible-duplicate`.
+  **The patient is counted once**, on the companion PubMed page.
+- One patient; no values are given for any of the measurements described.
+- All further limitations of the underlying paper are set out on the
+  companion page, which carries the complete abstract.
 
 ## Connections
 
 - [Chibisov 1975 (PubMed record)](Chibisov-1975-Liver-Glycogen-Metabolism-Type-III-PubMed)
   — the same paper's other corpus record, with the complete findings.
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
+- Later papers in this wiki: none yet link to this record specifically
+  (later papers on this topic link to the PubMed companion record instead).
 
 ## Ontology terms
 
@@ -108,5 +133,9 @@ agree; the Abstract column is fuller and was used, truncated at "In
 erythrocytes of the patient the". Parsed entry: year 1975, no DOI, no GS ID,
 no PubMed ID, no keywords.
 
-**Claude Enrichment (JSON).** The reader output for this record's enrichment
-block is truncated to closing braces only, so no content is available.
+**Claude Enrichment (JSON).** Model claude-sonnet-4-6 notes this is indexed
+in Europe PMC under Voprosy Meditsinskoi Khimii (Problems of Medical
+Chemistry), a Soviet/Russian scientific journal, implying peer review though
+not explicitly confirmed; confidence "medium", `likely_peer_reviewed: true`,
+`peer_review_evidence: "inferred_from_venue"`. Recorded as LLM-generated
+metadata, not evidence.

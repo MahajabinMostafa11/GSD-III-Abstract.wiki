@@ -96,6 +96,8 @@ Not stated in the abstract (none exists).
   — the corpus's major adult-onset myopathy series.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
+- Later papers in this wiki: [Maruyama, Sekiguchi, Osawa, Yamane & Haruta 1984](Maruyama-1984-Neuromuscular-Disorders-Type-III-Cori-Forbes), [Singer, Cornelio, Bresolin, DiMauro & Rowland 1984](Singer-1984-Clinical-Varieties-Neuromuscular-Debrancher-Deficiency).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

@@ -98,6 +98,8 @@ Not stated in the abstract (none exists).
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease)
 - [GSD III](GSD-III) · [Theme — Models](Theme-Models)
 
+- Later papers in this wiki: [Walvoort 1983](Walvoort-1983-GSD-Animal-Models-Review).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

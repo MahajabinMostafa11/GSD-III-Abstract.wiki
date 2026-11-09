@@ -1,5 +1,6 @@
 ---
 type: entity
+hub: true
 title: "AGL gene"
 description: "The gene encoding the glycogen debranching enzyme; biallelic loss-of-function causes GSD III."
 up: "[[Theme-Genetics-And-AGL]]"

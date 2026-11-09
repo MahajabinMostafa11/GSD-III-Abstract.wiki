@@ -146,6 +146,9 @@ Not stated in the record.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Other Systems](Theme-Other-Systems)
 
+- [Glycogenosis classification](Glycogenosis-Classification)
+- Later papers in this wiki: none yet link to this record specifically.
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

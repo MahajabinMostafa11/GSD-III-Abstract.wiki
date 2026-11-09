@@ -88,3 +88,5 @@ patient treated is given no subtype label by the source.
 - [GSD III](GSD-III) · [GSD I](GSD-I)
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)
+
+- Further papers (passing mentions, no distinct claim): [Dietary management](Dietary-Management), [Hermann & Mercer 1969](Hermann-1969-Portacaval-Shunt-GSD), [Portacaval shunt](Portacaval-Shunt), [Taricco Lavin & Repetto 1965](TariccoLavin-1965-Forbes-Disease-Triiodothyronine), [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction), [Triiodothyronine](Triiodothyronine).

@@ -178,6 +178,8 @@ the observed heterogeneity.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- Later papers in this wiki: [Leont'ev, Karmanskii, Rozenfel'd, Sheliapina & Chibisov 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III), [Popova, Rozenfel'd & Chibisov 1976](Popova-1976-Liver-Glycogen-Disorder-Glycogenosis-3), [Rosenfeld, Chibisov, Karmansky, Tabolin, Chistova & Leontiev 1980](Rosenfeld-1980-Serum-Lipoproteins-GSD-17-Patients), [Tabolin, Korneeva, Mukhina, Rozenfel'd & Chibisov 1977](Tabolin-1977-Diagnosis-Hepatic-Glycogen-Disease).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III.

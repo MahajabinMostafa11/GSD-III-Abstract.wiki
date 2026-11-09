@@ -164,6 +164,8 @@ family's subsequent pregnancy before the 20th week of gestation.
   · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
   [Theme — Models](Theme-Models)
 
+- Later papers in this wiki: [Lundblad, Zopf, Sjöblad, Chester, Tager, Loonen & Hager 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes), [Shin, Ungar, Rieth & Endres 1984](Shin-1984-Simple-Assay-Heterozygotes-Erythrocytes).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

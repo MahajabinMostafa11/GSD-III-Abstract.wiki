@@ -136,6 +136,8 @@ Not stated in the record.
 - [AGL gene](AGL-Gene) · [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
   · [GSD III](GSD-III) · [Theme — Models](Theme-Models)
 
+- Later papers in this wiki: [Miranda, DiMauro, Antler, Rowland & Stern 1981](Miranda-1981-Glycogen-Debrancher-Deficiency-Muscle-Culture), [Veath, Paa, O'Brien & Bernett 1975](Veath-1975-Lysosomal-Storage-Skin-Biopsy-Ultrastructure).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

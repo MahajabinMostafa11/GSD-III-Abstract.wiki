@@ -107,6 +107,8 @@ Not stated in the record, beyond what the title asserts.
 - [GSD III](GSD-III) ·
   [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 
+- Later papers in this wiki: [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter).
+
 ## Ontology terms
 
 - Disease (the paper's actual subject): `MONDO:0009290` — glycogen storage

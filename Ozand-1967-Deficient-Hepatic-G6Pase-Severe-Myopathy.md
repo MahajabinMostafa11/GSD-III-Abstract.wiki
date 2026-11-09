@@ -56,60 +56,89 @@ same paper.
 - **DOI:** 10.1016/s0022-3476(67)80077-5
 - **PubMed ID:** 4291476
 - **Web of Science ID:** WOS:A19679672800012
+- **Why this is the same paper as the companion record:** five fields match
+  exactly between the two corpus records: **journal** (The Journal of
+  Pediatrics), **year** (1967), **volume** (71), **issue** (2) and **pages**
+  (225–232). The **author set is identical**. And the **abstract is identical
+  word for word**, differing only in optical-character artefacts — this
+  record renders "glyco-genosis" with a hyphen and doubles the apostrophes in
+  "McArdle''s" and "patient''s". There is no ambiguity. **What this record
+  adds** that the other lacks: the DOI, the PubMed ID, the Web of Science ID,
+  Times Cited (16, a snapshot as of this record's Created At date,
+  2026-04-16), the month of publication (August 1967), the PubMed
+  Publication Types field ("Case Reports; Journal Article", confirming from
+  an independent field the `case-report` design the companion page had to
+  read from the paper's own text), and the full MeSH list, discussed under
+  Methods detail and Population or sample below.
 
-## Why this is the same paper
+## Study type and design
 
-Five fields match exactly between the two corpus records: **journal** (The
-Journal of Pediatrics), **year** (1967), **volume** (71), **issue** (2) and
-**pages** (225–232). The **author set is identical**. And the **abstract is
-identical word for word**, differing only in optical-character artefacts — this
-record renders "glyco-genosis" with a hyphen and doubles the apostrophes in
-"McArdle''s" and "patient''s". There is no ambiguity.
+Single case report with an enzyme panel, exercise assessment and an
+experimental manipulation of muscle glycolysis (`case-report`), confirmed by
+PubMed Publication Types: "Case Reports; Journal Article." Source quality
+Tier 1 (peer-reviewed clinical report).
 
-## What this record adds
+## Population or sample
 
-Everything here is metadata absent from the other record:
+- **One patient**, per this record's own (identical) abstract text. Age is
+  **not stated** in the abstract beyond its note that onset occurred at an
+  early age; sex is not stated in the abstract either. This record's MeSH
+  supplies both: **Child** and **Male** — so the patient was a **boy**. This
+  is the only place in the corpus that gives age and sex for this patient.
+- No controls or comparison patients.
 
-- **DOI:** 10.1016/s0022-3476(67)80077-5 — the other record has no DOI.
-- **PubMed ID:** 4291476 — the other record has none.
-- **Web of Science ID:** WOS:A19679672800012 — the other record has none.
-- **Times Cited: 16**, a snapshot as of this record's Created At date,
-  2026-04-16. The other record has no citation count.
-- **Month of publication:** August 1967.
-- **PubMed Publication Types: "Case Reports; Journal Article"** — which
-  **confirms from an independent field** the `case-report` design that the other
-  page had to read from the paper's own text.
-- **MeSH terms**, which the other record lacks entirely, and which add real
-  detail about the methods:
-  - **Exercise Test** — so the exercise assessment was a formal test, not
-    merely a clinical observation.
-  - **Muscle Contraction** — indexed, consistent with the abstract's
-    observation about absent sustained contracture.
-  - **Glycolysis** — indexed, consistent with the experimental manipulation.
-  - **Glucose-6-Phosphatase/\*analysis** and **Liver/enzymology** — the hepatic
-    enzyme measurement.
-  - **Child** and **Male** — so the patient was a **boy**. Neither record's
-    abstract gives age or sex; this is the only place in the corpus that
-    supplies them.
-  - **\*Deficiency Diseases** and **\*Glycogen Storage Disease** as the major
-    disease headings.
-- **An indexing error worth noting:** the record carries
+## Key findings
+
+This record's abstract is word-for-word identical to the companion page's
+(differing only in OCR artefacts noted above), so the same findings are
+reported here:
+
+- **The diagnosis — a combined glycogenosis:** muscle **limit dextrinosis**,
+  **myopathy**, and **defective liver glucose-6-phosphatase**, named together.
+  "Our patient had a combined type of glycogenosis: Von Gierke's disease and
+  limit dextrinosis," with muscular symptoms "probably" attributed to the
+  limit dextrinosis.
+- **The muscle phenotype:** clinical symptoms resembled McArdle's syndrome,
+  except for early onset and the absence of sustained muscle contracture
+  after prolonged exercise. **Muscle phosphorylase and the glycolytic
+  apparatus were normal**, apart from the amylo-1,6-glucosidase deficiency.
+  **Restricted exercise tolerance** is reported.
+- **The experiment and its negative result:** restricted exercise tolerance
+  **did not improve** when muscle cell glycolysis was experimentally
+  increased; how glycolysis was increased is not stated.
+- This record's MeSH adds that the exercise assessment was a formal
+  **Exercise Test**, not merely a clinical observation, and indexes
+  **Muscle Contraction** and **Glycolysis** consistent with the above.
+- **An indexing error worth noting:** this record carries
   **Glucuronidase/\*analysis** with registry number **EC 3.2.1.31
   (Glucuronidase)**. That is **β-glucuronidase, a different enzyme** from the
-  amylo-1,6-glucosidase the paper measured, whose number is EC 3.2.1.33. The
-  MeSH assignment appears to be an error, and **no claim is drawn from it.**
+  amylo-1,6-glucosidase the paper measured (EC 3.2.1.33). The MeSH assignment
+  appears to be an error, and **no claim is drawn from it.**
 
-## Findings, methods and conclusions
+## Methods detail
 
-**Reported on the companion page**, not restated here:
-[Özand 1967 — Biochemical investigation of an unusual case of glycogenosis](Ozand-1967-Combined-Glycogenosis-Myopathy).
-In summary, so that this page is not empty of substance: a combined
-glycogenosis with muscle limit dextrinosis, myopathy and defective liver
-glucose-6-phosphatase; a clinical picture resembling McArdle's syndrome but
-with early onset and no sustained contracture after prolonged exercise; normal
-muscle phosphorylase and glycolytic apparatus apart from the
-amylo-1,6-glucosidase deficiency; and restricted exercise tolerance that did
-not improve when muscle cell glycolysis was experimentally increased.
+What the abstract states: muscle **limit dextrinosis** was established;
+liver **glucose-6-phosphatase** was found defective; **muscle phosphorylase**
+and the **glycolytic apparatus** were assessed and found normal apart from
+the **amylo-1,6-glucosidase** deficiency; exercise tolerance was assessed via
+a formal **Exercise Test** (per this record's MeSH), including after
+prolonged exercise; and **muscle cell glycolysis was experimentally
+increased**. Per MeSH: the hepatic enzyme measurement used
+**Glucose-6-Phosphatase/\*analysis** and **Liver/enzymology**. **Not
+stated:** how glycolysis was increased, any exercise protocol, any enzyme
+value, unit or reference range, the tissue for each assay, or how exercise
+tolerance was quantified.
+
+## Authors' conclusions
+
+Per this record's (identical) abstract: the patient has a combined
+glycogenosis — von Gierke's disease together with limit dextrinosis — whose
+muscular symptoms are probably due to the limit dextrinosis. The clinical
+picture mimics McArdle's syndrome but is distinguished from it by early
+onset, by the absence of sustained contracture after prolonged exercise, and
+above all by normal muscle phosphorylase with an amylo-1,6-glucosidase
+deficiency instead. Increasing muscle glycolysis did not relieve the
+exercise limitation.
 
 ## Limitations and caveats
 
@@ -142,6 +171,8 @@ not improve when muscle cell glycolysis was experimentally increased.
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) ·
   [GSD I](GSD-I) · [GSD III](GSD-III) ·
   [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
+- Later papers in this wiki: none yet link to this record specifically
+  (later papers on this topic link to the companion Scholar record instead).
 
 ## Ontology terms
 

@@ -159,6 +159,8 @@ Hyperuricemia with uric acid calculi belongs to the picture.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic) ·
   [Theme — Other Systems](Theme-Other-Systems)
 
+- Later papers in this wiki: [Badoual, Sanna, Tichet, Lestrade & Grenet 1972](Badoual-1972-Hepatic-Glycogenoses-Without-Known-Enzyme-Deficiency), [Hermann & Mercer 1969](Hermann-1969-Portacaval-Shunt-GSD), [Hülsmann, Eijkenboom, Koster & Fernandes 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia), [Jakovcic, Khachadurian & Hsia 1966](Jakovcic-1966-Hyperlipidemia-In-GSD), [Sanna, Lestradet, Tichet, Grenet & Badoual 1972](Sanna-1972-Hepatic-Glycogenosis-No-Enzyme-Deficiency-PubMed).
+
 ## Ontology terms
 
 - Disease (the type the clinical picture suggested): `MONDO:0002413` —

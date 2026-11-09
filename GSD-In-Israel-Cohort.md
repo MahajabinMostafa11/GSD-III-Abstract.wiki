@@ -99,3 +99,5 @@ the corpus does not settle between them.
 - [GSD III](GSD-III) · [AGL gene](AGL-Gene)
 - [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
+
+- [Cohn, Henningsen, Wang, Jensen, Svejgaard & Hauge 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency), [Glycogenosis classification](Glycogenosis-Classification), [Moe, Waaler & Garatun-Tjeldstø 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus) — also reference this page.

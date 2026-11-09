@@ -204,6 +204,9 @@ can serve to distinguish regulatory from structural enzyme defects.
   [GSD I](GSD-I) · [GSD III](GSD-III) ·
   [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
+- Later papers in this wiki: [Chayoth, Moses & Steinitz 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes), [Rosenfield, Popova & Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD), [Larner, Loe & Nelson 1969](Larner-1969-Liver-Phosphorylase-Depression-Type-3), [Levin, Moses, Chayoth, Jagoda & Steinitz 1967](Levin-1967-GSD-In-Israel), [Steinitz, Moses, Chayoth & Levin 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

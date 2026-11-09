@@ -176,6 +176,11 @@ in any of four patients — possibly because tolerance to it develops.
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
   [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
+- [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
+- Later papers in this wiki: [Fernandes & Pikaar 1972](Fernandes-1972-Ketosis-In-Hepatic-Glycogenosis), [Hülsmann, Eijkenboom, Koster & Fernandes 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia), [Limbeck & Kelley 1965](Limbeck-1965-Double-Barrel-Glucagon-Test), [Maki, Nakajima, Iida, Tarui & Ikura 1965](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase), [McAdams, Hug & Bove 1974](McAdams-1974-Morphologic-Diagnosis-Criteria), [Moses, Levin, Chayoth & Steinitz 1966](Moses-1966-Enzyme-Induction-Triamcinolone).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III (limit dextrinosis).

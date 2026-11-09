@@ -117,6 +117,8 @@ unmetabolized storage) — as an aid to differential diagnosis.
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
+- Later papers in this wiki: [Méndez Aparicio 1980](MendezAparicio-1980-Glycogen-Storage-Disease-Amylo-16-Glucosidase), [Rozenfel'd & Popova 1980](Rozenfeld-1980-Differential-Diagnosis-Glycogenoses), [Schaub 1984](Schaub-1984-Metabolic-Myopathies-Childhood-Review).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

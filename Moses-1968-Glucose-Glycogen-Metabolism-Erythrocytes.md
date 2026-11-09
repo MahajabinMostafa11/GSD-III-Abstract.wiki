@@ -178,6 +178,9 @@ CO2 faster only when an artificial electron acceptor is present.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- Later papers in this wiki: [Chibisov, Leont'ev & Rozenfel'd 1975](Chibisov-1975-Liver-Glycogen-Metabolism-Type-III-PubMed), [Garatun-Tjeldstø & Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes), [Garatun-Tjeldstø & Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-PubMed-Record), [Mahler 1969](Mahler-1969-Glycogen-Storage-Diseases).
+
 ## Ontology terms
 
 - Disease: `MONDO:0009291` — glycogen storage disease III. The corpus

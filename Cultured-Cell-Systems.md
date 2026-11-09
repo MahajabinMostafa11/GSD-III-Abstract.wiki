@@ -152,3 +152,5 @@ record addresses it.**
   successful prenatal diagnosis, all in one family
 - [Theme — Models](Theme-Models)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
+
+- Further papers (passing mentions, no distinct claim): [Canine glycogenosis](Canine-Glycogenosis), [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Huijing 1975](Huijing-1975-Glycogen-Metabolism-And-GSD-Review).
