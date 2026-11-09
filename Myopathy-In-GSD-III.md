@@ -417,6 +417,21 @@ across all these types.
   with a specific diagnostic finding, though no individual values, units
   or exact fraction of type III patients affected is given.
 
+**C27.** Myopathy is highly prevalent in type III, in a 139-patient,
+five-center, multi-type cohort (GSD I, III, VI, IX) of patients over
+10 years old, even as hepatic manifestations (growth, liver size,
+hyperlipidemia) improve with age in the same patients.
+- Subtype scope: unspecified
+- Supported by: [Smit, Fernandes, Leonard, Matthews, Moses, Odièvre & Ullrich 1990](Smit-1990-Long-Term-Outcome-Glycogen-Storage-Diseases)
+  — consistent with
+  [Moses et al. 1986](Moses-1986-Neuromuscular-Involvement-GSD-III)'s
+  earlier widespread-myopathy finding (C22) in the same Israeli cohort's
+  senior investigator (Moses, S W, a co-author of both records)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a substantial multi-center cohort, but no per-type
+  patient count or numeric incidence value is given for the myopathy
+  finding itself.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted

@@ -207,6 +207,19 @@ echocardiography.
   III, with a clear modality comparison (ECG/echo versus X-ray), though
   no numeric ECG or echo values or grading criteria are given.
 
+**C14.** Cardiomyopathy is highly prevalent in type III, in a
+139-patient, five-center, multi-type cohort (GSD I, III, VI, IX) of
+patients over 10 years old, even as hepatic manifestations improve
+with age in the same patients.
+- Subtype scope: unspecified
+- Supported by: [Smit, Fernandes, Leonard, Matthews, Moses, Odièvre & Ullrich 1990](Smit-1990-Long-Term-Outcome-Glycogen-Storage-Diseases)
+  — consistent with, and by the same senior investigator (Moses, S W)
+  as, C12 and C13's dedicated cardiac series
+- Contradicted or complicated by: none ingested
+- Evidence: B — a substantial multi-center cohort, but no per-type
+  patient count or numeric incidence value is given for the
+  cardiomyopathy finding itself, unlike C12/C13's specific percentages.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
@@ -249,6 +262,9 @@ to a subtype.
 ## Related
 
 - [GSD III](GSD-III)
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) —
+  C25's long-term cohort, where hepatic findings improve with age even
+  as cardiomyopathy (C14) remains highly prevalent
 - [Glycogenosis classification](Glycogenosis-Classification) — how the cardiac
   type was separated from type III
 - [Endocardial fibroelastosis](Endocardial-Fibroelastosis)

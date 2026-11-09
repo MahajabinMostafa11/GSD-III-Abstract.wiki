@@ -180,6 +180,16 @@ discontinued.
   though the temporal association with treatment onset and reversal on
   discontinuation is explicit.
 
+**C12.** Hyperlipidemia in type III improves with increasing age, in a
+139-patient, five-center, multi-type cohort (GSD I, III, VI, IX) of
+patients over 10 years old — contrasted with type Ia, where most
+patients had hyperlipidemia persisting alongside retarded growth.
+- Subtype scope: unspecified
+- Supported by: [Smit, Fernandes, Leonard, Matthews, Moses, Odièvre & Ullrich 1990](Smit-1990-Long-Term-Outcome-Glycogen-Storage-Diseases)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a substantial multi-center cohort, but no per-type
+  patient count or numeric lipid values are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. **Type III as a whole:** C9

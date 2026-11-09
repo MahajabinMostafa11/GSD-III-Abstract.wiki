@@ -327,6 +327,19 @@ areas.
 - Evidence: D — one patient, two episodes, no blood glucose values given
   for either episode.
 
+**C25.** With increasing age, growth, liver size, and hyperlipidemia in
+type III improve, in a 139-patient, five-center, multi-type cohort
+also including GSD I, VI, and IX.
+- Subtype scope: unspecified
+- Supported by: [Smit, Fernandes, Leonard, Matthews, Moses, Odièvre & Ullrich 1990](Smit-1990-Long-Term-Outcome-Glycogen-Storage-Diseases)
+- Contradicted or complicated by: the same record reports a high
+  incidence of myopathy and cardiomyopathy in type III despite the
+  hepatic improvement; see
+  [Myopathy in GSD III](Myopathy-In-GSD-III) and
+  [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
+- Evidence: B — a substantial multi-center cohort, but no per-type
+  patient count or numeric values are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
