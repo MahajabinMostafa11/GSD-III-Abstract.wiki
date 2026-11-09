@@ -152,7 +152,7 @@ protein.
   tissue-distribution question raised by C3 on that page.
 - [AGL gene](AGL-Gene) · [GSD III](GSD-III) · [Theme — Enzyme and
   Mechanisms](Theme-Enzyme-And-Mechanisms)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Ding, Harris, Yang & Chen 1989](Ding-1989-Cloning-cDNA-Human-Muscle-Glycogen-Debrancher).
 
 ## Ontology terms
 
