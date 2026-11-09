@@ -97,7 +97,7 @@ nerve-associated cell types examined do not.
   uniform.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Inoue et al. 1986](Inoue-1986-Glycogen-Sural-Nerve-Axons-Adult-Onset-Type-III).
 
 ## Ontology terms
 

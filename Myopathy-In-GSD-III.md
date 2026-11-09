@@ -277,7 +277,10 @@ both muscle and sural (peripheral) nerve pathology.
   [Nagamatsu 1983](Nagamatsu-1983-Peripheral-Nerve-Disorder-Muscular-Hypertrophy)'s
   peripheral-nerve finding from an independent Japanese group
 - Evidence: D — metadata-only, one patient; no pathology detail is
-  recoverable.
+  recoverable **in this record**, though see C23: a 1986 record sharing
+  a co-author with this one supplies ultrastructural pathology detail
+  for an adult-onset type III patient with sural nerve involvement, and
+  may or may not be the same patient.
 
 **C18.** A third 1983-1984 Japanese case report documents neuromuscular
 disorder and muscle pathology in an adult male with type III
@@ -351,6 +354,23 @@ in 15 of the 16 patients.
   series in the corpus**, with multiple converging modalities
   (CPK, EMG, biopsy, cardiac imaging), though not every patient underwent
   every test and no numeric CPK values are given.
+
+**C23.** In a 42-year-old man with adult-onset type III and progressive
+polyneuropathy, sural nerve biopsy showed glycogen accumulation within
+all elements of the nerve, including the axons themselves.
+- Subtype scope: unspecified
+- Supported by: [Inoue et al. 1986](Inoue-1986-Glycogen-Sural-Nerve-Axons-Adult-Onset-Type-III)
+  — ultrastructural (electron microscopic) assessment
+- Contradicted or complicated by: none ingested. Possibly the same
+  patient as C17 ([Takemura 1983](Takemura-1983-Adult-Onset-Type-III-Glycogenosis-Case)),
+  whose metadata-only record shares a co-author with this one but gave no
+  pathology detail; not confirmed either way. Together with
+  [Wolff et al. 1985](Wolff-1985-Peripheral-Nerve-Schwann-Cells-Type-III)'s
+  Schwann-cell-only finding in a child (C21), the corpus now holds two
+  distinct cellular patterns of peripheral nerve glycogen accumulation in
+  type III: Schwann-cell-only, and axon-involving.
+- Evidence: D — one patient, descriptive electron microscopy with no
+  quantification or nerve conduction values.
 
 ## Evidence by subtype
 

@@ -97,7 +97,7 @@ Not stated in the abstract (none exists).
   ([*supports*](Edge-Types#supports)).
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
 
-- Later papers in this wiki: [Singer, Cornelio, Bresolin, DiMauro & Rowland 1984](Singer-1984-Clinical-Varieties-Neuromuscular-Debrancher-Deficiency).
+- Later papers in this wiki: [Singer, Cornelio, Bresolin, DiMauro & Rowland 1984](Singer-1984-Clinical-Varieties-Neuromuscular-Debrancher-Deficiency), [Inoue et al. 1986](Inoue-1986-Glycogen-Sural-Nerve-Axons-Adult-Onset-Type-III).
 
 ## Ontology terms
 
