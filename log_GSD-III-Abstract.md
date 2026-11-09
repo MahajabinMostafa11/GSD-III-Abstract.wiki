@@ -159,3 +159,56 @@ Chronological record of wiki activity.
     (Besley 1983) or urine (Lundblad 1983) will replicate as cleanly
     in larger, independent samples than the single families reported
     so far.
+
+## [2026-11-09] update | Fix pass after batch 1 (rule change)
+- by: MahajabinMostafa11 via claude-code
+- **Rule change, recorded before this pass began:** CLAUDE.md and the
+  schema were updated between batches. The 11-section source-summary
+  layout is now fixed (none merged, none renamed, none added; a
+  duplicate-record page keeps the same 11 sections, folding "why this
+  is the same paper" / "what this record adds" into Citation rather
+  than using extra headings). A new `hub: true` frontmatter flag exempts
+  theme hubs, MONDO-bound disease entity pages, and the disease's own
+  gene and enzyme pages from the full bidirectional-backlink
+  requirement. Non-hub reciprocity is now satisfied by lighter
+  mechanisms: a paper that only passingly mentions a concept or
+  treatment is named on a "Further papers" line in that page's Related
+  section (rather than needing its own claim); a later source-summary
+  page that cites an earlier one is named on a "Later papers in this
+  wiki" line in the earlier page's Connections section; any other pair
+  links back in Related/See also. Batch completion now additionally
+  gates on `scripts/check-page-structure.py` (0 failing) and
+  `scripts/wiki-reciprocity.py` (0 one-way links), alongside the
+  existing `check-batch-coverage.py` gate.
+- **No new records were ingested and no new claims were added in this
+  pass.** Every change below is structural: reorganizing existing page
+  text into the fixed layout, or adding a cross-reference link. Content
+  was drawn only from each page's own existing prose and, where a page
+  needed re-splitting, from `scripts/show-record.py` against the same
+  batch-1 record it was already built from.
+- **Counts fixed:**
+  - `hub: true` added to 12 pages: the 10 entity pages with a MONDO
+    `ontology_id` (GSD-III, GSD-I, GSD-II-Pompe-Disease,
+    GSD-V-McArdle-Disease, GSD-VI, Galactosemia,
+    Hereditary-Fructose-Intolerance, Fructose-16-Bisphosphatase-
+    Deficiency, Diabetes-Mellitus, Endocardial-Fibroelastosis), plus
+    AGL-Gene and Glycogen-Debranching-Enzyme as named by the user.
+  - 14 source-summary pages restructured to the exact 11 sections (4
+    duplicate-record pages had "Why this is the same paper" / "What
+    this record adds" folded into Citation and a condensed "Findings,
+    methods and conclusions" section split into the 5 proper sections;
+    the remainder had a missing section added or a merged heading
+    split), confirmed by `check-page-structure.py` dropping from 14
+    failing to 0 failing across all 169 source-summary pages.
+  - 529 one-way links fixed across 133 target pages (111 source-summary,
+    14 concept, 6 treatment, 2 entity), confirmed by
+    `wiki-reciprocity.py` dropping from 529 violations to 0 across 214
+    content pages. 43 of these were initially mislabeled (a concept,
+    treatment or entity page's link was added to a paper's "Later
+    papers in this wiki" line, which is reserved for paper-to-paper
+    citation) and were corrected to a plain Connections back-link
+    before the final 0/0 result.
+- coverage: `check-batch-coverage.py` still reports 169/169 with 0
+  missing, 0 doubled — unchanged, since no records were ingested.
+- The `batch-1` tag was moved to this fixed state; the pre-fix state is
+  preserved under the `batch-1-original` tag.
