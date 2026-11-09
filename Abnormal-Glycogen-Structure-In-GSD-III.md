@@ -211,6 +211,19 @@ closely spaced in glycogen than generally assumed.
   structures for three compounds, though the fourth (type-III-associated)
   compound is only partially characterized and no patient count is given.
 
+**C14.** Stable-isotope glucose kinetics distinguish type III from type
+I: recycling of infused labeled glucose was undetectable in type I
+(whose plasma glucose dilution instead reflects release of glucose from
+glycogen branch points) but reached 50% in type III.
+- Subtype scope: unspecified — two type III patients within a
+  ten-subject (5 type I, 2 type III, 3 control) study
+- Supported by: [Lapidot et al. 1989](Lapidot-1989-Glucose-Recycling-Production-PubMed-Record)
+  and its duplicate record [Kalderon et al. 1989 (Scholar record)](Kalderon-1989-Glucose-Recycling-Production-Scholar-Record)
+- Contradicted or complicated by: none ingested
+- Evidence: C — two type III patients, no individual values, and the
+  branch-point mechanism is explained for type I specifically, not type
+  III.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record above distinguishes a
