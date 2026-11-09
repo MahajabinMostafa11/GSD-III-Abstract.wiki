@@ -115,7 +115,7 @@ no conclusion is recoverable.
   truncation leaves that finding neither confirmed nor restated for
   type III specifically.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Kono & Tarui 1990 (Japanese review)](Kono-1990-Glycogen-Storage-Disease-Review-Japanese) — published the same year; order within 1990 not determinable from the records.
 
 ## Ontology terms
 
