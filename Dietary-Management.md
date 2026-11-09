@@ -218,6 +218,17 @@ nocturnal intragastric tube feeding compliance is poor.
 - Evidence: D — one patient, sequential (not head-to-head) treatment
   comparison, no numeric values given.
 
+**C15.** A European consensus workshop states that dietary treatment
+for type III is generally similar between its hepatic and myopathic
+presentations.
+- Subtype scope: unspecified
+- Supported by: [Fernandes, Leonard, Moses, Odievre et al. 1988](Odievre-1988-Glycogen-Storage-Disease-Treatment-Recommendations)
+  — a garbled fragment citing an unidentified reference [16]
+- Contradicted or complicated by: none ingested
+- Evidence: D — a consensus statement, not a primary finding; the
+  specific dietary recommendation and its cited source are not
+  recoverable from this record.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated

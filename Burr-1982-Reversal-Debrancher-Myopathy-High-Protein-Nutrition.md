@@ -139,7 +139,7 @@ mechanism underlying debrancher deficiency myopathy.
   feeding, there for hepatomegaly rather than myopathy.
 - [GSD III](GSD-III) · [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
-- Later papers in this wiki: [Dunger, Preece & Leonard 1984](Dunger-1984-Patterns-Growth-Hepatic-Glycogenoses), [Janick, Kramish, Daeschel & Coleman 1983](Janick-1983-Diet-Growth-Children-GSD-I-III), [Rhead & LaVelle 1983](Rhead-1983-Intraoral-Nighttime-Feeding-Attachment), [Slonim, Coleman, Moses, Bashan, Shipp & Mushlin 1983](Slonim-1983-Amino-Acid-Disturbances-Type-III-Glycogenosis), [Yudkoff, Nissim, Stanley, Baker & Segal 1984](Yudkoff-1984-Glucose-Infusions-Glycine-Kinetics-Nitrogen-Metabolism).
+- Later papers in this wiki: [Dunger, Preece & Leonard 1984](Dunger-1984-Patterns-Growth-Hepatic-Glycogenoses), [Janick, Kramish, Daeschel & Coleman 1983](Janick-1983-Diet-Growth-Children-GSD-I-III), [Rhead & LaVelle 1983](Rhead-1983-Intraoral-Nighttime-Feeding-Attachment), [Slonim, Coleman, Moses, Bashan, Shipp & Mushlin 1983](Slonim-1983-Amino-Acid-Disturbances-Type-III-Glycogenosis), [Yudkoff, Nissim, Stanley, Baker & Segal 1984](Yudkoff-1984-Glucose-Infusions-Glycine-Kinetics-Nitrogen-Metabolism), [Fernandes, Leonard, Moses, Odievre et al. 1988](Odievre-1988-Glycogen-Storage-Disease-Treatment-Recommendations).
 
 ## Ontology terms
 

@@ -80,7 +80,7 @@ I and type III glycogen storage disease.
   shared authorship (Bashan, Moses), from the same Israeli research
   group, one year apart.
 - [GSD III](GSD-III) · [Theme — Treatment and Management](Theme-Treatment-And-Management)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Fernandes, Leonard, Moses, Odievre et al. 1988](Odievre-1988-Glycogen-Storage-Disease-Treatment-Recommendations).
 
 ## Ontology terms
 
