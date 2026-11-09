@@ -139,7 +139,7 @@ generally assumed.
   structural or quantitative detail of its own.
 - [GSD III](GSD-III) · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
-- Later papers in this wiki: [Lundblad, Zopf, Sjöblad, Chester, Tager, Loonen & Hager 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes).
+- Later papers in this wiki: [Lundblad, Zopf, Sjöblad, Chester, Tager, Loonen & Hager 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes), [Kumlien et al. 1989](Kumlien-1989-Structural-Immunochemical-Alpha-Limit-Dextrin-Oligosaccharides).
 
 ## Ontology terms
 

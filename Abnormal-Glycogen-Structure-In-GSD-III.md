@@ -224,6 +224,22 @@ glycogen branch points) but reached 50% in type III.
   branch-point mechanism is explained for type I specifically, not type
   III.
 
+**C15.** Complete structures for three urinary oligodextrins (two
+heptasaccharides, one hexasaccharide, all alpha-1,4/alpha-1,6 linked)
+shared by a type II and a type III patient confirm they are limit
+dextrins from alpha-amylolytic glycogen degradation; a monoclonal
+antibody against the core tetrasaccharide sequence binds all three,
+with affinity tracking how much of that sequence each retains.
+- Subtype scope: unspecified — one type III patient, structures shared
+  with one type II patient
+- Supported by: [Kumlien et al. 1989](Kumlien-1989-Structural-Immunochemical-Alpha-Limit-Dextrin-Oligosaccharides)
+  — extends [Lundblad 1978](Lundblad-1978-Urinary-Oligosaccharides-GSD-II-III)'s
+  earlier characterization of the same urinary-oligosaccharide family
+- Contradicted or complicated by: none ingested
+- Evidence: C — complete structures by multiple physical methods
+  (GLC-MS, MS, 1H NMR) and a quantitative affinity method, but only one
+  type III patient.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record above distinguishes a
