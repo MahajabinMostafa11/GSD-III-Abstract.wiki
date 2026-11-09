@@ -229,6 +229,24 @@ presentations.
   specific dietary recommendation and its cited source are not
   recoverable from this record.
 
+**C16.** Uncooked cornstarch in yoghurt or quark, given nocturnally, is
+a successful, more convenient alternative to continuous nocturnal
+gastric drip feeding in type III, producing equivalent clinical and
+laboratory findings over up to 30 months of follow-up.
+- Subtype scope: unspecified — three type III patients within a
+  seven-patient, three-condition (type I, type III, pyruvate
+  carboxylase deficiency) series
+- Supported by: [Ullrich, Schmidt & van Teeffelen-Heithoff 1988](Ullrich-1988-Long-Term-Uncooked-Cornstarch-PubMed-Record)
+  — confirms [Greene & Borowitz 1987](Greene-1987-Cornstarch-Therapy-Type-III)'s
+  single-patient cornstarch result at larger scale
+- Contradicted or complicated by: within the same paper, cornstarch
+  could **not** be introduced in three other (type I) patients — two
+  refused the regimen, one had too-variable morning glucose; no type
+  III patient is reported failing the switch in this record
+- Evidence: C — three type III patients with longitudinal follow-up, but
+  no individual values or per-type breakdown of the "equivalent
+  findings" claim.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
@@ -298,4 +316,4 @@ pooling with type I.
   fat-tolerance-guided proposal of C4
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
-- Further papers (passing mentions, no distinct claim): [Benke & Gold 1978](Benke-1978-Uric-Acid-Metabolism-GSD-I-Therapy), [Mahoney 1984](Mahoney-1984-Diagnosing-Managing-GSD-I-III), [Yedwab, Lidor, Confino, David & Pauzner 1984](Yedwab-1984-Pregnancy-Amylo-16-Glucosidase-Deficiency), [Maghnie et al. 1986](Maghnie-1986-Difficult-hGH-Treatment-Type-III), [Martínez Matos et al. 1987](MartinezMatos-1987-Forbes-Cori-Disease-Reversible-Worsening), [Phillip, Bashan & Moses 1987](Phillip-1987-Nutritional-Therapy-GSD-I-III).
+- Further papers (passing mentions, no distinct claim): [Benke & Gold 1978](Benke-1978-Uric-Acid-Metabolism-GSD-I-Therapy), [Mahoney 1984](Mahoney-1984-Diagnosing-Managing-GSD-I-III), [Yedwab, Lidor, Confino, David & Pauzner 1984](Yedwab-1984-Pregnancy-Amylo-16-Glucosidase-Deficiency), [Maghnie et al. 1986](Maghnie-1986-Difficult-hGH-Treatment-Type-III), [Martínez Matos et al. 1987](MartinezMatos-1987-Forbes-Cori-Disease-Reversible-Worsening), [Phillip, Bashan & Moses 1987](Phillip-1987-Nutritional-Therapy-GSD-I-III), [Ullrich et al. 1988 (Scholar record)](Ullrich-1988-Long-Term-Uncooked-Cornstarch-Scholar-Record).
