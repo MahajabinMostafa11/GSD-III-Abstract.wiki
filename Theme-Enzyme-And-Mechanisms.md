@@ -25,6 +25,7 @@ Amylo-1,6-glucosidase and 4-alpha-glucanotransferase activities; limit dextrin a
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III) — What the corpus reports about the structure of the glycogen that accumulates in GSD III, and about whether that structure is itself the defect.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase.
 - [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) — Functional tests — glucagon, epinephrine and related challenges — used in the corpus to probe glycogenolysis and to distinguish the glycogen storage diseases.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — The 1961 dispute over whether limit dextrinosis (type III) should be divided into subgroups, and on what enzymatic grounds.
 
 ### Source summaries
@@ -40,6 +41,8 @@ Amylo-1,6-glucosidase and 4-alpha-glucanotransferase activities; limit dextrin a
 - [Huijing, Van Creveld & Losekoot 1963 — Leukocyte α-glucosidase in the diagnosis of Pompe's disease](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) — Extremely low leukocyte α-glucosidase in one patient with generalized glycogen storage disease, proposed as a diagnostic measurement; a truncated passage extends the leukocyte approach to phosphorylase and debranching enzyme deficiency.
 - [Hers 1964 — Glycogen storage disease (book chapter)](Hers-1964-Glycogen-Storage-Disease-Chapter) — A 44-page review chapter whose surviving fragment distinguishes limit dextrinosis A from limit dextrinosis B; the record's main abstract field holds a modern molecular paper's text.
 - [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
+- [Illingworth 1965 — Enzymatic defects as causes of hypoglycemia](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) — Symposium review of enzymatic hypoglycemia, which places type I hypoglycemia with glucose-6-phosphatase deficiency, calls the hypoglycemia of other glycogenoses intermittent, and attributes fasting hypoglycemia in very young children with limit dextrinosis to gluconeogenesis that cannot keep pace.
+- [Limbeck & Kelley 1965 — \"Double barrel\" glucagon test: correlation with enzyme assays in limit dextrinosis](Limbeck-1965-Double-Barrel-Glucagon-Test) — In a patient with enzyme-confirmed type III disease the double barrel glucagon test gave results inconsistent with those previously reported and failed to establish the diagnosis; the authors conclude the test alone should not be relied on.
 
 ## See also
 

@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase (Archives of Neurology 9(4):325-342, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase (Archives of Neurology 9(4):325-342, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "PMID:4957138", "10.2337/diab.14.6.333"]
 updated: 2026-11-09
 ---
 
@@ -147,7 +147,10 @@ III and the type I enzyme deficiency.
   described as having limit dextrinosis combined with severe G-6-Pase
   deficiency; [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
   — a female sibling with moderate glucose-6-phosphatase diminution
-  **associated with** debranching enzyme deficiency in liver and muscle
+  **associated with** debranching enzyme deficiency in liver and muscle;
+  [Maki 1965](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase) — a case titled
+  "limit dextrinosis (Cori's disease) with lowered activity of
+  glucose-6-phosphatase", though that record is metadata-only
 - Contradicted or complicated by: none ingested
 - Evidence: C — two independent reports, from different groups and journals in
   the same year, each of small numbers with no assay methods stated. This is
@@ -242,6 +245,7 @@ subtype distinction and treat type III as one group.
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
+- [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease) ·
   [GSD V (McArdle disease)](GSD-V-McArdle-Disease) · [GSD VI](GSD-VI)

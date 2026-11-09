@@ -54,6 +54,7 @@ pages are listed more than once.
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III) — What the corpus reports about the structure of the glycogen that accumulates in GSD III, and about whether that structure is itself the defect.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase.
 - [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) — Functional tests — glucagon, epinephrine and related challenges — used in the corpus to probe glycogenolysis and to distinguish the glycogen storage diseases.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — The 1961 dispute over whether limit dextrinosis (type III) should be divided into subgroups, and on what enzymatic grounds.
 
 ### Source summaries
@@ -69,6 +70,8 @@ pages are listed more than once.
 - [Huijing, Van Creveld & Losekoot 1963 — Leukocyte α-glucosidase in the diagnosis of Pompe's disease](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) — Extremely low leukocyte α-glucosidase in one patient with generalized glycogen storage disease, proposed as a diagnostic measurement; a truncated passage extends the leukocyte approach to phosphorylase and debranching enzyme deficiency.
 - [Hers 1964 — Glycogen storage disease (book chapter)](Hers-1964-Glycogen-Storage-Disease-Chapter) — A 44-page review chapter whose surviving fragment distinguishes limit dextrinosis A from limit dextrinosis B; the record's main abstract field holds a modern molecular paper's text.
 - [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
+- [Illingworth 1965 — Enzymatic defects as causes of hypoglycemia](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) — Symposium review of enzymatic hypoglycemia, which places type I hypoglycemia with glucose-6-phosphatase deficiency, calls the hypoglycemia of other glycogenoses intermittent, and attributes fasting hypoglycemia in very young children with limit dextrinosis to gluconeogenesis that cannot keep pace.
+- [Limbeck & Kelley 1965 — \"Double barrel\" glucagon test: correlation with enzyme assays in limit dextrinosis](Limbeck-1965-Double-Barrel-Glucagon-Test) — In a patient with enzyme-confirmed type III disease the double barrel glucagon test gave results inconsistent with those previously reported and failed to establish the diagnosis; the authors conclude the test alone should not be relied on.
 
 ## Hepatic manifestations
 
@@ -86,6 +89,7 @@ pages are listed more than once.
 - [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
 - [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
 - [GSD VI](GSD-VI) — Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled.
+- [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance) — An inherited aldolase deficiency cited alongside the glycogenoses as a cause of hypoglycemia, and a differential for high liver glycogen.
 
 ### Source summaries
 
@@ -94,6 +98,9 @@ pages are listed more than once.
 - [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
 - [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
 - [Clement 1964 — Cori's type III glycogenosis and hypoglycemia caused by hypersensitivity to insulin](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity) — Metadata-only French report linking Cori's type III glycogenosis to hypoglycemia from insulin hypersensitivity, indexed for insulin antibodies.
+- [Illingworth 1965 — Enzymatic defects as causes of hypoglycemia](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) — Symposium review of enzymatic hypoglycemia, which places type I hypoglycemia with glucose-6-phosphatase deficiency, calls the hypoglycemia of other glycogenoses intermittent, and attributes fasting hypoglycemia in very young children with limit dextrinosis to gluconeogenesis that cannot keep pace.
+- [Limbeck & Kelley 1965 — \"Double barrel\" glucagon test: correlation with enzyme assays in limit dextrinosis](Limbeck-1965-Double-Barrel-Glucagon-Test) — In a patient with enzyme-confirmed type III disease the double barrel glucagon test gave results inconsistent with those previously reported and failed to establish the diagnosis; the authors conclude the test alone should not be relied on.
+- [Maki, Nakajima, Iida, Tarui & Ikura 1965 — A case of limit dextrinosis with lowered glucose-6-phosphatase activity](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase) — Metadata-only case report of limit dextrinosis in an adolescent male with lowered glucose-6-phosphatase activity; the record's MeSH indexes it to type I while the title says type III.
 
 ## Cardiac manifestations
 
@@ -166,10 +173,12 @@ pages are listed more than once.
 
 ### Entities
 
+- [Galactosemia](Galactosemia) — An inherited enzyme defect cited alongside the glycogenoses as a cause of hypoglycemia, with a secondary-inhibition mechanism.
 - [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature.
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — Glycogen storage disease V, muscle phosphorylase deficiency, the main muscle-glycogenosis differential for GSD III myopathy.
 - [GSD VI](GSD-VI) — Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled.
+- [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance) — An inherited aldolase deficiency cited alongside the glycogenoses as a cause of hypoglycemia, and a differential for high liver glycogen.
 
 ### Source summaries
 
@@ -193,6 +202,10 @@ pages are listed more than once.
 - [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
 - [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
 - [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965 — Generalized glycogenosis with endocardial fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis) — Lysosomal alpha-glucosidase absent in two type II patients, cord and placental enzyme measurement proposed for presymptomatic detection, and endocardial fibroelastosis argued to be a secondary and under-recognized phenomenon.
+- [Illingworth 1965 — Enzymatic defects as causes of hypoglycemia](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) — Symposium review of enzymatic hypoglycemia, which places type I hypoglycemia with glucose-6-phosphatase deficiency, calls the hypoglycemia of other glycogenoses intermittent, and attributes fasting hypoglycemia in very young children with limit dextrinosis to gluconeogenesis that cannot keep pace.
+- [Limbeck & Kelley 1965 — \"Double barrel\" glucagon test: correlation with enzyme assays in limit dextrinosis](Limbeck-1965-Double-Barrel-Glucagon-Test) — In a patient with enzyme-confirmed type III disease the double barrel glucagon test gave results inconsistent with those previously reported and failed to establish the diagnosis; the authors conclude the test alone should not be relied on.
+- [Maki, Nakajima, Iida, Tarui & Ikura 1965 — A case of limit dextrinosis with lowered glucose-6-phosphatase activity](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase) — Metadata-only case report of limit dextrinosis in an adolescent male with lowered glucose-6-phosphatase activity; the record's MeSH indexes it to type I while the title says type III.
+- [Taricco Lavin & Repetto 1965 — Forbes' disease: a clinical case and a therapeutic trial with triiodothyronine](TariccoLavin-1965-Forbes-Disease-Triiodothyronine) — Metadata-only Spanish case report of Forbes' disease in a boy, with a therapeutic trial of triiodothyronine whose outcome is not in the record.
 
 ## Treatment and management
 
@@ -202,12 +215,14 @@ pages are listed more than once.
 
 - [Glucagon as treatment](Glucagon-As-Treatment) — Glucagon tried therapeutically in the glycogenoses; the one controlled-for-nothing trial in the corpus reports failure in all four patients treated.
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin) — A synthetic androgen reported in 1962 to produce long-term clinical benefit in two siblings with glycogen storage disease.
+- [Triiodothyronine](Triiodothyronine) — Triiodothyronine tried therapeutically in Forbes' disease in 1965; the corpus records the attempt and not its outcome.
 
 ### Source summaries
 
 - [Pena 1961 — A case of limit dextrinosis: functional and enzymatic diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) — Metadata-only Spanish case report of limit dextrinosis with lack of amylo-1,6-glucosidase, indexed for functional and enzymatic diagnosis and for glucagon therapy.
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
 - [Perkoff, Parker & Hahn 1962 — Effects of glucagon in three forms of glycogen storage disease](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — Glucagon responses tracked to the underlying enzyme defect across limit dextrinosis, glucose-6-phosphatase deficiency and the combined defect; glucagon treatment of four patients failed to give lasting benefit.
+- [Taricco Lavin & Repetto 1965 — Forbes' disease: a clinical case and a therapeutic trial with triiodothyronine](TariccoLavin-1965-Forbes-Disease-Triiodothyronine) — Metadata-only Spanish case report of Forbes' disease in a boy, with a therapeutic trial of triiodothyronine whose outcome is not in the record.
 
 ## Models
 
@@ -234,18 +249,18 @@ None — every content page carries at least one theme group.
 
 ## Flagged pages
 
-- `status/contested` (1): [Subdivision-Of-Limit-Dextrinosis](Subdivision-Of-Limit-Dextrinosis)
-- `status/metadata-only` (4): [Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity), [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Manners-1961-Case-Of-Limit-Dextrinosis](Manners-1961-Case-Of-Limit-Dextrinosis), [Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis)
+- `status/contested` (3): [Limbeck-1965-Double-Barrel-Glucagon-Test](Limbeck-1965-Double-Barrel-Glucagon-Test), [Provocation-Tests-In-Glycogenoses](Provocation-Tests-In-Glycogenoses), [Subdivision-Of-Limit-Dextrinosis](Subdivision-Of-Limit-Dextrinosis)
+- `status/metadata-only` (6): [Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity), [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Maki-1965-Limit-Dextrinosis-Lowered-G6Pase](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase), [Manners-1961-Case-Of-Limit-Dextrinosis](Manners-1961-Case-Of-Limit-Dextrinosis), [Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis), [TariccoLavin-1965-Forbes-Disease-Triiodothyronine](TariccoLavin-1965-Forbes-Disease-Triiodothyronine)
 - `status/needs-ontology` (1): [AGL-Gene](AGL-Gene)
-- `status/needs-review` (10): [Andersen-1962-Muscle-Glycogenosis-Unusual-Features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features), [Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect), [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis), [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Hers-1964-Glycogen-Storage-Disease-Chapter](Hers-1964-Glycogen-Storage-Disease-Chapter), [Kahana-1964-Generalized-Glycogenosis-Acid-Maltase](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase), [McArdle-1963-Metabolic-Myopathies-Review](McArdle-1963-Metabolic-Myopathies-Review), [Rowland-1963-McArdles-Disease-Review](Rowland-1963-McArdles-Disease-Review), [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
+- `status/needs-review` (11): [Andersen-1962-Muscle-Glycogenosis-Unusual-Features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features), [Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect), [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis), [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Hers-1964-Glycogen-Storage-Disease-Chapter](Hers-1964-Glycogen-Storage-Disease-Chapter), [Kahana-1964-Generalized-Glycogenosis-Acid-Maltase](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase), [Maki-1965-Limit-Dextrinosis-Lowered-G6Pase](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase), [McArdle-1963-Metabolic-Myopathies-Review](McArdle-1963-Metabolic-Myopathies-Review), [Rowland-1963-McArdles-Disease-Review](Rowland-1963-McArdles-Disease-Review), [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
 - `status/possible-duplicate` (1): [Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
 - `status/refuted` (2): [Glucagon-As-Treatment](Glucagon-As-Treatment), [Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)
-- `status/truncated-abstract` (11): [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Field-1963-Leukocyte-Debranching-Enzyme](Field-1963-Leukocyte-Debranching-Enzyme), [Hers-1964-Glycogen-Storage-Disease-Chapter](Hers-1964-Glycogen-Storage-Disease-Chapter), [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Hug-1963-Coris-Disease-Case-Report](Hug-1963-Coris-Disease-Case-Report), [Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis), [Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates), [Kahana-1964-Generalized-Glycogenosis-Acid-Maltase](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase), [McArdle-1963-Metabolic-Myopathies-Review](McArdle-1963-Metabolic-Myopathies-Review), [Rowland-1963-McArdles-Disease-Review](Rowland-1963-McArdles-Disease-Review), [VanCreveld-1964-Differential-Diagnosis-Two-Adults](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
+- `status/truncated-abstract` (12): [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Field-1963-Leukocyte-Debranching-Enzyme](Field-1963-Leukocyte-Debranching-Enzyme), [Hers-1964-Glycogen-Storage-Disease-Chapter](Hers-1964-Glycogen-Storage-Disease-Chapter), [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Hug-1963-Coris-Disease-Case-Report](Hug-1963-Coris-Disease-Case-Report), [Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis), [Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates), [Illingworth-1965-Enzymatic-Defects-Hypoglycemia](Illingworth-1965-Enzymatic-Defects-Hypoglycemia), [Kahana-1964-Generalized-Glycogenosis-Acid-Maltase](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase), [McArdle-1963-Metabolic-Myopathies-Review](McArdle-1963-Metabolic-Myopathies-Review), [Rowland-1963-McArdles-Disease-Review](Rowland-1963-McArdles-Disease-Review), [VanCreveld-1964-Differential-Diagnosis-Two-Adults](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
 
 ## Counts
 
-- source-summary pages: **25** (one per ingested corpus record)
+- source-summary pages: **29** (one per ingested corpus record)
 - concept pages: 14
-- treatment pages: 2
-- entity pages: 7
+- treatment pages: 3
+- entity pages: 9
 - theme hubs: 10

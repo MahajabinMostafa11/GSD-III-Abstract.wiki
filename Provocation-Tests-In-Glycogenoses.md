@@ -3,10 +3,10 @@ type: concept
 title: "Provocation tests in the glycogenoses"
 description: "Functional tests — glucagon, epinephrine and related challenges — used in the corpus to probe glycogenolysis and to distinguish the glycogen storage diseases."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"
-tags: [theme/diagnosis, subtype/unspecified]
+tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: active
-sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919"]
+sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14237418", "WOS:A19656233900012", "10.2337/diab.14.6.333"]
 updated: 2026-11-09
 ---
 
@@ -145,6 +145,50 @@ of type III.
   no interpretation and no rationale appears anywhere in the ingested corpus.
   This claim records only that the test was used.
 
+**C13.** The "double barrel" glucagon test is not reliable on its own: in a
+patient whose type III disease was confirmed by hepatic enzyme assay, the test
+gave results inconsistent with those previously reported and failed to
+establish the correct diagnosis.
+- Subtype scope: unspecified
+- Supported by: [Limbeck & Kelley 1965](Limbeck-1965-Double-Barrel-Glucagon-Test)
+  — one patient, judged against an enzyme-assay reference standard; the
+  authors' conclusion is that "this test alone should not be relied on to
+  differentiate the various types of this disease"
+- Contradicted or complicated by: [Hug 1962](Hug-1962-Glucagon-Tolerance-Test),
+  whose paired protocol is the "previously reported" pattern this patient
+  failed to match. **This is the page's central dispute** — see Open questions.
+- Evidence: C — a single discordant case, with the test's results not reported
+  and its protocol not described, but with the comparator (hepatic enzyme
+  assay) explicit and the authors' conclusion carefully limited to the word
+  **alone**
+
+**C14.** Glucagon and epinephrine act on glycogen by activating glycogen
+phosphorylase, which splits the 1,4-bonds; this is the mechanism the whole
+provocation-test family interrogates.
+- Subtype scope: not applicable — biochemistry
+- Supported by: [Limbeck & Kelley 1965](Limbeck-1965-Double-Barrel-Glucagon-Test)
+  — "Liver phosphorylase, an enzyme activated by glucagon, splits the 1,4-bonds,
+  releasing glucose-1-phosphate", which is then metabolized to
+  glucose-6-phosphate and glucose;
+  [Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) —
+  discusses "the relationship of these hormones to the activation of glycogen
+  phosphorylase"
+- Contradicted or complicated by: none ingested
+- Evidence: C — two independent records stating the same pathway as established
+  background; neither reports an experiment on it
+
+**C15.** Hypoglycemia in the non-type-I glycogenoses is **intermittent**, and
+in very young children with limit dextrinosis it is **fasting** hypoglycemia,
+attributed to gluconeogenesis that cannot keep pace.
+- Subtype scope: unspecified
+- Supported by: [Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia)
+- Contradicted or complicated by: the same record states that "the role of
+  gluconeogenesis in the maintenance of blood sugar levels has not been
+  reviewed", which sits oddly beside the gluconeogenic explanation it offers
+- Evidence: D — a narrative review, unquantified ("a tendency to",
+  "intermittent"), with the key sentence **truncated** before it says what
+  gluconeogenesis cannot keep pace with
+
 **C12.** An abnormal provocation result does not establish an enzyme defect:
 adrenalin and glucagon both failed to raise blood sugar, and galactose
 conversion appeared impaired, in a patient in whom liver biopsy showed **no
@@ -177,7 +221,22 @@ not have a debrancher defect at all.
 
 ## Open questions and disputes
 
-- **Hug and Perkoff do not line up, and the corpus cannot reconcile them.**
+- **The glucagon test's reliability is genuinely contested, and both sides are
+  on record.** For it:
+  [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) sets out a paired fed-and-fasted
+  protocol with a mechanistic rationale and a specific timing requirement, and
+  [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) reports
+  responses that "related in each instance to the nature of the underlying
+  enzyme anomaly" across three enzymatically defined groups. Against it:
+  [Limbeck & Kelley 1965](Limbeck-1965-Double-Barrel-Glucagon-Test) reports a
+  patient with enzyme-confirmed type III in whom the test's results did not
+  match the published pattern and did not give the right diagnosis, and
+  concludes it should not be relied on alone. **Neither side is well-powered**
+  — Hug and Perkoff state no sample size for their testing, Limbeck reports one
+  patient — and neither reports a numerical threshold. The dispute is recorded,
+  not resolved, and the page carries `status/contested` on the Limbeck record.
+- **Hug and Perkoff do not line up with each other either, and the corpus
+  cannot reconcile them.**
   [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) reports that in Cori's disease
   glucagon **does** raise blood sugar normally when given 2 hours after a
   substantial meal, and fails only after a long fast.

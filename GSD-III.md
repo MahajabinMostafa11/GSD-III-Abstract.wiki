@@ -40,7 +40,7 @@ synonymous in every author's intent.
 | Type III / type III glycogenosis | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis), [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) | 1959–1961 |
 | dysglucogenosis (as the category term) | [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) | 1961 |
 | Cori's type 3 | [Huijing 1963](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) | 1963 |
-| Forbes' disease | [McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review) | 1963 |
+| Forbes' disease | [McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review), [Taricco Lavin & Repetto 1965](TariccoLavin-1965-Forbes-Disease-Triiodothyronine) | 1963–1965 |
 | limit dextrinosis A / limit dextrinosis B | [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter) | 1964 |
 | Cori's type III glycogenosis | [Clement 1964](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity) | 1964 |
 | type III glycogenosis | [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults) | 1964 |
@@ -87,9 +87,11 @@ identity anchor and the hub of hubs. Current entry points:
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
-- [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin) and
-  [Glucagon as treatment](Glucagon-As-Treatment) — the two drugs on record so
-  far, one reported to help two patients and one to fail in four
+- [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin),
+  [Glucagon as treatment](Glucagon-As-Treatment) and
+  [Triiodothyronine](Triiodothyronine) — the three drugs on record so far: one
+  reported to help two patients, one to fail in four, and one whose outcome the
+  corpus does not report
 
 ## See also
 

@@ -6,7 +6,7 @@ up: "[[Theme-Hepatic]]"
 tags: [theme/hepatic, system/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401"]
+sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418"]
 updated: 2026-11-09
 ontology_id: HP:0002240
 ontology_label: Hepatomegaly
@@ -132,6 +132,33 @@ insulin.
   patient, no measurement and no argument behind the assertion. It is recorded
   because the claim was made, and it is not treated as established.
 
+**C9.** The hypoglycemia of GSD III is **fasting** hypoglycemia, is
+**intermittent** rather than constant, and is most evident in **very young
+children**.
+- Subtype scope: unspecified
+- Supported by: [Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia)
+  — "In very young children with limit dextrinosis, there is a tendency to
+  fasting hypoglycemia"; and, of the non-type-I glycogenoses generally, that
+  they "often provide examples of intermittent hypoglycemia"
+- Contradicted or complicated by: none directly, though it is consistent with
+  [Hug 1962](Hug-1962-Glucagon-Tolerance-Test), in whose protocol type III
+  patients mobilize glucose normally when fed and fail only after a long fast
+- Evidence: D — a narrative review, unquantified, with **no glucose value,
+  frequency or fasting duration** anywhere, and the age qualifier left
+  unexplored
+
+**C10.** The proposed explanation for fasting hypoglycemia in type III is that
+gluconeogenic mechanisms cannot function fast enough to compensate.
+- Subtype scope: unspecified
+- Supported by: [Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia)
+- Contradicted or complicated by: the same record's statement that "the role of
+  gluconeogenesis in the maintenance of blood sugar levels has not been
+  reviewed"
+- Evidence: D — "suggesting" is the author's own word, **the sentence is
+  truncated** before it completes, and the record contains the internal tension
+  noted above. It is the corpus's only mechanistic account of GSD III
+  hypoglycemia so far, and it is this thin.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
@@ -153,7 +180,13 @@ applied.
   carcinoma are entirely absent from the ingested records so far; the earliest
   patients here are 3 years old.
 - Whether hypoglycemia occurs spontaneously, and how severe it is, as opposed
-  to being demonstrable on provocation (C4). One record reports "profound
+  to being demonstrable on provocation (C4). C9 asserts a fasting tendency in
+  very young children, but **no ingested record yet reports a measured
+  spontaneous fasting glucose in a GSD III patient.**
+- **Why "very young children"?** C9's age qualifier implies the hypoglycemia
+  attenuates with age, which would bear on the adult course in
+  [Natural history and adult outcome](Natural-History-And-Adult-Outcome). No
+  ingested record follows it up. One record reports "profound
   hypoglycemia" and recurrent acidotic attacks, but in an unclassified patient
   ([Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect)).
 - **An endocrine thread the corpus opens and drops.** C8 attributes
@@ -178,5 +211,6 @@ applied.
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement)
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
+- [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance) — the other enzyme defects cited as causes of hypoglycemia
 - [GSD I](GSD-I) — the other hepatic glycogenosis, and the main differential
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

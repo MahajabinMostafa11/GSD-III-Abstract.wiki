@@ -32,6 +32,7 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 - [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
 - [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
 - [GSD VI](GSD-VI) — Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled.
+- [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance) — An inherited aldolase deficiency cited alongside the glycogenoses as a cause of hypoglycemia, and a differential for high liver glycogen.
 
 ### Source summaries
 
@@ -40,6 +41,9 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 - [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
 - [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
 - [Clement 1964 — Cori's type III glycogenosis and hypoglycemia caused by hypersensitivity to insulin](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity) — Metadata-only French report linking Cori's type III glycogenosis to hypoglycemia from insulin hypersensitivity, indexed for insulin antibodies.
+- [Illingworth 1965 — Enzymatic defects as causes of hypoglycemia](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) — Symposium review of enzymatic hypoglycemia, which places type I hypoglycemia with glucose-6-phosphatase deficiency, calls the hypoglycemia of other glycogenoses intermittent, and attributes fasting hypoglycemia in very young children with limit dextrinosis to gluconeogenesis that cannot keep pace.
+- [Limbeck & Kelley 1965 — \"Double barrel\" glucagon test: correlation with enzyme assays in limit dextrinosis](Limbeck-1965-Double-Barrel-Glucagon-Test) — In a patient with enzyme-confirmed type III disease the double barrel glucagon test gave results inconsistent with those previously reported and failed to establish the diagnosis; the authors conclude the test alone should not be relied on.
+- [Maki, Nakajima, Iida, Tarui & Ikura 1965 — A case of limit dextrinosis with lowered glucose-6-phosphatase activity](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase) — Metadata-only case report of limit dextrinosis in an adolescent male with lowered glucose-6-phosphatase activity; the record's MeSH indexes it to type I while the title says type III.
 
 ## See also
 

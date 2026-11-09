@@ -31,10 +31,12 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 
 ### Entities
 
+- [Galactosemia](Galactosemia) — An inherited enzyme defect cited alongside the glycogenoses as a cause of hypoglycemia, with a secondary-inhibition mechanism.
 - [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature.
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — Glycogen storage disease V, muscle phosphorylase deficiency, the main muscle-glycogenosis differential for GSD III myopathy.
 - [GSD VI](GSD-VI) — Glycogen storage disease VI; in the early corpus a heterogeneous residual group whose boundaries with types I and III were unsettled.
+- [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance) — An inherited aldolase deficiency cited alongside the glycogenoses as a cause of hypoglycemia, and a differential for high liver glycogen.
 
 ### Source summaries
 
@@ -58,6 +60,10 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 - [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
 - [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
 - [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965 — Generalized glycogenosis with endocardial fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis) — Lysosomal alpha-glucosidase absent in two type II patients, cord and placental enzyme measurement proposed for presymptomatic detection, and endocardial fibroelastosis argued to be a secondary and under-recognized phenomenon.
+- [Illingworth 1965 — Enzymatic defects as causes of hypoglycemia](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) — Symposium review of enzymatic hypoglycemia, which places type I hypoglycemia with glucose-6-phosphatase deficiency, calls the hypoglycemia of other glycogenoses intermittent, and attributes fasting hypoglycemia in very young children with limit dextrinosis to gluconeogenesis that cannot keep pace.
+- [Limbeck & Kelley 1965 — \"Double barrel\" glucagon test: correlation with enzyme assays in limit dextrinosis](Limbeck-1965-Double-Barrel-Glucagon-Test) — In a patient with enzyme-confirmed type III disease the double barrel glucagon test gave results inconsistent with those previously reported and failed to establish the diagnosis; the authors conclude the test alone should not be relied on.
+- [Maki, Nakajima, Iida, Tarui & Ikura 1965 — A case of limit dextrinosis with lowered glucose-6-phosphatase activity](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase) — Metadata-only case report of limit dextrinosis in an adolescent male with lowered glucose-6-phosphatase activity; the record's MeSH indexes it to type I while the title says type III.
+- [Taricco Lavin & Repetto 1965 — Forbes' disease: a clinical case and a therapeutic trial with triiodothyronine](TariccoLavin-1965-Forbes-Disease-Triiodothyronine) — Metadata-only Spanish case report of Forbes' disease in a boy, with a therapeutic trial of triiodothyronine whose outcome is not in the record.
 
 ## See also
 

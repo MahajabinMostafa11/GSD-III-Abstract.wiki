@@ -54,6 +54,13 @@ claims live on the pages of the papers that made them.
   with a persistently enlarged liver and clinical and radiological gout,
   classified as type I on glucose-6-phosphatase deficiency; studied alongside an
   adult type III patient whose liver had shrunk.
+- [Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) — "In
+  Type I glycogenosis, the hypoglycemia is explained by the deficiency of
+  glucose-6-phosphatase", against which the other glycogenoses show
+  **intermittent** hypoglycemia.
+- [Maki 1965](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase) — a case of limit
+  dextrinosis with **lowered** glucose-6-phosphatase activity; the record's
+  MeSH indexes it to type I while its title says type III.
 - [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)
   — two adults believed since 1928 and 1932 to have glucose-6-phosphatase
   deficiency were shown by blood cell enzyme determinations to have debranching
@@ -78,6 +85,7 @@ claims live on the pages of the papers that made them.
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement)
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
+- [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance)
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·

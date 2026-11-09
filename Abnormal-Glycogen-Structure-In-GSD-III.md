@@ -6,7 +6,7 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: seed
-sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)"]
+sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)"]
 updated: 2026-11-09
 ---
 
@@ -29,9 +29,13 @@ conflated:
    generalized (cardiac-type) disease, one ingested in-vitro paper answers no.
    That paper's parallel test on limit dextrinosis is cut off in the record,
    so it does **not** answer the question for type III.
-3. **What, concretely, is left undegraded?** Here the corpus becomes specific:
-   the **outer branches** are mobilizable and are consumed by fasting, and
-   glycogen-derived oligosaccharides can be shown in vitro to be cleaved by
+3. **What, concretely, is left undegraded?** Here the corpus becomes specific
+   and the three records agree. Glycogen's branch points are **1,6-bonds** and
+   everything else is **1,4**; phosphorylase takes the 1,4-linked units and
+   amylo-1,6-glucosidase is needed for the branch points, so **degradation
+   ceases at the branch points** when the debrancher is deficient. The
+   **outer branches** are what remains mobilizable, and fasting consumes them.
+   In vitro, glycogen-derived oligosaccharides are cleaved by
    amylo-1,6-glucosidase or by phosphorylase a but not both. This is the
    strongest-grounded strand on the page.
 
@@ -98,7 +102,22 @@ alone.
 - Evidence: C — clear stoichiometric in-vitro results, in a record whose
   abstract is truncated and whose substrate names are undefined
 
-**C6.** Massive muscle glycogen accumulation can occur with **structurally
+**C6.** Glycogen degradation halts at the branch points when the debrancher
+enzyme is deficient: phosphorylase removes the 1,4-linked units and the
+1,6-linked branch points require amylo-1,6-glucosidase.
+- Subtype scope: not applicable — biochemistry
+- Supported by: [Limbeck & Kelley 1965](Limbeck-1965-Double-Barrel-Glucagon-Test)
+  — "The debrancher enzyme (amylo-1,6-glucosidase) splits the 1,6-bonds; if
+  this enzyme is deficient, the degradation of glycogen will cease at the
+  branching points"
+- Contradicted or complicated by: none ingested
+- Evidence: C — the clearest bond-level statement in the corpus, and it
+  coheres with the outer-branch account in C4 and the substrate chemistry in
+  C5. It is stated as established background in that paper's introduction
+  rather than demonstrated by it, and **the sentence is truncated** just after
+  this point.
+
+**C7.** Massive muscle glycogen accumulation can occur with **structurally
 normal** glycogen, so storage does not imply a structural abnormality.
 - Subtype scope: other-disease — the patient's debranching enzyme was normal
 - Supported by: [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features)
