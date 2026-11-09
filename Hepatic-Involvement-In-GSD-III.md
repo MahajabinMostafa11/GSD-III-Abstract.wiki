@@ -413,4 +413,6 @@ applied.
   [Lange 1980](Lange-1980-Type-Ib-GSD-Glucose-6-Phosphate-Translocase) —
   three type-I-focused studies using type III patients or tissue as
   comparators, with no type III-specific value reported in any
+- [Rozenberg 1980](Rozenberg-1980-Forbes-Disease) — a metadata-only
+  Russian newborn autopsy case
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

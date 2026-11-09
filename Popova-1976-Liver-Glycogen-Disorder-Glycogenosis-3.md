@@ -89,6 +89,9 @@ Not stated in the abstract (none exists).
 - [Tabolin 1977](Tabolin-1977-Diagnosis-Hepatic-Glycogen-Disease) — a third
   record from the same author circle (Rozenfel'd, Chibisov), same open
   question about shared patients.
+- [Rozenfel'd & Popova 1980](Rozenfeld-1980-Differential-Diagnosis-Glycogenoses)
+  — a later review by Rozenfel'd and Popova (the same Popova as this
+  record's co-author), spanning types I-VIII.
 - [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD) — same author group
   (Rozenfel'd, Chibisov), same year, possibly the same patient population or
   a companion report; flagged as a possible but unconfirmed relationship.

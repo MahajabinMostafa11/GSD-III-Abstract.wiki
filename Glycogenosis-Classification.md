@@ -397,5 +397,7 @@ subtype distinction and treat type III as one group.
 - [Schaub 1979](Schaub-1979-Hereditary-Storage-Diseases-Liver) — classifies
   hepatic storage diseases by clinical symptom pattern rather than by
   enzyme defect
+- [Rozenfeld 1980](Rozenfeld-1980-Differential-Diagnosis-Glycogenoses) —
+  a further broad review spanning types I-VIII
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

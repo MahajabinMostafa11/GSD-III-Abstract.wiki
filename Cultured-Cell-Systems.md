@@ -77,6 +77,19 @@ the lysosomal enzyme's maximal in-vitro rate.
   the first functional (not merely metadata) finding from cultured type III
   fibroblasts in the corpus; patient count and subtype are not given.
 
+**C4.** Debrancher deficiency myopathy is reproducible in cultured muscle:
+two adult patients' cultured muscle showed abnormal glycogen deposits by
+electron microscopy, markedly decreased debranching activity, and normal
+phosphorylase activity, with no fetal-isoenzyme-like developmental
+phenomenon analogous to McArdle disease's phosphorylase isoenzyme switch.
+- Subtype scope: unspecified
+- Supported by: [Miranda 1981](Miranda-1981-Glycogen-Debrancher-Deficiency-Muscle-Culture)
+- Contradicted or complicated by: none ingested
+- Evidence: C — the first muscle-culture (rather than fibroblast) result
+  for type III in the corpus, in two patients, with a specific enzyme
+  contrast (debrancher absent, phosphorylase normal); no activity values
+  are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.
@@ -98,12 +111,12 @@ record addresses it.**
 - **Was prenatal diagnosis actually achieved?** The 1970 record's indexing
   points at it; **no outcome is on record.** See
   [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis).
-- **What about muscle in culture?** Later records in this batch are titled for
-  debrancher deficiency reproduced in muscle culture and for
-  amylo-1,6-glucosidase in cultured cells, and belong here when ingested.
+- **Muscle in culture has now arrived.** C4 answers this: debrancher
+  deficiency reproduces in cultured muscle, with a clean enzyme contrast
+  against phosphorylase.
 - **Does the lysosomal backup pathway operate in vivo, in liver or muscle?**
   [Brown 1978](Brown-1978-Lysosomal-Glycogen-Catabolism-Fibroblasts) answers
-  this only for fibroblasts in culture.
+  this only for fibroblasts in culture, not yet for muscle.
 
 ## Related
 
@@ -126,5 +139,9 @@ record addresses it.**
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the lysosomal enzyme this
   finding implicates, shared with (but not deficient in) type III
+- [Miranda 1981](Miranda-1981-Glycogen-Debrancher-Deficiency-Muscle-Culture)
+  — the first muscle-culture result for type III disease in the corpus
+- [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — the developmental
+  phosphorylase-isoenzyme contrast Miranda 1981 draws on
 - [Theme — Models](Theme-Models)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

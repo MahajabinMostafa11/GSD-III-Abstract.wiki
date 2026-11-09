@@ -276,6 +276,9 @@ forbid. The observation is recorded; the inference is not made.
   all. It does not, and is kept as the exclusion case it is.
 - [Olarte 1979](Olarte-1979-Debrancher-Deficiency-Neuromuscular-5-Adults) —
   the corpus's largest, most rigorously confirmed adult myopathy series
+- [Miranda 1981](Miranda-1981-Glycogen-Debrancher-Deficiency-Muscle-Culture)
+  — debrancher deficiency reproduced directly in cultured muscle, with
+  normal phosphorylase activity confirming specificity
 - [Pellissier 1979](Pellissier-1979-Type-III-Glycogenosis-Multicore-Structures)
   — the most detailed muscle histopathology in a confirmed type III
   patient in the corpus
