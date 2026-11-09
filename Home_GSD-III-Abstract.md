@@ -1,6 +1,7 @@
 ---
 type: index
 up: "[[WIKI-INDEX]]"
+mondo: "MONDO:0009291"
 ---
 
 # GSD-III-Abstract
