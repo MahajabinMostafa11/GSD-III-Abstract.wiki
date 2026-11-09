@@ -95,5 +95,7 @@ genetic claim about this gene, not because it is established:
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
+- [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) — "most of these
+  diseases appear to be inherited as autosomal recessives"
 - [GSD I](GSD-I) — the other locus in the proposed relationship above
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

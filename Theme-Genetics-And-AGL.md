@@ -61,6 +61,7 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 - [Hsia, Ryan, Krmpotik & Justice 1970 — Amylo-1,6-glucosidase in human fibroblasts: studies in type III glycogen storage disease](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts) — Metadata-only: amylo-1,6-glucosidase studied in cultured human fibroblasts in type III disease, with the record indexed for amniotic fluid, pregnancy and fetal disease diagnosis.
 - [Waaler, Garatun-Tjeldstø & Moe 1970 — Genetic studies in glycogen storage disease type 3 (PubMed record)](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record) — The same 1970 paper as the Web of Science record, entered a second time from PubMed; this record supplies the DOI, page range and MeSH terms, including Consanguinity and muscular involvement, but no abstract.
 - [Waaler, Garatun-Tjeldstø & Moe 1970 — Genetic studies in glycogen storage disease type III](Waaler-1970-Genetic-Studies-GSD-Type-III) — Metadata-only: a 1970 Acta Paediatrica Scandinavica genetic study of type III disease, with no abstract in any field.
+- [Drash & Field 1971 — The glycogen storage diseases](Drash-1971-The-Glycogen-Storage-Diseases) — A 40-page review whose conclusion ties symptomatology to the organ involved, states that conclusive diagnosis requires enzyme assay of the involved tissue, that most types are autosomal recessive and many become less severe with age, and that no specific therapy exists.
 
 ## See also
 

@@ -6,7 +6,7 @@ up: "[[Theme-Muscle-And-Neuromuscular]]"
 tags: [theme/muscle, system/muscle, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1016/s0022-3476(68)80328-2", "PMID:5236010", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)"]
+sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1016/s0022-3476(68)80328-2", "PMID:5236010", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "Biochemistry of Striated Muscle During Human (Enzyme Activities of Human Tissue, Karger, page 8, 1970)", "PMID:5271188"]
 updated: 2026-11-09
 ontology_id: HP:0003198
 ontology_label: Myopathy
@@ -177,6 +177,17 @@ cause.
   numbers or type specificity, and reported on that page as the author's
   recommendation rather than as advice
 
+**C11.** The muscle glycogenoses as a group present with **muscle weakness,
+cramps and frequently myoglobinuria**.
+- Subtype scope: unspecified — the review names no type
+- Supported by: [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases)
+- Contradicted or complicated by: C9, the thirty type III patients without
+  muscular involvement. **No ingested record reports myoglobinuria in a type
+  III patient**, and the review does not place type III in the muscle group.
+- Evidence: D — a review's statement about a disease group, with no series or
+  numbers. **Myoglobinuria is new to the corpus here and is unattached to type
+  III.**
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested — **and this is now the sharpest
@@ -199,6 +210,12 @@ forbid. The observation is recorded; the inference is not made.
   disease?** The records of 1961–1963 split on how to describe it (C3). This
   is the question the subtypes later answer, and the corpus as ingested does
   not answer it.
+- **The principle is now stated, and still not applied to type III.**
+  [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) says plainly
+  that "the symptomatology depends primarily on the organs that are involved in
+  the enzymatic defect", and divides the glycogenoses into hepatic and muscle
+  presentations accordingly — **without saying which side type III falls on.**
+  That is the question the corpus has had open since 1963.
 - **The corpus now contains both a positive and a negative, and neither can be
   dismissed.** Thirty patients without muscular involvement (C9) and one
   patient with a clear myopathy (C6). The likeliest explanation is that GSD III

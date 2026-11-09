@@ -6,7 +6,7 @@ up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/hepatic, population/adult, subtype/unspecified]
 evidence: C
 lifecycle: seed
-sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)"]
+sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188"]
 updated: 2026-11-09
 ---
 
@@ -100,6 +100,21 @@ believed to have type I from the late 1920s or early 1930s until 1964.
   any long-term outcome data from this era should be read: **the disease label
   attached to a long-followed patient may not be the right one.**
 
+**C7.** Many glycogenoses **become less severe as the child gets older**.
+- Subtype scope: unspecified — the review names no type
+- Supported by: [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases)
+- Contradicted or complicated by: none ingested. It **converges** with C2 and
+  C3: a type III patient whose originally very big liver had decreased in
+  volume while metabolic abnormalities persisted
+  ([Brombacher 1964](Brombacher-1964-Two-Adult-Patients-GSD)). It also fits the
+  age qualifier in
+  [Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia), whose
+  fasting hypoglycaemia is reported in "**very young** children".
+- Evidence: D — the corpus's clearest general statement of improvement with
+  age, and it is a review assertion with **no cohort, no quantification and no
+  type specificity** behind it. Three independent lines pointing the same way is
+  worth recording; it is not a measured natural history.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -120,8 +135,16 @@ apply to any of them.
 - **Historical outcome data carries its labels loosely.** C6 is a documented
   three-decade misclassification. Any natural history assembled from
   mid-century reports inherits that uncertainty.
-- **Nothing on mortality.** No deaths, survival curves or causes of death
-  appear in the ingested records for GSD III.
+- **Nothing on mortality in GSD III.** No deaths, survival curves or causes of
+  death appear in the ingested records for type III. One review states that
+  some glycogenosis types "have been uniformly fatal despite all therapeutic
+  attempts" and **does not say which**
+  ([Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases)).
+- **Improvement with age is the corpus's most repeated natural-history claim
+  and its least evidenced.** C7 asserts it for the group, C2 observes it in one
+  liver, and one review restricts the hypoglycaemia to very young children. **No
+  ingested record follows a single patient's severity over time with
+  measurements.**
 - **C4 is an artefact of truncation** as much as a finding. It is flagged here
   so that no later page treats it as a prognostic statement.
 
@@ -130,7 +153,9 @@ apply to any of them.
 - [GSD III](GSD-III)
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) — the organ
   whose course C2 describes
-- [Myopathy in GSD III](Myopathy-In-GSD-III) — where the same reviewer's
+- [Myopathy in GSD III](Myopathy-In-GSD-III)
+- [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease) — a type III paper
+  indexed for **Prognosis**, whose content the corpus does not carry — where the same reviewer's
   "milder" impression is recorded
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — what made the reclassification in C6 possible

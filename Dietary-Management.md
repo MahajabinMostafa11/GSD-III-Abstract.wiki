@@ -101,4 +101,7 @@ portacaval shunt, in type I disease.
   [Triiodothyronine](Triiodothyronine),
   [Portacaval shunt](Portacaval-Shunt) — the other interventions on record
 - [Canine glycogenosis](Canine-Glycogenosis) — the record C1 comes from
+- [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) — "no specific
+  therapy exists at present", with supportive measures "very beneficial in some
+  of the varieties" and neither measures nor varieties named
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)

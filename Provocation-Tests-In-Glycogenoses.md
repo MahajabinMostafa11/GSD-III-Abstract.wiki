@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: active
-sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14237418", "WOS:A19656233900012", "10.2337/diab.14.6.333", "10.1172/JCI105826", "PMID:5240360", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Fasting hypoglycaemia and metabolic acidosis associated with deficiency of hepatic fructose-1, 6-diphosphatase activity (The Lancet 296(7662):13-16, 1970)"]
+sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14237418", "WOS:A19656233900012", "10.2337/diab.14.6.333", "10.1172/JCI105826", "PMID:5240360", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Fasting hypoglycaemia and metabolic acidosis associated with deficiency of hepatic fructose-1, 6-diphosphatase activity (The Lancet 296(7662):13-16, 1970)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)"]
 updated: 2026-11-09
 ---
 
@@ -247,6 +247,14 @@ not have a debrancher defect at all.
 
 ## Open questions and disputes
 
+- **A measured position arrives in 1971.**
+  [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) says the
+  specific type "may be indicated by the clinical presentation and the results
+  of certain functional tests", but that **"conclusive diagnosis can be
+  established only by enzyme assay of the involved tissue."** That gives these
+  tests a real but subordinate role, which is close to what
+  [Limbeck & Kelley 1965](Limbeck-1965-Double-Barrel-Glucagon-Test) concluded
+  from a single discordant case. It is a review assertion, not evidence.
 - **The glucagon test's reliability is genuinely contested, and both sides are
   on record.** For it:
   [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) sets out a paired fed-and-fasted

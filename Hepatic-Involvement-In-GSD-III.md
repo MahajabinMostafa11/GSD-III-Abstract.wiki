@@ -6,7 +6,7 @@ up: "[[Theme-Hepatic]]"
 tags: [theme/hepatic, system/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.2337/diab.17.1.13", "WOS:A1969E044100002", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Fasting hypoglycaemia and metabolic acidosis associated with deficiency of hepatic fructose-1, 6-diphosphatase activity (The Lancet 296(7662):13-16, 1970)"]
+sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.2337/diab.17.1.13", "WOS:A1969E044100002", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Fasting hypoglycaemia and metabolic acidosis associated with deficiency of hepatic fructose-1, 6-diphosphatase activity (The Lancet 296(7662):13-16, 1970)", "High liver glycogen in hereditary fructose intolerance (Gut 12(11):929-932, 1971)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)"]
 updated: 2026-11-09
 ontology_id: HP:0002240
 ontology_label: Hepatomegaly
@@ -202,6 +202,34 @@ glycogen and normal activity of every hepatic glycogen enzyme.
   given.** It constrains C4 and C9: this presentation does not identify a
   glycogenosis.
 
+**C14.** In the hepatic glycogenoses, most physical findings and metabolic
+alterations can be explained by a single primary defect: failure to maintain a
+normal blood glucose.
+- Subtype scope: unspecified — the review names no type
+- Supported by: [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases)
+- Contradicted or complicated by: none ingested directly, though the corpus
+  holds hepatic findings that this would not obviously cover — the
+  hyperuricemia and calculi of C1 on
+  [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement),
+  and the secondary depression of other hepatic enzymes (C12).
+- Evidence: D — a review's unifying assertion, with no data behind it in the
+  record.
+
+**C15.** Hepatomegaly with a **high liver glycogen level** can belong to
+hereditary fructose intolerance, a disease previously confused with glycogen
+storage disease on clinical grounds.
+- Subtype scope: other-disease
+- Supported by: [Cain & Ryman 1971](Cain-1971-High-Liver-Glycogen-In-HFI) — a
+  girl dying at 2 years with hepatomegaly, hypoglycaemia, persistent acidosis,
+  aminoaciduria and high liver glycogen, in whom necropsy showed **absent
+  fructose-1-phosphate aldolase**; the authors note high liver glycogen had not
+  previously been reported in that disease
+- Contradicted or complicated by: none ingested
+- Evidence: C — one case, no glycogen value, but a positive enzyme diagnosis at
+  necropsy and an explicit novelty claim. **Together with C11 and C13 it makes
+  three distinct non-glycogenosis causes of this hepatic picture in the
+  corpus.**
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
@@ -222,6 +250,13 @@ applied.
   activity read as a carrier's, and normal muscle activity in parents whose
   leucocyte activity was reduced. **No single tissue stands for the others**,
   which bears on every tissue-based claim on this page.
+- **This presentation is not specific, and the corpus now shows that three
+  ways over.** Hepatomegaly with raised or high liver glycogen, hypoglycaemia
+  and acidosis belongs in the corpus to brittle diabetes (C11), a gluconeogenic
+  defect (C13) and hereditary fructose intolerance (C15) as well as to the
+  glycogenoses. The response the literature arrived at is
+  [C18 on the classification page](Glycogenosis-Classification): enzyme assay
+  of the involved tissue, and nothing less.
 - **Almost no quantitative hepatic data exists in the corpus.** The one liver
   glycogen figure — **8 per cent** — comes from a **diabetes** patient, not a
   glycogenosis one

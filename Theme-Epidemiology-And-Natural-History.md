@@ -36,6 +36,8 @@ Incidence and prevalence estimates; founder populations and geographic clusters;
 - [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
 - [Levin, Moses, Chayoth, Jagoda & Steinitz 1967 — Glycogen storage disease in Israel: a clinical, biochemical and genetic study](Levin-1967-GSD-In-Israel) — Metadata-only: a clinical, biochemical and genetic study of glycogen storage disease in Israel covering types I, II and III, indexed for ethnology, Israel and Jews across all ages from newborn to adolescent.
 - [Moses, Levin & Chayoth 1968 — Type 3 glycogen storage disease (letter): thirty cases in Israel](Moses-1968-Type-3-GSD-Thirty-Cases-Israel) — A one-sentence letter reporting thirty cases of type III glycogen storage disease in Israel, none of whom showed muscular involvement.
+- [Vuust 1970 — Glycogenosis type 3, Forbes' disease](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease) — Metadata-only Danish paper on type 3 glycogenosis in an infant boy, indexed for biopsy, differential diagnosis, prognosis, and enzyme measurement in erythrocytes, leukocytes, liver and muscle.
+- [Drash & Field 1971 — The glycogen storage diseases](Drash-1971-The-Glycogen-Storage-Diseases) — A 40-page review whose conclusion ties symptomatology to the organ involved, states that conclusive diagnosis requires enzyme assay of the involved tissue, that most types are autosomal recessive and many become less severe with age, and that no specific therapy exists.
 
 ## See also
 

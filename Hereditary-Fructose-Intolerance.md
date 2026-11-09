@@ -38,6 +38,17 @@ claims live on the pages of the papers that made them.
   quantities of **fructose-1-phosphate**, which **secondarily affects the
   activities of other enzymes**.
 
+- [Cain & Ryman 1971](Cain-1971-High-Liver-Glycogen-In-HFI) — a girl dying at 2
+  years with hepatomegaly, hypoglycaemia, persistent acidosis, aminoaciduria and
+  a **high liver glycogen level** that suggested a glycogen storage disease;
+  necropsy showed **absent fructose-1-phosphate aldolase** and reduced
+  fructose-1,6-diphosphate aldolase. The authors note the two diseases have been
+  confused on clinical grounds before, and that high liver glycogen had **not
+  previously been reported** in this disease.
+- [Baker & Winegrad 1970](Baker-1970-Fructose-16-Diphosphatase-Deficiency) — the
+  mirror image: **normal** fructose-1-phosphate aldolase excluding this disease
+  in a child where limit dextrinosis had been suspected.
+
 ## See also
 
 - [GSD III](GSD-III) · [Galactosemia](Galactosemia)

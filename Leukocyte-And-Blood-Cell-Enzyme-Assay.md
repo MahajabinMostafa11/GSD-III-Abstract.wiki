@@ -311,6 +311,10 @@ tissue.
   which can be grown rather than drawn
 - [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation) — the same
   author's glycogen assay for sub-milligram samples
+- [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) — "enzyme assay
+  of the **involved tissue**", which is a constraint on blood-based testing
+- [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease) — indexed for the
+  enzyme in erythrocytes, leukocytes, liver and muscle together
 - [Szabó & Cholnoky 1970](Szabo-1970-Laboratory-Tests-Type-3-Diagnosis) — a
   paper on how far these tests can be relied on, whose content the corpus does
   not carry
