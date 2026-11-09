@@ -27,6 +27,10 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement) — Raised serum uric acid, uric acid calculi and other renal findings reported in the glycogenoses.
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome) — How GSD III evolves over a patient's life: survival into adulthood, the course of hepatomegaly, and what the corpus does and does not record about long-term outcome.
 
+### Treatments
+
+- [Portacaval shunt](Portacaval-Shunt) — Surgical diversion of portal blood around the liver, used in severe hepatic glycogenosis; reported once in the corpus so far, in a type I patient.
+
 ### Entities
 
 - [Diabetes mellitus](Diabetes-Mellitus) — A comparison disease in this corpus: brittle diabetes can produce hepatomegaly with high liver glycogen and no enzyme deficiency.
@@ -53,6 +57,8 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 - [Manderson, McKiddie, Manners & Stark 1968 — Liver glycogen accumulation in unstable diabetes](Manderson-1968-Liver-Glycogen-Unstable-Diabetes) — Two patients with brittle diabetes and hepatomegaly whose liver glycogen was high (8 per cent) with virtually normal structure and no enzyme deficiency, attributed to blood sugar swings and soluble insulin rather than a glycogenosis.
 - [Williams & Field 1968 — Studies in glycogen storage disease 3. Limit dextrinosis: a genetic study](Williams-1968-Limit-Dextrinosis-Genetic-Study) — A three-generation family study finding tissue variability in the expression of both the homozygous and heterozygous states, with a patient whose leukocyte enzyme fell in the carrier range, and concluding simple Mendelian recessive inheritance.
 - [Williams & Field 1968 — Studies in glycogen storage disease III. Limit dextrinosis: a genetic study (Scholar record)](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record) — The same 1968 paper as the PubMed/Web of Science record, entered a second time from Google Scholar; this record supplies the authors' full forenames and a cleaner abstract text.
+- [Hermann & Mercer 1969 — Portacaval shunt in the treatment of glycogen storage disease: report of a case](Hermann-1969-Portacaval-Shunt-GSD) — An 18-month-old girl with severe type I disease whose metabolic values reverted to normal and remained normal on a regular diet after a portacaval shunt was performed to divert portal blood around the defective liver.
+- [Larner, Loe & Nelson 1969 — Depression of liver phosphorylase and phosphorylase kinase in type 3 glycogen storage disease associated with hypoglycemia](Larner-1969-Liver-Phosphorylase-Depression-Type-3) — Metadata-only: the title reports depressed liver phosphorylase and phosphorylase kinase in type 3 disease with hypoglycemia, extending the pattern of secondary enzyme deficiencies in GSD III to a third and fourth enzyme.
 
 ## See also
 

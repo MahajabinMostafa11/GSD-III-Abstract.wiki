@@ -50,6 +50,9 @@ claims live on the pages of the papers that made them.
 
 - [GSD III](GSD-III) · [GSD I](GSD-I)
 - [Glycogenosis classification](Glycogenosis-Classification)
+- [Larner 1969](Larner-1969-Liver-Phosphorylase-Depression-Type-3) — liver
+  phosphorylase reported **depressed in type III**, which must be kept apart
+  from phosphorylase deficiency as a disease in its own right
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·

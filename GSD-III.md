@@ -95,6 +95,7 @@ identity anchor and the hub of hubs. Current entry points:
   one whose outcome the corpus does not report
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — a drug
   given not to treat but to test a mechanism
+- [Portacaval shunt](Portacaval-Shunt) — the first surgical treatment on record
 
 ## See also
 

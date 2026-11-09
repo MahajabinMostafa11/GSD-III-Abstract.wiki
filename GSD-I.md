@@ -62,6 +62,11 @@ claims live on the pages of the papers that made them.
   glucose-6-phosphatase **frequently** accompanies type III disease, and is
   inducible fourfold by triamcinolone, which the authors read as a regulatory
   rather than a structural defect in this enzyme.
+- [Hermann & Mercer 1969](Hermann-1969-Portacaval-Shunt-GSD) — an 18-month-old
+  girl with severe type I disease (recurrent hypoglycemia, convulsions,
+  acidosis, xanthomatous skin lesions, growth and developmental failure) whose
+  metabolic values normalized after a **portacaval shunt** and remained normal
+  on a regular diet.
 - [Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) — "In
   Type I glycogenosis, the hypoglycemia is explained by the deficiency of
   glucose-6-phosphatase", against which the other glycogenoses show
@@ -93,6 +98,7 @@ claims live on the pages of the papers that made them.
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement)
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
+- [Portacaval shunt](Portacaval-Shunt)
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance)
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)

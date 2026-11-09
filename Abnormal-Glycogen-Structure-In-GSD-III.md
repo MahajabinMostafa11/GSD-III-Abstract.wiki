@@ -210,5 +210,7 @@ subtype.
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [Diabetes mellitus](Diabetes-Mellitus) — the non-glycogenosis anchor in C11
+- [Mahler 1969](Mahler-1969-Glycogen-Storage-Diseases) — a review's one-sentence
+  statement of the structural account, in a garbled text
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

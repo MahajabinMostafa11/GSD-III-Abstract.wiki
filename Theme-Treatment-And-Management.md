@@ -23,6 +23,7 @@ Frequent feeding, cornstarch and nocturnal feeding regimens; high-protein and ke
 ### Treatments
 
 - [Glucagon as treatment](Glucagon-As-Treatment) — Glucagon tried therapeutically in the glycogenoses; the one controlled-for-nothing trial in the corpus reports failure in all four patients treated.
+- [Portacaval shunt](Portacaval-Shunt) — Surgical diversion of portal blood around the liver, used in severe hepatic glycogenosis; reported once in the corpus so far, in a type I patient.
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin) — A synthetic androgen reported in 1962 to produce long-term clinical benefit in two siblings with glycogen storage disease.
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — Triamcinolone used to induce liver glucose-6-phosphatase in GSD III patients, as a mechanistic test of whether the low activity is regulatory or structural, and proposed as a diagnostic tool.
 - [Triiodothyronine](Triiodothyronine) — Triiodothyronine tried therapeutically in Forbes' disease in 1965; the corpus records the attempt and not its outcome.
@@ -35,6 +36,7 @@ Frequent feeding, cornstarch and nocturnal feeding regimens; high-protein and ke
 - [Taricco Lavin & Repetto 1965 — Forbes' disease: a clinical case and a therapeutic trial with triiodothyronine](TariccoLavin-1965-Forbes-Disease-Triiodothyronine) — Metadata-only Spanish case report of Forbes' disease in a boy, with a therapeutic trial of triiodothyronine whose outcome is not in the record.
 - [Moses, Levin, Chayoth & Steinitz 1966 — Enzyme induction in a case of glycogen storage disease](Moses-1966-Enzyme-Induction-Triamcinolone) — In a patient with amylo-1,6-glucosidase type A and exceedingly low liver glucose-6-phosphatase, triamcinolone produced a fourfold rise in glucose-6-phosphatase, arguing the low activity was a regulatory rather than a structural gene defect.
 - [Steinitz, Moses, Chayoth & Levin 1966 — Glucose-6-phosphatase induction by triamcinolone in human liver](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — Markedly subnormal liver glucose-6-phosphatase in two cases of type III disease, inducible by triamcinolone, which the authors read as a regulatory rather than a structural defect.
+- [Hermann & Mercer 1969 — Portacaval shunt in the treatment of glycogen storage disease: report of a case](Hermann-1969-Portacaval-Shunt-GSD) — An 18-month-old girl with severe type I disease whose metabolic values reverted to normal and remained normal on a regular diet after a portacaval shunt was performed to divert portal blood around the defective liver.
 
 ## See also
 

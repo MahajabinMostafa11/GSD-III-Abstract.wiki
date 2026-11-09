@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/mechanisms, theme/genetics, theme/diagnosis, intervention/pharma, population/pediatric, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["10.1542/peds.38.1.111", "Enzyme induction in a case of glycogen storage disease (Pediatrics 38(1):111-121, 1966)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)"]
+sources: ["10.1542/peds.38.1.111", "Enzyme induction in a case of glycogen storage disease (Pediatrics 38(1):111-121, 1966)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)", "WOS:A1969E044100002"]
 updated: 2026-11-09
 ontology_id: NCIT:C901
 ontology_label: Triamcinolone
@@ -104,6 +104,20 @@ disorder affecting enzyme synthesis from a structural gene defect.
   threshold for a positive result, no second disease tested, and no ingested
   record uses the test afterwards.
 
+**C5.** The pattern of secondary enzyme depression in type III is not confined
+to glucose-6-phosphatase: **liver phosphorylase and phosphorylase kinase** are
+also reported depressed.
+- Subtype scope: unspecified
+- Supported by: [Larner 1969](Larner-1969-Liver-Phosphorylase-Depression-Type-3)
+  — asserted **in the paper's title**, "associated with hypoglycemia"
+- Contradicted or complicated by: none ingested
+- Evidence: D — **metadata-only and Tier 3.** The record has no abstract, so
+  there is no value, sample or method behind the assertion. It is recorded
+  because it bears on how C1 to C3 should be read: three or four hepatic
+  glycogen enzymes depressed alongside the primary debrancher defect looks more
+  like general dysregulation than like coincident mutations. **No ingested
+  record argues that**, and this wiki does not assert it.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. One of the two records describes
@@ -131,6 +145,17 @@ subtype-specific. See
 - **The rat evidence is borrowed.** Steroid induction and insulin suppression of
   glucose-6-phosphatase are cited from rat work, not shown here in humans
   except by the induction result itself.
+- **Was the glucose-6-phosphatase finding the whole story?** C5 reports
+  phosphorylase and phosphorylase kinase depressed too. If several hepatic
+  glycogen enzymes are low in type III, a regulatory account becomes more
+  attractive than a two-mutation one — but the record carrying C5 is
+  metadata-only, so the corpus states the observation and tests nothing.
+- **Phosphorylase matters for the glucagon test.** Glucagon acts by activating
+  liver phosphorylase
+  ([Limbeck & Kelley 1965](Limbeck-1965-Double-Barrel-Glucagon-Test)). A
+  depression of phosphorylase in type III would bear on how that test behaves,
+  and the corpus's glucagon-test dispute is unresolved. **No record connects
+  the two**, and this is noted as a gap, not a finding.
 - **Nothing on clinical effect.** Neither record says whether the patients were
   any better for having had a steroid, or whether the induced enzyme improved
   glucose homeostasis. **Enzyme induction is not a clinical outcome**, and this
@@ -149,6 +174,10 @@ subtype-specific. See
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — the
   "type A" designation
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
+- [Larner 1969](Larner-1969-Liver-Phosphorylase-Depression-Type-3) — phosphorylase
+  and phosphorylase kinase depressed too
+- [GSD VI](GSD-VI) — hepatic phosphorylase deficiency as a disease in its own
+  right, which a depression of the same enzyme in type III must be kept apart from
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin),
   [Glucagon as treatment](Glucagon-As-Treatment),
   [Triiodothyronine](Triiodothyronine) — the agents given with therapeutic

@@ -6,7 +6,7 @@ up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, theme/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)"]
+sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)"]
 updated: 2026-11-09
 ontology_id: HP:0003077
 ontology_label: Hyperlipidemia
@@ -67,6 +67,18 @@ storage disease.
   records what was measured, in how many patients, and nothing about what was
   found. It is the largest lipid study in the corpus and contributes no value.
 
+**C4.** Hyperlipidemia in a hepatic glycogenosis can be severe enough to
+produce **xanthomatous skin lesions**.
+- Subtype scope: other-disease — the patient had **type I** (von Gierke's
+  disease)
+- Supported by: [Hermann & Mercer 1969](Hermann-1969-Portacaval-Shunt-GSD) —
+  xanthomatous skin lesions listed among six presenting features in a severely
+  affected 18-month-old
+- Contradicted or complicated by: none ingested
+- Evidence: D — one patient, **no lipid value**, and explicitly not a GSD III
+  finding. It is the corpus's first **clinical sign** of hyperlipidemia in this
+  disease class, as against a laboratory measurement.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. Nor is there evidence for GSD III
@@ -97,6 +109,7 @@ as a whole; neither record on this page concerns a confirmed GSD III patient.
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement) —
   the other metabolic derangement in the same patient
+- [Portacaval shunt](Portacaval-Shunt) — the xanthoma patient's treatment
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease)
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Theme — Other Systems](Theme-Other-Systems)

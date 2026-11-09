@@ -6,7 +6,7 @@ up: "[[Theme-Hepatic]]"
 tags: [theme/hepatic, system/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.2337/diab.17.1.13"]
+sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.2337/diab.17.1.13", "WOS:A1969E044100002", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)"]
 updated: 2026-11-09
 ontology_id: HP:0002240
 ontology_label: Hepatomegaly
@@ -176,6 +176,18 @@ glycogen with virtually normal structure and no enzyme deficiency.
   glycogen value** and a structural measure. It constrains C1: hepatomegaly as
   a presenting feature is not specific.
 
+**C12.** Liver **phosphorylase and phosphorylase kinase** are depressed in
+type III disease, associated with hypoglycemia.
+- Subtype scope: unspecified
+- Supported by: [Larner 1969](Larner-1969-Liver-Phosphorylase-Depression-Type-3)
+  — asserted in the paper's title
+- Contradicted or complicated by: none ingested
+- Evidence: D — **metadata-only, Tier 3**: no abstract, no value, no sample, no
+  method. "Associated with" is the title's own word. Recorded because it
+  extends the pattern of secondary hepatic enzyme depression that
+  [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
+  documents for glucose-6-phosphatase.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
@@ -242,6 +254,8 @@ applied.
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — liver
   glucose-6-phosphatase, gluconeogenic control, and its induction
 - [Diabetes mellitus](Diabetes-Mellitus) — the glycogenosis mimic of C11
+- [Portacaval shunt](Portacaval-Shunt) — the surgical response to the severe end
+  of the hepatic glycogenosis presentation
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance) — the other enzyme defects cited as causes of hypoglycemia
 - [GSD I](GSD-I) — the other hepatic glycogenosis, and the main differential
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

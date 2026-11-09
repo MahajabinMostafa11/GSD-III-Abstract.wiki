@@ -57,6 +57,7 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 - [Moses, Levin & Chayoth 1968 — Type 3 glycogen storage disease (letter): thirty cases in Israel](Moses-1968-Type-3-GSD-Thirty-Cases-Israel) — A one-sentence letter reporting thirty cases of type III glycogen storage disease in Israel, none of whom showed muscular involvement.
 - [Williams & Field 1968 — Studies in glycogen storage disease 3. Limit dextrinosis: a genetic study](Williams-1968-Limit-Dextrinosis-Genetic-Study) — A three-generation family study finding tissue variability in the expression of both the homozygous and heterozygous states, with a patient whose leukocyte enzyme fell in the carrier range, and concluding simple Mendelian recessive inheritance.
 - [Williams & Field 1968 — Studies in glycogen storage disease III. Limit dextrinosis: a genetic study (Scholar record)](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record) — The same 1968 paper as the PubMed/Web of Science record, entered a second time from Google Scholar; this record supplies the authors' full forenames and a cleaner abstract text.
+- [Larner, Loe & Nelson 1969 — Depression of liver phosphorylase and phosphorylase kinase in type 3 glycogen storage disease associated with hypoglycemia](Larner-1969-Liver-Phosphorylase-Depression-Type-3) — Metadata-only: the title reports depressed liver phosphorylase and phosphorylase kinase in type 3 disease with hypoglycemia, extending the pattern of secondary enzyme deficiencies in GSD III to a third and fourth enzyme.
 
 ## See also
 
