@@ -6,7 +6,7 @@ up: "[[Theme-Hepatic]]"
 tags: [theme/hepatic, system/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.2337/diab.17.1.13", "WOS:A1969E044100002", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Fasting hypoglycaemia and metabolic acidosis associated with deficiency of hepatic fructose-1, 6-diphosphatase activity (The Lancet 296(7662):13-16, 1970)", "High liver glycogen in hereditary fructose intolerance (Gut 12(11):929-932, 1971)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "HEPATIC GLYCOGENOSES WITHOUT KNOWN ENZYME DEFICIENCY WITH CLINICAL AND LABORATORY SIGNS OF TYPE-1 CORI DISEASE (Semaine des Hopitaux 48(26):507, 1972)", "PMID:4502688", "Ketosis in hepatic glycogenosis (Archives of Disease in Childhood 47(251):41-46, 1972)", "10.1016/0009-8981(76)90250-3", "PMID:1061645"]
+sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.2337/diab.17.1.13", "WOS:A1969E044100002", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Fasting hypoglycaemia and metabolic acidosis associated with deficiency of hepatic fructose-1, 6-diphosphatase activity (The Lancet 296(7662):13-16, 1970)", "High liver glycogen in hereditary fructose intolerance (Gut 12(11):929-932, 1971)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "HEPATIC GLYCOGENOSES WITHOUT KNOWN ENZYME DEFICIENCY WITH CLINICAL AND LABORATORY SIGNS OF TYPE-1 CORI DISEASE (Semaine des Hopitaux 48(26):507, 1972)", "PMID:4502688", "Ketosis in hepatic glycogenosis (Archives of Disease in Childhood 47(251):41-46, 1972)", "10.1016/0009-8981(76)90250-3", "PMID:1061645", "10.1111/j.1651-2227.1979.tb18448.x", "PMID:294125", "10.2214/ajr.132.3.379", "PMID:106640"]
 updated: 2026-11-09
 ontology_id: HP:0002240
 ontology_label: Hepatomegaly
@@ -397,4 +397,10 @@ applied.
 - [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD) — liver glycogen
   quantified at 12-16% in five confirmed patients, with secondary enzyme
   decline in a minority
+- [Inui 1979](Inui-1979-Insulin-Glucagon-Secretion-Hepatic-Glycogenoses) —
+  hypoinsulinemia as a proposed adaptation to hypoglycemia, pooled with
+  type I
+- [Miller 1979](Miller-1979-Radiography-Glycogen-Storage-Diseases) — the
+  corpus's largest imaging-based patient count, though only a pooled,
+  comparative statement for type III specifically
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

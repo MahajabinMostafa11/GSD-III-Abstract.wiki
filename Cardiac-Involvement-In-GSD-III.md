@@ -6,7 +6,7 @@ up: "[[Theme-Cardiac]]"
 tags: [theme/cardiac, system/cardiac, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1136/hrt.34.8.862", "PMID:4262699", "WOS:A1972N219900019", "Gross cardiac involvement in glycogen storage disease type 3 (British Heart Journal 34(8):862, 1972)", "PMID:149522"]
+sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1136/hrt.34.8.862", "PMID:4262699", "WOS:A1972N219900019", "Gross cardiac involvement in glycogen storage disease type 3 (British Heart Journal 34(8):862, 1972)", "PMID:149522", "PMID:158352", "10.1002/ana.410050504", "PMID:288318"]
 updated: 2026-11-09
 ontology_id: HP:0001638
 ontology_label: Cardiomyopathy
@@ -220,4 +220,9 @@ to a subtype.
   muscle glycogen that C9's source was making when the text cuts off
 - [Gautier 1978](Gautier-1978-Myocardiopathies-Of-Glycogenosis) — the
   6-patient series corroborating sudden death as a type III cardiac risk
+- [Palcoux 1979](Palcoux-1979-Glycogenosis-Type-III-Myocardiopathy) — a
+  third, metadata-only type III myocardiopathy record
+- [Olarte 1979](Olarte-1979-Debrancher-Deficiency-Neuromuscular-5-Adults) —
+  congestive heart failure in 2 of 5 adults with debrancher-confirmed
+  disease
 - [Theme — Cardiac Manifestations](Theme-Cardiac)

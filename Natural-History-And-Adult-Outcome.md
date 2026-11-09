@@ -5,8 +5,8 @@ description: "How GSD III evolves over a patient's life: survival into adulthood
 up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/hepatic, population/adult, subtype/unspecified]
 evidence: C
-lifecycle: seed
-sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811"]
+lifecycle: active
+sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811", "10.1002/ana.410050504", "PMID:288318", "10.1111/j.1651-2227.1979.tb18448.x", "PMID:294125"]
 updated: 2026-11-09
 ---
 
@@ -136,6 +136,20 @@ series (316 cases), which this was the one point of divergence from.
 - Evidence: B — the corpus's first actual quantified incidence figure, though
   type III's own rate is given only as "extremely rare", not as a percentage.
 
+**C10.** Debrancher deficiency can present in adulthood as a slowly
+progressive neuromuscular disorder, in a series far larger than any
+previously reported: 5 adults (4 men, 1 woman), with adult-onset weakness,
+distal wasting in 2, hepatomegaly in 3, and congestive heart failure in 2.
+- Subtype scope: unspecified
+- Supported by: [Olarte 1979](Olarte-1979-Debrancher-Deficiency-Neuromuscular-5-Adults)
+- Contradicted or complicated by: none ingested; it substantially extends
+  C1 (survival to adulthood, one patient) and C5 (two patients
+  reinvestigated as adults) with a five-patient series showing active,
+  progressive adult disease rather than mere survival
+- Evidence: B — the corpus's largest adult cohort by far, with
+  multi-technique enzyme and histopathological confirmation, though still
+  a small series (n=5) with one internally discordant enzyme result.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -175,6 +189,12 @@ apply to any of them.
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) — the organ
   whose course C2 describes
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
+- [Olarte 1979](Olarte-1979-Debrancher-Deficiency-Neuromuscular-5-Adults) —
+  the corpus's largest adult cohort, substantially extending this page
+  beyond survival-only observations
+- [Inui 1979](Inui-1979-Insulin-Glucagon-Secretion-Hepatic-Glycogenoses) —
+  a proposed endocrine mechanism (persistent hypoinsulinism) for
+  nutritional dwarfism, pooled with type I
 - [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease) — a type III paper
   indexed for **Prognosis**, whose content the corpus does not carry
 - [Diabetes mellitus](Diabetes-Mellitus) — the pregnant patient of C8
