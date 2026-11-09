@@ -109,6 +109,20 @@ or outcome detail.
 - Evidence: D — metadata-only (`has_abstract: N`); no value, protocol,
   or pregnancy outcome is recoverable.
 
+**C7.** A second, independent group reports one case of first-trimester
+type III prenatal diagnosis by chorionic villi sampling, alongside eight
+first-trimester type II diagnoses, within a program of about 30 at-risk
+glycogenosis pregnancies diagnosed overall by amniotic fluid cell enzyme
+assay; the type III case's result is not recoverable from the abstract.
+- Subtype scope: unspecified
+- Supported by: [Shin, Rieth, Tausenfreund & Endres 1989](Tausenfreund-1989-First-Trimester-Diagnosis-Type-II-III)
+  — a German (Munich) group, publishing in the same journal supplement
+  issue and year as C6's French (Lyon) group, but not stated to be the
+  same patient
+- Contradicted or complicated by: none ingested
+- Evidence: D — truncated before the type III case's result; only one
+  case, no value, protocol, or pregnancy outcome recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. For GSD III as a whole, the

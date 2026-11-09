@@ -94,6 +94,13 @@ values are the indexed methods.
   Disease, Suppl. 2), which may itself be a condensed report.
 - **The Mathieu/Maire continuity with the 1986 record is noted but not
   confirmed** to involve the same family or pregnancy.
+- **Possible overlap with
+  [Shin, Rieth, Tausenfreund & Endres 1989](Tausenfreund-1989-First-Trimester-Diagnosis-Type-II-III)**:
+  a second, independent (German) group reports a first-trimester type
+  III chorionic-villus diagnosis in the same journal supplement issue
+  and year, immediately adjacent pages — but a different author group
+  and institution, so recorded as a distinct record, not merged; same
+  or different patients is not stated in either record.
 - No GSD III subtype is distinguished.
 
 ## Connections
@@ -109,8 +116,12 @@ values are the indexed methods.
 - [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis)
   — the corpus's only other mention of chorionic villus sampling for
   type III prenatal diagnosis.
+- [Shin, Rieth, Tausenfreund & Endres 1989](Tausenfreund-1989-First-Trimester-Diagnosis-Type-II-III)
+  — the immediately adjacent record in the same journal supplement,
+  also reporting a first-trimester type III diagnosis; possible but
+  unconfirmed overlap.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Shin, Rieth, Tausenfreund & Endres 1989](Tausenfreund-1989-First-Trimester-Diagnosis-Type-II-III).
 
 ## Ontology terms
 

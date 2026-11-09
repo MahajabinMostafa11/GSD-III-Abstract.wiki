@@ -80,6 +80,9 @@ claims live on the pages of the papers that made them.
   generalized hypotonia after normal development to four months, whose sister
   had died at four months; presented as the first comprehensive description of
   the **ocular** changes, which the record truncates before giving.
+- [Shin, Rieth, Tausenfreund & Endres 1989](Tausenfreund-1989-First-Trimester-Diagnosis-Type-II-III)
+  — eight first-trimester chorionic-villus prenatal diagnoses of type II,
+  alongside one case of type III, within a ~30-pregnancy program.
 
 ## See also
 
