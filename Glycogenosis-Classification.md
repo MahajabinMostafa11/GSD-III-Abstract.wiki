@@ -5,8 +5,8 @@ description: "How the corpus separates the glycogen storage diseases from one an
 up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified]
 evidence: C
-lifecycle: seed
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease"]
+lifecycle: active
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050"]
 updated: 2026-11-09
 ---
 
@@ -126,6 +126,35 @@ a child with massive muscle glycogen storage.
 - Contradicted or complicated by: none ingested
 - Evidence: D — one informative case plus one metadata-only record
 
+**C11.** A combined defect exists, in which one patient carries both the type
+III and the type I enzyme deficiency.
+- Subtype scope: unspecified
+- Supported by: [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)
+  — "combined limit dextrinosis and glucose-6-phosphatase deficiency" treated
+  as one of the paper's three enzymatically defined forms, with Patient 5
+  described as having limit dextrinosis combined with severe G-6-Pase
+  deficiency; [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
+  — a female sibling with moderate glucose-6-phosphatase diminution
+  **associated with** debranching enzyme deficiency in liver and muscle
+- Contradicted or complicated by: none ingested
+- Evidence: C — two independent reports, from different groups and journals in
+  the same year, each of small numbers with no assay methods stated. This is
+  the observation underlying the 1961 locus suggestion in C7, and the two
+  should be read together.
+
+**C12.** The types can be separated functionally, not only enzymatically: a
+paired fed-and-fasted glucagon test distinguishes type III from type I.
+- Subtype scope: unspecified
+- Supported by: [Hug 1962](Hug-1962-Glucagon-Tolerance-Test);
+  [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — whose
+  glucagon responses "related in each instance to the nature of the underlying
+  enzyme anomaly"
+- Contradicted or complicated by: the two papers disagree on the detail of the
+  type III and type I glucose responses; see
+  [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- Evidence: C — two 1962 papers agreeing on the principle and differing on the
+  particulars, neither stating a sample size for the testing
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above predate the
@@ -146,14 +175,18 @@ subtype distinction and treat type III as one group.
 - **Period vocabulary is unstable beyond the type numbers.**
   [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) uses
   **"dysglucogenosis"** as the category term for this disease group, alongside
-  "limit dextrinosis" for the specific disease.
-- Two ingested records are assigned to type III by the corpus but **report
-  findings inconsistent with it**:
+  "limit dextrinosis" for the specific disease, and
+  [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) uses the eponyms **"von
+  Gierke's disease"** for type I and **"Cori's disease"** for type III.
+- **Three** ingested records are assigned to type III by the corpus but
+  **report findings inconsistent with it, or nothing that supports it**:
+  [Chan 1963](Chan-1963-Cardiac-Glycogenosis) (a single truncated sentence
+  about "generalised glycogenosis"),
   [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) (normal
   debranching enzyme) and
   [Wilson & Clark 1960](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
-  (conflicting disease labels). Both are tagged `status/needs-review` and
-  neither contributes a GSD III finding.
+  (conflicting disease labels). All three are tagged `status/needs-review` and
+  none contributes a GSD III finding.
 
 ## Related
 

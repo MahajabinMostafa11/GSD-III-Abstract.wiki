@@ -43,6 +43,13 @@ claims live on the pages of the papers that made them.
   sibling with marked hepatic glucose-6-phosphatase deficiency and no muscle
   glycogen abnormality, whose sister had a debranching enzyme deficiency; he
   showed the clearer benefit from long-term Halotestin.
+- [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) — "von Gierke's disease" shows
+  no rise in blood sugar after glucagon in **either** the fed or the fasted
+  state, which is what separates it from Cori's disease; moderate
+  glucose-6-phosphatase deficiency gives equivocal results.
+- [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — raised
+  fasting blood lactate, a modest glucose rise and a marked lactate rise after
+  glucagon; glucagon treatment failed in 2 such patients.
 
 ## See also
 
@@ -50,6 +57,8 @@ claims live on the pages of the papers that made them.
 - [GSD VI](GSD-VI) — the type whose boundary with type I is questioned
 - [AGL gene](AGL-Gene) — the proposed locus relationship is filed there
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin)
+- [Glucagon as treatment](Glucagon-As-Treatment)
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
   [Theme — Hepatic Manifestations](Theme-Hepatic)

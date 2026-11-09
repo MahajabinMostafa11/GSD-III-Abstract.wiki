@@ -4,9 +4,9 @@ title: "Abnormal glycogen structure in GSD III"
 description: "What the corpus reports about the structure of the glycogen that accumulates in GSD III, and about whether that structure is itself the defect."
 up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, subtype/unspecified]
-evidence: D
+evidence: C
 lifecycle: seed
-sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)"]
+sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)"]
 updated: 2026-11-09
 ---
 
@@ -19,7 +19,7 @@ a consequence of the enzyme defect.
 
 ## Overview
 
-Two distinct questions run through the early corpus and should not be
+Three distinct questions run through the early corpus and should not be
 conflated:
 
 1. **Is the stored glycogen structurally abnormal in type III?** The ingested
@@ -29,9 +29,15 @@ conflated:
    generalized (cardiac-type) disease, one ingested in-vitro paper answers no.
    That paper's parallel test on limit dextrinosis is cut off in the record,
    so it does **not** answer the question for type III.
+3. **What, concretely, is left undegraded?** Here the corpus becomes specific:
+   the **outer branches** are mobilizable and are consumed by fasting, and
+   glycogen-derived oligosaccharides can be shown in vitro to be cleaved by
+   amylo-1,6-glucosidase or by phosphorylase a but not both. This is the
+   strongest-grounded strand on the page.
 
-The grade is **D**: both claims below rest on single records, one of them
-secondhand and one of them truncated.
+The grade is **C**. The structural account of type III itself (C1) rests on a
+single secondhand review, but the mechanistic strand (C4, C5) is specific and
+is tied either to a protocol parameter or to stoichiometric in-vitro results.
 
 ## Claims
 
@@ -65,7 +71,34 @@ divide limit dextrinosis into subgroups.
   [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - Evidence: D — an argument from a negative finding, with no method stated
 
-**C4.** Massive muscle glycogen accumulation can occur with **structurally
+**C4.** The outer branches of the glycogen molecule in Cori's disease are
+mobilizable after a meal and consumed by a prolonged fast, leaving a residue
+that cannot be broken down — which is why a fed glucagon test succeeds and a
+fasted one fails.
+- Subtype scope: unspecified
+- Supported by: [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) — the stated
+  rationale for requiring a fast of not less than 14 hours before the fasted
+  arm of the glucagon test
+- Contradicted or complicated by: none ingested
+- Evidence: C — the structural account is inferred from the test's behaviour
+  rather than measured, but it is specific, mechanistic, and tied to a protocol
+  parameter
+
+**C5.** Glycogen-derived oligosaccharides are substrates on which
+amylo-1,6-glucosidase and phosphorylase a act mutually exclusively: one
+substrate is cleaved by the glucosidase alone, the other by phosphorylase a
+alone.
+- Subtype scope: not applicable — cell-free substrate chemistry
+- Supported by: [Illingworth & Brown 1962](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates)
+  — "Fast B5" cleaved by the glucosidase to one mole glucose plus one mole
+  maltotetraose and not at all by phosphorylase a; "Slow B6" untouched by the
+  glucosidase and quantitatively degraded by phosphorylase a to one mole
+  glucose-1-phosphate plus one mole B4
+- Contradicted or complicated by: none ingested
+- Evidence: C — clear stoichiometric in-vitro results, in a record whose
+  abstract is truncated and whose substrate names are undefined
+
+**C6.** Massive muscle glycogen accumulation can occur with **structurally
 normal** glycogen, so storage does not imply a structural abnormality.
 - Subtype scope: other-disease — the patient's debranching enzyme was normal
 - Supported by: [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features)
@@ -103,5 +136,6 @@ subtype.
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

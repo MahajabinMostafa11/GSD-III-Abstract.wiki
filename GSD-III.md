@@ -36,7 +36,7 @@ synonymous in every author's intent.
 | Name as used | Record using it | Year |
 |---|---|---|
 | limit dextrinosis | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis), [Hug 1961](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) | 1959–1961 |
-| Cori's disease | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) | 1959 |
+| Cori's disease | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis), [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) | 1959–1962 |
 | Type III / type III glycogenosis | [Di Sant'Agnese 1959](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis), [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) | 1959–1961 |
 | dysglucogenosis (as the category term) | [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) | 1961 |
 | Glycogen Debranching Enzyme System (MEDLINE indexing) | [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) | 1961 |
@@ -71,8 +71,9 @@ identity anchor and the hub of hubs. Current entry points:
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
-- [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin) — the only
-  treatment on record so far
+- [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin) and
+  [Glucagon as treatment](Glucagon-As-Treatment) — the two drugs on record so
+  far, one reported to help two patients and one to fail in four
 
 ## See also
 

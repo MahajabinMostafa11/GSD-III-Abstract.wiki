@@ -55,6 +55,9 @@ pages are listed more than once.
 - [Hug 1961 — Degradation of glycogen in tissues from generalized glycogen storage disease](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates) — Tissue homogenates from generalized glycogenosis degraded their own glycogen completely, arguing against a structural or degradative-enzyme defect in that disease; a parallel limit-dextrinosis result is cut off in the record.
 - [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
 - [Manners & Wright 1961 — A case of limit dextrinosis](Manners-1961-Case-Of-Limit-Dextrinosis) — Metadata-only record of a 1961 Biochemical Journal item reporting a case of limit dextrinosis; no abstract exists in any field.
+- [Hug 1962 — Glucagon tolerance test in glycogen storage disease](Hug-1962-Glucagon-Tolerance-Test) — A two-stage fed-and-fasted glucagon tolerance protocol that separates Cori's disease from von Gierke's disease, with the fasting requirement set at not less than 14 hours.
+- [Illingworth & Brown 1962 — Action of amylo-1,6-glucosidase on low molecular weight substrates, and assay of the enzyme](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates) — Low-molecular-weight substrates that separate amylo-1,6-glucosidase from phosphorylase a by their cleavage products, applied as an enzyme assay across 18 cases of limit dextrinosis.
+- [Perkoff, Parker & Hahn 1962 — Effects of glucagon in three forms of glycogen storage disease](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — Glucagon responses tracked to the underlying enzyme defect across limit dextrinosis, glucose-6-phosphatase deficiency and the combined defect; glucagon treatment of four patients failed to give lasting benefit.
 
 ## Hepatic manifestations
 
@@ -88,6 +91,7 @@ pages are listed more than once.
 
 - [Di Sant'Agnese 1959 — Diseases of glycogen storage, with special reference to the cardiac type](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — Narrative review distinguishing the cardiac type of generalized glycogenosis from the other glycogen storage diseases, with a myocardial glycogen threshold and secondhand type III cardiac data.
 - [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
+- [Chan 1963 — Cardiac glycogenosis](Chan-1963-Cardiac-Glycogenosis) — A single truncated sentence stating that cardiomegaly from myocardial glycogen deposition in generalised glycogenosis poses diagnostic problems resolvable only at autopsy.
 
 ## Muscle and neuromuscular
 
@@ -132,6 +136,10 @@ pages are listed more than once.
 - [Pena 1961 — A case of limit dextrinosis: functional and enzymatic diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) — Metadata-only Spanish case report of limit dextrinosis with lack of amylo-1,6-glucosidase, indexed for functional and enzymatic diagnosis and for glucagon therapy.
 - [Andersen, Metcalf & Di Sant'Agnese 1962 — Muscle glycogen storage disease with unusual features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) — Single case of muscle glycogenosis in a 2.5-year-old with normal amylo-1,6-glucosidase and structurally normal glycogen, proposed as a possible fourth muscle glycogenosis; GSD III was excluded in this patient.
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
+- [Hug 1962 — Glucagon tolerance test in glycogen storage disease](Hug-1962-Glucagon-Tolerance-Test) — A two-stage fed-and-fasted glucagon tolerance protocol that separates Cori's disease from von Gierke's disease, with the fasting requirement set at not less than 14 hours.
+- [Illingworth & Brown 1962 — Action of amylo-1,6-glucosidase on low molecular weight substrates, and assay of the enzyme](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates) — Low-molecular-weight substrates that separate amylo-1,6-glucosidase from phosphorylase a by their cleavage products, applied as an enzyme assay across 18 cases of limit dextrinosis.
+- [Perkoff, Parker & Hahn 1962 — Effects of glucagon in three forms of glycogen storage disease](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — Glucagon responses tracked to the underlying enzyme defect across limit dextrinosis, glucose-6-phosphatase deficiency and the combined defect; glucagon treatment of four patients failed to give lasting benefit.
+- [Chan 1963 — Cardiac glycogenosis](Chan-1963-Cardiac-Glycogenosis) — A single truncated sentence stating that cardiomegaly from myocardial glycogen deposition in generalised glycogenosis poses diagnostic problems resolvable only at autopsy.
 
 ## Treatment and management
 
@@ -139,12 +147,14 @@ pages are listed more than once.
 
 ### Treatments
 
+- [Glucagon as treatment](Glucagon-As-Treatment) — Glucagon tried therapeutically in the glycogenoses; the one controlled-for-nothing trial in the corpus reports failure in all four patients treated.
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin) — A synthetic androgen reported in 1962 to produce long-term clinical benefit in two siblings with glycogen storage disease.
 
 ### Source summaries
 
 - [Pena 1961 — A case of limit dextrinosis: functional and enzymatic diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) — Metadata-only Spanish case report of limit dextrinosis with lack of amylo-1,6-glucosidase, indexed for functional and enzymatic diagnosis and for glucagon therapy.
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
+- [Perkoff, Parker & Hahn 1962 — Effects of glucagon in three forms of glycogen storage disease](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — Glucagon responses tracked to the underlying enzyme defect across limit dextrinosis, glucose-6-phosphatase deficiency and the combined defect; glucagon treatment of four patients failed to give lasting benefit.
 
 ## Models
 
@@ -167,14 +177,15 @@ None — every content page carries at least one theme group.
 - `status/contested` (1): [Subdivision-Of-Limit-Dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - `status/metadata-only` (2): [Manners-1961-Case-Of-Limit-Dextrinosis](Manners-1961-Case-Of-Limit-Dextrinosis), [Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis)
 - `status/needs-ontology` (1): [AGL-Gene](AGL-Gene)
-- `status/needs-review` (2): [Andersen-1962-Muscle-Glycogenosis-Unusual-Features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features), [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
+- `status/needs-review` (3): [Andersen-1962-Muscle-Glycogenosis-Unusual-Features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features), [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
 - `status/possible-duplicate` (1): [Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
-- `status/truncated-abstract` (1): [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates)
+- `status/refuted` (2): [Glucagon-As-Treatment](Glucagon-As-Treatment), [Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)
+- `status/truncated-abstract` (3): [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates)
 
 ## Counts
 
-- source-summary pages: **8** (one per ingested corpus record)
+- source-summary pages: **12** (one per ingested corpus record)
 - concept pages: 7
-- treatment pages: 1
+- treatment pages: 2
 - entity pages: 7
 - theme hubs: 10

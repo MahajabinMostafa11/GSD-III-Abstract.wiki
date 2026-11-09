@@ -4,9 +4,9 @@ title: "Glycogen debranching enzyme"
 description: "The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase."
 up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, theme/diagnosis]
-lifecycle: seed
+lifecycle: active
 evidence: C
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Degradation of glycogen in tissues from generalized glycogen storage disease", "PMID:14485050", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Degradation of glycogen in tissues from generalized glycogen storage disease", "PMID:14485050", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "10.1172/JCI104561"]
 updated: 2026-11-09
 ---
 
@@ -86,7 +86,34 @@ with muscle glycogen storage.
 - Contradicted or complicated by: none ingested
 - Evidence: D — a single case; the assay method and values are not stated
 
-**C5.** No trans-α-glucosylase action is demonstrable in glycogen degradation.
+**C5.** Amylo-1,6-glucosidase and phosphorylase a can be separated
+experimentally by substrate: each attacks one of a pair of glycogen-derived
+oligosaccharides and not the other, which makes a specific enzyme assay
+possible.
+- Subtype scope: not applicable — cell-free substrate chemistry, then applied
+  to 18 human cases
+- Supported by: [Illingworth & Brown 1962](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates)
+  — "Fast B5" cleaved by the glucosidase to one mole glucose plus one mole
+  maltotetraose, not degraded at all by phosphorylase a with inorganic
+  phosphate; "Slow B6" untouched by the glucosidase, quantitatively degraded by
+  phosphorylase a to one mole glucose-1-phosphate plus one mole B4
+- Contradicted or complicated by: none ingested
+- Evidence: C — clear stoichiometric results, but the record is truncated and
+  **the outcome in the 18 patients is cut off**, so the assay's performance in
+  disease is unknown from the corpus
+
+**C6.** The enzyme's absence can be inferred functionally as well as
+enzymatically: a radiolabel incorporation that proceeded **only if glucosidase
+was added**.
+- Subtype scope: unspecified
+- Supported by: [Illingworth & Brown 1962](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates)
+  — "incorporation of glucose-C14 could be detected only if glucosidase was
+  added"
+- Contradicted or complicated by: none ingested
+- Evidence: D — the sentence is a truncated fragment; the system, tissue and
+  purpose of the experiment are not recoverable
+
+**C7.** No trans-α-glucosylase action is demonstrable in glycogen degradation.
 - Subtype scope: unspecified
 - Supported by: [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases)
 - Contradicted or complicated by: the Manners and Wright proposal that
@@ -105,9 +132,18 @@ here may be read as subtype-specific.
 - **The enzyme's second activity is absent from the corpus so far.** Nothing
   ingested describes a transferase (4-α-glucanotransferase) activity; the
   early literature names the enzyme by its glucosidase activity alone.
-- **No assay is described anywhere in the corpus as ingested.** Every record
-  reports an activity as normal, diminished or deficient without stating the
-  method, the reference range, or how the threshold was set.
+- **An assay now exists in the corpus but its clinical performance does not.**
+  [Illingworth & Brown 1962](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates)
+  supplies the substrate chemistry an assay needs, and says it was applied to
+  18 cases of limit dextrinosis — but **the record is truncated exactly where
+  those 18 results would be**. No reference range, cut-off or discriminating
+  performance is available from any ingested record.
+- **Every clinical record still reports activity as a label, not a number.**
+  "Normal", "diminished", "marked deficiency" and "moderate diminution" appear
+  without values, methods or thresholds.
+- The substrate names "Fast B5", "Slow B6" and "B4" are used without definition
+  in their source record, so the chemistry is recorded as quoted and not
+  reinterpreted.
 - Whether the degradation result of C2 also holds for type III tissue is
   unknown: the relevant sentence is cut off in the record. See
   [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III).

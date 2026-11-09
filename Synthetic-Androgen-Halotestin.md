@@ -78,6 +78,11 @@ deficiency in both liver and muscle is reported.
   **a single favourable case report is not a basis for anything**. If later
   batches contain a negative result, it belongs here beside C1, and a failure
   of this agent would not by itself refute any mechanism it was aimed at.
+- **Context for how to read C1.** The only other drug tried in the ingested
+  corpus, glucagon, was reported the same year to fail in four patients
+  ([Glucagon as treatment](Glucagon-As-Treatment)). Two small uncontrolled
+  reports pointing in opposite directions is the whole of the pharmacological
+  evidence so far.
 
 ## Related
 
@@ -85,6 +90,8 @@ deficiency in both liver and muscle is reported.
 - [GSD I](GSD-I) — the disease of the sibling who benefited most
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) —
   the epinephrine response used as the outcome measure
+- [Glucagon as treatment](Glucagon-As-Treatment) — the other pharmacological
+  attempt of the period, which failed
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — the
   same family's erythrocyte findings
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)

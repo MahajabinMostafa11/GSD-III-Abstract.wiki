@@ -43,11 +43,19 @@ claims live on the pages of the papers that made them.
   present in all tissues.
 - [Wilson & Clark 1960](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — one
   of two conflicting disease assignments carried by that record.
+- [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) — in "generalized glycogen
+  storage disease" glucagon produces a normal rise in blood sugar even when
+  fasting, which is what excludes types I and III. Recorded as a candidate
+  identification; the record does not use the modern name.
+- [Chan 1963](Chan-1963-Cardiac-Glycogenosis) — "generalised glycogenosis" with
+  cardiomegaly from myocardial glycogen; the likely subject of that record,
+  though it is assigned to type III by the corpus.
 
 ## See also
 
 - [GSD III](GSD-III) · [Glycogenosis classification](Glycogenosis-Classification)
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
 - [Endocardial fibroelastosis](Endocardial-Fibroelastosis)
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
   [Theme — Cardiac Manifestations](Theme-Cardiac)

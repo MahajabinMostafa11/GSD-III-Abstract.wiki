@@ -4,9 +4,9 @@ title: "Provocation tests in the glycogenoses"
 description: "Functional tests — glucagon, epinephrine and related challenges — used in the corpus to probe glycogenolysis and to distinguish the glycogen storage diseases."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, subtype/unspecified]
-evidence: D
-lifecycle: seed
-sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)"]
+evidence: C
+lifecycle: active
+sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387"]
 updated: 2026-11-09
 ---
 
@@ -25,10 +25,17 @@ corpus: **glucagon**, read against blood glucose, and **epinephrine**, read
 against blood lactate. A third use appears immediately: the same test run
 again after treatment, as an outcome measure.
 
-The page is a seed and graded **D**. The records ingested so far establish that
-these tests were used and, in one case, that an abnormal result does **not**
-by itself identify a debrancher defect. None of them reports a protocol, a
-reference range, or a test's sensitivity or specificity.
+With [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) the corpus acquires an
+actual **protocol** — glucagon given twice, fed and fasted — and with
+[Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) it acquires
+the **lactate** arm and a fasting-lactate observation that separates type III
+from type I at baseline. The two papers also disagree, or appear to, about
+whether glucagon raises blood sugar in type III; that is recorded under Open
+questions rather than resolved.
+
+The page is graded **C**: one protocol paper and one case series with
+per-group results, neither reporting a sample size for the physiological
+testing, a numerical threshold, or any measure of sensitivity or specificity.
 
 ## Claims
 
@@ -56,7 +63,69 @@ normal during it.
 - Evidence: D — one patient, uncontrolled and open-label, with no pre-treatment
   value or protocol reported
 
-**C3.** Functional testing was used alongside enzyme assay in the diagnosis of
+**C3.** A paired glucagon tolerance test discriminates Cori's disease from von
+Gierke's disease: after a substantial meal, blood sugar rises normally in
+Cori's disease but not in von Gierke's disease; after a long fast, it rises in
+neither.
+- Subtype scope: unspecified
+- Supported by: [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) — points 2, 3 and
+  4 of the paper's numbered summary
+- Contradicted or complicated by:
+  [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — reports
+  that in limit dextrinosis glucagon induced **no** hyperglycemia, **without
+  stating the feeding state**, and reports a **modest** glucose rise in
+  glucose-6-phosphatase deficiency, where Hug reports none. See Open questions.
+- Evidence: C — a stated protocol with a mechanistic rationale, but no sample
+  size, no numerical definition of a "normal rise", and a contemporaneous paper
+  that does not line up with it
+
+**C4.** The glucagon test must be run after a fast of not less than 14 hours
+for its fasted arm to be interpretable, because the fast must consume the outer
+branches of the glycogen molecule.
+- Subtype scope: unspecified
+- Supported by: [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) — point 5, with
+  the mechanistic reason given by the author
+- Contradicted or complicated by: none ingested
+- Evidence: C — a specific, actionable protocol parameter with a stated
+  rationale, from one paper, with no validation data
+
+**C5.** A normal glucagon response after prolonged fasting excludes both type I
+and type III.
+- Subtype scope: unspecified
+- Supported by: [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) — point 1, plus
+  the observation that normal individuals respond normally even after 48 hours
+  of fasting
+- Contradicted or complicated by: the author's own caveat that **equivocal
+  results occur when glucose-6-phosphatase deficiency is only moderate**
+- Evidence: C — an exclusion rule from one paper, with its own stated failure
+  mode
+
+**C6.** Fasting blood lactate is **normal** in limit dextrinosis but
+**elevated** in glucose-6-phosphatase deficiency, so baseline lactate
+discriminates the two without any challenge.
+- Subtype scope: mixed-reported across diseases — type III and type I groups
+  reported separately
+- Supported by: [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)
+- Contradicted or complicated by: none ingested
+- Evidence: C — per-group results in a case series, with no group sizes, no
+  values and no reference range reported
+
+**C7.** The lactate response to glucagon also discriminates: absent in limit
+dextrinosis, markedly increased in glucose-6-phosphatase deficiency.
+- Subtype scope: mixed-reported across diseases
+- Supported by: [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)
+- Contradicted or complicated by: none ingested
+- Evidence: C — same series, same limits
+
+**C8.** The glucagon response tracks the underlying enzyme defect, including in
+patients carrying **both** the type I and type III defects.
+- Subtype scope: mixed-reported across diseases
+- Supported by: [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)
+  — three enzymatically defined groups, one of them the combined defect
+- Contradicted or complicated by: none ingested
+- Evidence: C — the paper's organizing claim; group sizes unstated
+
+**C9.** Functional testing was used alongside enzyme assay in the diagnosis of
 limit dextrinosis.
 - Subtype scope: unspecified
 - Supported by: [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis)
@@ -75,15 +144,28 @@ not have a debrancher defect at all.
 
 ## Open questions and disputes
 
-- **No test protocol is on record.** Not one ingested paper states a glucagon
-  or epinephrine dose, route, timing or sampling schedule. Until one does,
-  nothing on this page describes how to perform or read these tests.
-- What a glucagon test shows specifically in GSD III, as against GSD I, is
-  untouched by the records ingested so far. Several later records in this batch
-  are titled for glucagon testing and should land here.
-- C1 and C2 both come from non-debrancher patients, so the corpus currently
-  describes these tests' behaviour in GSD III's **differentials** better than
-  in GSD III itself.
+- **Hug and Perkoff do not line up, and the corpus cannot reconcile them.**
+  [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) reports that in Cori's disease
+  glucagon **does** raise blood sugar normally when given 2 hours after a
+  substantial meal, and fails only after a long fast.
+  [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) reports that
+  in limit dextrinosis glucagon induced **neither** hyperglycemia nor a lactate
+  rise, and **does not state the feeding state** of its patients. They are
+  reconcilable if Perkoff tested fasting, which is likely but **not stated**.
+  They also differ on type I: Hug reports **no** glucose rise even after a
+  meal, Perkoff a **modest** rise. Both positions are recorded here with their
+  sources; neither is preferred.
+- **No dose is on record.** Neither paper states a glucagon dose, route (Hug
+  says intravenous; Perkoff does not say), sampling schedule, or assay. Hug
+  gives the two timing parameters — 2 hours post-meal, not less than 14 hours
+  fasted — and those are the only protocol numbers the corpus supplies.
+- **No numerical thresholds, and no sensitivity or specificity**, from any
+  record. "Normal rise" is nowhere defined.
+- Hug names one failure mode of his own test: **moderate**
+  glucose-6-phosphatase deficiency gives equivocal results.
+- C1 and C2 both come from non-debrancher patients, so for the
+  epinephrine–lactate test the corpus still describes GSD III's
+  **differentials** better than GSD III itself.
 - The glucagon indexing on the Pena record is an indexing fact about what the
   paper discussed, in a therapeutic context. It is **not** evidence that
   glucagon treats anything, and no treatment claim rests on it.
@@ -95,5 +177,7 @@ not have a debrancher defect at all.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin)
+- [Glucagon as treatment](Glucagon-As-Treatment) — the same agent, tried as therapy, and failing
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III) — why the fast must be long
 - [GSD I](GSD-I) · [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

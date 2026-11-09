@@ -6,7 +6,7 @@ up: "[[Theme-Cardiac]]"
 tags: [theme/cardiac, system/cardiac, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings"]
+sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)"]
 updated: 2026-11-09
 ontology_id: HP:0001638
 ontology_label: Cardiomyopathy
@@ -81,6 +81,21 @@ storage.
 - Evidence: D — association between two post-mortem observations in a single
   kindred, with the disease not identified
 
+**C5.** Cardiomegaly from myocardial glycogen deposition in generalised
+glycogenosis poses diagnostic problems resolvable only at autopsy.
+- Subtype scope: unspecified — and the glycogenosis **type** is unresolved in
+  the source
+- Supported by: [Chan 1963](Chan-1963-Cardiac-Glycogenosis) — stated as a
+  general assertion in the one truncated sentence the record carries, with no
+  supporting data
+- Contradicted or complicated by: the ante-mortem diagnostic routes reported in
+  the same period —
+  [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) (a glucagon protocol) and
+  [Illingworth & Brown 1962](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates)
+  (an enzyme assay) — neither of which requires autopsy
+- Evidence: D — an unsupported assertion in a truncated, Tier 3 record whose
+  disease assignment is itself doubtful. Recorded, not endorsed.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
@@ -96,6 +111,13 @@ to a subtype.
 - Whether the 5%/7% thresholds of C3 were ever tested against a series.
 - Which glycogenosis the endocardial fibroelastosis siblings of C4 actually
   had. This is a live question flagged on the source page and in the batch log.
+- **Three of the five claims on this page come from records whose disease
+  assignment is doubtful** (C4, C5) or whose GSD III data are secondhand (C1,
+  C2, C3). The cardiac evidence in GSD III is, as the corpus stands, thin: no
+  ingested record reports a cardiac assessment in a patient with a confirmed
+  debranching enzyme deficiency.
+- Whether the "only at autopsy" position of C5 was ever tenable, given that
+  enzymatic and functional ante-mortem diagnosis was already published by 1962.
 
 ## Related
 
@@ -106,4 +128,5 @@ to a subtype.
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the "cardiac type" of the
   early literature
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Theme — Cardiac Manifestations](Theme-Cardiac)
