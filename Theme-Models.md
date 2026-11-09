@@ -22,7 +22,7 @@ Canine and other spontaneous animal glycogenoses; engineered rodent models; cult
 
 ### Concepts
 
-- [Cultured cell systems](Cultured-Cell-Systems) — Growing patient cells in culture to measure the debranching enzyme: skin fibroblasts and other cultured lines, as diagnostic material and as models.
+- [Cultured cell systems](Cultured-Cell-Systems) — Growing patient cells in culture to measure the debranching enzyme or study glycogen catabolism: skin fibroblasts and other cultured lines, as diagnostic material and as models; now including a direct functional in-vitro result on the lysosomal catabolic pathway.
 
 ### Entities
 
@@ -38,6 +38,8 @@ Canine and other spontaneous animal glycogenoses; engineered rodent models; cult
 - [Strande, Ceh, Svenkerud & Hauge 1976 — Glycogenosis type III in the dog](Strande-1976-Glycogenosis-Type-III-In-The-Dog) — Enzymatic and structural confirmation of the companion clinical paper's dogs: muscle and liver debranching enzyme activity reduced to 0-7% of normal by two independent assay methods, with abnormally short glycogen branches, equivalent to Cori's disease; preliminary data suggest leukocyte-based heterozygote identification may be possible.
 - [Dietl, Riede, Kuhls & Sasse 1977 — The Fructose Induced \"Glycogenosis\". III. Histochemical and Morphometrical Studies of Glycogen Metabolism in Mouse Liver after Fructose Overload](Dietl-1977-Fructose-Induced-Glycogenosis-Mouse-Liver) — Not a GSD III record: part III of a diet-induced-glycogenosis series, studying fructose-overload-induced glycogen accumulation in normal mouse liver (high glucose-6-phosphatase and phosphorylase, falling glycogen synthetase, reduced ER and peroxisomes); the corpus's 'III' matched the paper-series numeral, not the disease subtype.
 - [Mochizuki & Otani 1977 — [Glycogen storage disease (III?) of dogs]](Mochizuki-1977-Glycogen-Storage-Disease-Dogs) — Metadata-only Japanese short report (brief note, two pages) on a canine glycogen storage disease, with the type III identification itself flagged with a question mark in the title; no abstract recovered.
+- [Sasse, Dietl, Riede & Kuhls 1977 — The Fructose Induced \"Glycogenosis\". III. Histochemical and Morphometrical Studies (PubMed/WoS record)](Sasse-1977-Fructose-Induced-Glycogenosis-Mouse-Liver-WoS) — Duplicate within the corpus of record title:b75c86591adc (Dietl 1977, ingested as a separate page): the same fructose-overload mouse-liver study, indexed here from PubMed and Web of Science rather than Google Scholar. Not a GSD III record; counted once.
+- [Brown, Waindle & Brown 1978 — The apparent activity in vivo of the lysosomal pathway of glycogen catabolism in cultured human skin fibroblasts from patients with type III glycogen storage disease](Brown-1978-Lysosomal-Glycogen-Catabolism-Fibroblasts) — Cultured skin fibroblasts from type III patients, lacking debranching enzyme, show a slow but real lysosomal (acid alpha-glucosidase mediated) pathway degrading glycogen beyond the outer branch points, at 2-4 nm glucose/h per mg protein (under 1% of the lysosomal enzyme's in-vitro maximum rate), with autophagic vacuole-lysosome fusion proposed as the rate-limiting step.
 
 ## See also
 

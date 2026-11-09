@@ -6,7 +6,7 @@ up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, theme/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "10.1007/BF00445157", "PMID:1057811"]
+sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "10.1007/BF00445157", "PMID:1057811", "10.1203/00006450-197803000-00008", "PMID:273863"]
 updated: 2026-11-09
 ontology_id: HP:0002149
 ontology_label: Hyperuricemia
@@ -63,11 +63,27 @@ glycogenosis with Fanconi syndrome.
 - Evidence: D — a count within a national series; no clinical detail, and
   not specifically attributed to type III.
 
+**C4.** In a type III patient used as a control comparator for a type I
+therapeutic study, [1-14C]glycine incorporation into urinary uric acid was
+0.18% of the injected dose — lower than either of the type I patient's two
+measurements (0.68% and 0.40%) in the same study.
+- Subtype scope: unspecified — the type III control patient's own subtype,
+  regimen and clinical status are not described
+- Supported by: [Benke 1978](Benke-1978-Uric-Acid-Metabolism-GSD-I-Therapy)
+- Contradicted or complicated by: none ingested; the figure is reported as a
+  bare comparator value, not as a studied type III finding
+- Evidence: D — a single, undescribed control patient, in a study whose
+  actual subject is type I. This is the corpus's **first quantitative urate
+  metabolism value attributable to a type III patient**, but it comes with
+  no context to interpret it as representative, high, low, or normal for
+  type III.
+
 ## Evidence by subtype
 
-**IIIa, IIIb, IIIc, IIId:** nothing ingested. Nor is there any evidence for
-GSD III as a whole: the single record on this page is a patient with an
-unclassified glycogenosis.
+**IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C4's single, undescribed
+control value. There is still no designed study of hyperuricemia **in** GSD
+III: C1-C3 concern other or unclassified diseases, and C4's type III patient
+is a comparator in someone else's type I study.
 
 ## Open questions and disputes
 
@@ -82,9 +98,11 @@ unclassified glycogenosis.
 - **No renal function data.** Beyond hematuria and the passage of calculi,
   nothing about the kidney — function, histology, tubular handling — appears in
   the corpus so far.
-- Later records in this batch are titled for uric acid metabolism in type I and
-  for renal tubular acidosis in type III glycogenosis, and belong on this page
-  when ingested. Until then this page should not be read as describing GSD III.
+- **A renal tubular acidosis record remains open.** A later record in this
+  batch is titled for renal tubular acidosis in type III glycogenosis and
+  belongs on this page when ingested. Until then this page should not be read
+  as giving a designed, type-III-specific account of renal or urate
+  involvement — C4's value is a comparator, not a study.
 
 ## Related
 
@@ -92,6 +110,9 @@ unclassified glycogenosis.
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — the
   other metabolic derangement in the same patient
+- [Benke 1978](Benke-1978-Uric-Acid-Metabolism-GSD-I-Therapy) — the single
+  quantitative type III urate value in the corpus, reported only as a
+  comparator for a type I therapeutic study
 - [GSD I](GSD-I) — the type both records point to
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Schaub 1975](Schaub-1975-Incidence-GSD-German-Federal-Republic) — the

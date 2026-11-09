@@ -1,12 +1,12 @@
 ---
 type: concept
 title: "Cultured cell systems"
-description: "Growing patient cells in culture to measure the debranching enzyme: skin fibroblasts and other cultured lines, as diagnostic material and as models."
+description: "Growing patient cells in culture to measure the debranching enzyme or study glycogen catabolism: skin fibroblasts and other cultured lines, as diagnostic material and as models; now including a direct functional in-vitro result on the lysosomal catabolic pathway."
 up: "[[Theme-Models]]"
 tags: [theme/models, theme/diagnosis, subtype/unspecified]
-evidence: D
-lifecycle: seed
-sources: ["10.1016/0006-291x(70)90576-0", "PMID:5270292", "10.1001/archneur.1975.00490510048002", "PMID:809024"]
+evidence: C
+lifecycle: active
+sources: ["10.1016/0006-291x(70)90576-0", "PMID:5270292", "10.1001/archneur.1975.00490510048002", "PMID:809024", "PMID:353046", "WOS:A1978FK40200033"]
 updated: 2026-11-09
 ---
 
@@ -65,6 +65,18 @@ surgical biopsy.
   breakdown, but **not established as a GSD III result** given the internal
   disease-identity contradiction in its own record.
 
+**C3.** Cultured skin fibroblasts from type III patients, which cannot
+degrade glycogen past the branch points by the phosphorylase/debrancher
+route, nonetheless show a slow lysosomal catabolic pathway acting on the
+undegraded core, at 2-4 nm glucose/h per mg cellular protein — under 1% of
+the lysosomal enzyme's maximal in-vitro rate.
+- Subtype scope: unspecified
+- Supported by: [Brown 1978](Brown-1978-Lysosomal-Glycogen-Catabolism-Fibroblasts)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a quantitative, mechanistically specific in-vitro result,
+  the first functional (not merely metadata) finding from cultured type III
+  fibroblasts in the corpus; patient count and subtype are not given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.
@@ -89,6 +101,9 @@ record addresses it.**
 - **What about muscle in culture?** Later records in this batch are titled for
   debrancher deficiency reproduced in muscle culture and for
   amylo-1,6-glucosidase in cultured cells, and belong here when ingested.
+- **Does the lysosomal backup pathway operate in vivo, in liver or muscle?**
+  [Brown 1978](Brown-1978-Lysosomal-Glycogen-Catabolism-Fibroblasts) answers
+  this only for fibroblasts in culture.
 
 ## Related
 
@@ -104,5 +119,12 @@ record addresses it.**
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
   — the other accessible-tissue strand
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
+- [Brown 1978](Brown-1978-Lysosomal-Glycogen-Catabolism-Fibroblasts) — the
+  first functional (not merely metadata) cultured-fibroblast result in the
+  corpus: a slow lysosomal pathway degrading glycogen past the branch
+  points, at under 1% of the lysosomal enzyme's in-vitro maximum rate
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
+- [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the lysosomal enzyme this
+  finding implicates, shared with (but not deficient in) type III
 - [Theme — Models](Theme-Models)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

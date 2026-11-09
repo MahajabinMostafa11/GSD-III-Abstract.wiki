@@ -14,6 +14,7 @@ ingestion_depth: abstract
 study_design: animal-study
 subject: non-human
 subtype_scope: other-disease
+related: "[[Sasse-1977-Fructose-Induced-Glycogenosis-Mouse-Liver-WoS]]"
 ---
 
 # Dietl, Riede, Kuhls & Sasse 1977 — Fructose-induced "glycogenosis" in mouse liver
@@ -93,6 +94,13 @@ endoplasmic reticulum membranes is highlighted as physiologically important.
 
 ## Limitations and caveats
 
+- **This record is duplicated within the corpus.** The same paper is also
+  indexed from PubMed and Web of Science under
+  [record pmid:200216](Sasse-1977-Fructose-Induced-Glycogenosis-Mouse-Liver-WoS),
+  with a DOI, a Web of Science UID, and a Times Cited figure (17) that this
+  Google-Scholar-only record lacks. Both pages are kept per this project's
+  rule; the paper is counted **once** wherever this wiki cites it, and
+  that citation is attributed to this page.
 - **This is not a glycogen storage disease study of any kind.** No inherited
   enzyme deficiency, no debrancher, no patient. The accumulation is a normal
   metabolic (toxic/nutritional) response to fructose overload in otherwise
@@ -114,6 +122,7 @@ endoplasmic reticulum membranes is highlighted as physiologically important.
   numeral was *not* the issue there, but [Landolt 1975](Landolt-1975-Ultrastructure-Sella-Tumors)
   showed a similar incidental/mis-indexed pattern) of the corpus's
   type-III-string-matching error mode.
+- [Sasse 1977 (PubMed/WoS duplicate)](Sasse-1977-Fructose-Induced-Glycogenosis-Mouse-Liver-WoS)
 - [GSD III](GSD-III) · [Theme — Models](Theme-Models)
 
 ## Ontology terms

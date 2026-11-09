@@ -22,7 +22,7 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 
 ### Concepts
 
-- [Cultured cell systems](Cultured-Cell-Systems) — Growing patient cells in culture to measure the debranching enzyme: skin fibroblasts and other cultured lines, as diagnostic material and as models.
+- [Cultured cell systems](Cultured-Cell-Systems) — Growing patient cells in culture to measure the debranching enzyme or study glycogen catabolism: skin fibroblasts and other cultured lines, as diagnostic material and as models; now including a direct functional in-vitro result on the lysosomal catabolic pathway.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase.
 - [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — Attempts in the corpus to identify carriers of the debranching enzyme defect, and the markers proposed for it.
@@ -117,6 +117,7 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 - [Mahler 1976 — Disorders of glycogen metabolism](Mahler-1976-Disorders-Of-Glycogen-Metabolism) — Metadata-only review covering types I through VI, indexed for type III genetics specifically, and for lysosomal ultrastructure, molecular weight and twin studies elsewhere in the review.
 - [Osang & Schaub 1976 — Congenital enzyme deficiency in carbohydrate metabolism: significance for clinical pediatrics and human biochemical genetics](Osang-1976-Congenital-Enzyme-Deficiency-Carbohydrate-Metabolism) — A German review of inborn errors of carbohydrate metabolism, arguing that prominent clinical symptoms and the role of food as a pathological agent allow a presumptive diagnosis before biochemical results are available, so therapy can start early; spans fructose intolerance, galactosemia, several glycogen storage disease types, and pyruvate metabolism disorders.
 - [Paris, Claerbout, Lecieux & Razemon-Pinta 1977 — [Apropos of a case of hepatic glycogenosis 3]](Paris-1977-Case-Hepatic-Glycogenosis-3) — Metadata-only French case report: one adult female patient, diagnosed by erythrocyte and liver glycoside hydrolase (debranching enzyme) assay; no abstract recovered.
+- [Tabolin, Korneeva, Mukhina, Rozenfel'd & Chibisov 1977 — [Diagnosis of hepatic form of glycogen disease]](Tabolin-1977-Diagnosis-Hepatic-Glycogen-Disease) — Metadata-only Russian case report on diagnosis of the hepatic form of glycogen storage disease, in children, by the same Rozenfel'd/Chibisov author pair behind two other ingested Russian-language records in this batch; no abstract recovered.
 
 ## See also
 

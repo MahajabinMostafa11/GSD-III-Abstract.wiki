@@ -240,5 +240,8 @@ subtype.
 - [Strande/Ceh 1976](Strande-1976-Glycogenosis-Type-III-In-The-Dog) — abnormally
   short glycogen branches in an independent species, direct structural
   corroboration of the branch-point mechanism
+- [Brown 1978](Brown-1978-Lysosomal-Glycogen-Catabolism-Fibroblasts) — the
+  undegraded core left by the branch-point block is not permanently inert:
+  a slow lysosomal pathway degrades it further, in cultured fibroblasts
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
