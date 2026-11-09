@@ -279,6 +279,9 @@ forbid. The observation is recorded; the inference is not made.
 - [Miranda 1981](Miranda-1981-Glycogen-Debrancher-Deficiency-Muscle-Culture)
   — debrancher deficiency reproduced directly in cultured muscle, with
   normal phosphorylase activity confirming specificity
+- [Burr 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition)
+  — the corpus's first reported reversal of debrancher deficiency
+  myopathy, via high-protein nutrition
 - [Pellissier 1979](Pellissier-1979-Type-III-Glycogenosis-Multicore-Structures)
   — the most detailed muscle histopathology in a confirmed type III
   patient in the corpus

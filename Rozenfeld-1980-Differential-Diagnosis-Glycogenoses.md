@@ -90,6 +90,9 @@ support differential diagnosis.
 - [Popova 1976](Popova-1976-Liver-Glycogen-Disorder-Glycogenosis-3) —
   same two authors, same general author circle, four years earlier
   ([*related*](Edge-Types#related)).
+- [Rozenfel'd 1981](Rozenfeld-1981-Models-Enzymopathies-Enzyme-Therapy)
+  — the same Rozenfel'd, a broader review of animal enzymopathy models
+  the following year.
 - [Glycogenosis classification](Glycogenosis-Classification) — a further
   broad classificatory review, alongside
   [Schaub 1979](Schaub-1979-Hereditary-Storage-Diseases-Liver) and

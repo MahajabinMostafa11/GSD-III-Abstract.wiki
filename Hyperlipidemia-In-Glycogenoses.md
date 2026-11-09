@@ -212,6 +212,8 @@ mixed-disease patients.
 - [Rosenfeld 1980](Rosenfeld-1980-Serum-Lipoproteins-GSD-17-Patients) — a
   17-patient series from the same research circle, by far the
   best-powered type III lipid finding in the corpus
+- [Chibisov 1982](Chibisov-1982-Hyperlipoproteinemia-Glycogenosis-Treatment)
+  — a likely treatment follow-up to Rosenfeld 1980, metadata-only
 - [Dietary management](Dietary-Management) — cholestyramine as a new
   treatment element
 - [Theme — Other Systems](Theme-Other-Systems)

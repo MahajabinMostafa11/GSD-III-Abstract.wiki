@@ -145,6 +145,8 @@ therefore have some type-discriminating value within the glycogenoses.
   [Popova 1976](Popova-1976-Liver-Glycogen-Disorder-Glycogenosis-3),
   [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD) — the other
   records from this author circle.
+- [Chibisov 1982](Chibisov-1982-Hyperlipoproteinemia-Glycogenosis-Treatment)
+  — a likely treatment follow-up by the same circle, metadata-only.
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
   — glucose, galactose and adrenaline tolerance testing used here for
   disease typing, a further corpus instance of these protocols.

@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/hepatic, intervention/diet, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590"]
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590", "PMID:6813261", "WOS:A1982PG27800001", "10.1002/ana.410110417", "PMID:7049057"]
 updated: 2026-11-09
 ---
 
@@ -108,6 +108,30 @@ alongside clinical improvement.
   dietary) treatment element in a confirmed type III patient, though one
   case, no values, and no causal mechanism established.
 
+**C7.** Total parenteral nutrition, continuous nocturnal intragastric
+infusion, and D-thyroxine were all reported beneficial in a 4-year-old
+with life-threatening respiratory insufficiency from massive
+hepatomegaly, requiring urgent liver-size reduction.
+- Subtype scope: unspecified
+- Supported by: [Böhles 1982](Bohles-1982-TPN-Intragastric-Feeding-D-Thyroxine)
+- Contradicted or complicated by: none ingested; the three interventions'
+  individual contributions are not disaggregated
+- Evidence: C — the corpus's most severe hepatic presentation to date,
+  with a positive combined outcome, though no individual intervention's
+  effect is isolated and no liver-size value is given before or after.
+
+**C8.** High-protein nocturnal intragastric therapy reversed debrancher
+deficiency myopathy: marked improvement in exercise tolerance, muscle
+strength and mass, EMG findings, and growth, in a child with biochemical
+evidence of enhanced gluconeogenesis (low fasting plasma amino acids,
+alanine fall with fasting, glucose rise with protein ingestion).
+- Subtype scope: unspecified
+- Supported by: [Burr 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition)
+- Contradicted or complicated by: none ingested
+- Evidence: C — the corpus's **first reported reversal** (not merely
+  management) of a debrancher deficiency complication, in one patient,
+  with no quantified values for any outcome measure.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
@@ -151,6 +175,10 @@ pooling with type I.
   of the varieties" and neither measures nor varieties named
 - [Porter 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia) — continuous
   night feeding as an alternative or adjuvant to portacaval shunt
+- [Böhles 1982](Bohles-1982-TPN-Intragastric-Feeding-D-Thyroxine) — TPN
+  and nocturnal intragastric infusion for life-threatening hepatomegaly
+- [Burr 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition)
+  — high-protein nocturnal intragastric therapy reversing myopathy
 - [Leont'ev 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III) —
   intravenous glucose plus cholestyramine in a confirmed type III patient
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — the
