@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: active
-sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14237418", "WOS:A19656233900012", "10.2337/diab.14.6.333", "10.1172/JCI105826", "PMID:5240360"]
+sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14237418", "WOS:A19656233900012", "10.2337/diab.14.6.333", "10.1172/JCI105826", "PMID:5240360", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)"]
 updated: 2026-11-09
 ---
 
@@ -202,6 +202,21 @@ demonstrable enzyme defect**.
   result for the specificity of these tests, and alongside C1 it is the second
   such case in the corpus.
 
+**C16.** Venous blood lactate measured **before and after "ischaemic
+exercise"** is a useful screening test for the muscle glycogenoses, and an
+absent rise should prompt muscle biopsy.
+- Subtype scope: unspecified — the source names **no** glycogenosis type; the
+  recommendation is for the class of muscle glycogenoses
+- Supported by: [Salter 1968](Salter-1968-Muscle-Glycogenoses-Survey)
+- Contradicted or complicated by: [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features),
+  in which blood lactate failed to rise after epinephrine in a patient with a
+  **normal** debranching enzyme — so an absent rise does not identify the
+  defect, only that one may be present
+- Evidence: D — a narrative review's recommendation, with **no protocol** (the
+  author's own quotation marks around "ischaemic exercise" are left undefined),
+  no threshold, and no sensitivity or specificity. It is the corpus's first
+  **mechanical** rather than pharmacological provocation.
+
 **C11.** Functional testing was used alongside enzyme assay in the diagnosis of
 limit dextrinosis.
 - Subtype scope: unspecified
@@ -283,6 +298,11 @@ not have a debrancher defect at all.
   an adult type III patient and an adult type I patient — and **not one result
   appears in the abstract**. The corpus keeps showing these tests being used
   and keeps withholding what they showed.
+- **Four provocations, no protocols.** Glucagon, epinephrine/adrenalin,
+  galactose and now **ischaemic exercise** all appear in the corpus as tests,
+  and the only protocol parameters stated anywhere are Hug's two timings. No
+  dose, no cuff pressure, no sampling schedule and no numerical threshold
+  appears for any of them.
 - **Adrenalin joins glucagon and epinephrine as a challenge agent** in
   [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect).
   The corpus uses "adrenalin" and "epinephrine" for what is presumably the same

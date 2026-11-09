@@ -157,12 +157,13 @@ the expression varies by tissue is not apparent.
   Whether the patient was premature, or had agammaglobulinemia, cannot be read
   from the abstract; the headings are recorded as indexing and nothing is
   concluded.
-- **Probable duplication within the corpus**, tagged
-  `status/possible-duplicate`: a separate corpus record, `title:ff1de22e4f59`,
-  carries the title "Studies in glycogen storage disease: III. Limit
-  dextrinosis: a genetic study" with the same year. It is a later record in
-  this batch and has not yet been ingested; when it is, both records keep their
-  own page and neither is merged, and the two are linked.
+- **Duplicated within the corpus**, tagged `status/possible-duplicate`. The
+  same paper is entered a second time as `title:ff1de22e4f59`; see
+  [Williams & Field 1968 (Scholar record)](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record).
+  Both records keep their own page and neither is merged. **The family of
+  fifteen is counted once.** That record supplies the authors' full forenames,
+  Christine Williams and James B Field, and a cleaner abstract text; this one
+  carries the DOI, PubMed ID, Web of Science ID, citation count and MeSH terms.
 - The Authors column is corrupted (see Citation).
 
 ## Connections

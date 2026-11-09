@@ -130,12 +130,17 @@ agreed. This contrasts with other reports.
   amylo-1,6-glucosidase activity specifically, which is what other records
   assay. The abstract does not clarify.
 - **No individual values and no control count.**
-- **Probable duplication within the corpus**, tagged
-  `status/possible-duplicate`: a separate corpus record, `pmid:5243393`,
-  carries the title "The activity of the debranching-enzyme system in
-  leucocytes. A genetic study of…" with the same year. It is a later record in
-  this batch and has not yet been ingested; when it is, both records keep their
-  own page and neither is merged, and the two are linked.
+- **Duplicated within the corpus**, tagged `status/possible-duplicate`. The
+  same paper is entered a second time as `pmid:5243393`; see
+  [Huijing 1968 (PubMed record)](Huijing-1968-Debranching-Enzyme-Leucocytes-PubMed-Record).
+  Both records keep their own page and neither is merged. **The 31 relatives
+  are counted once.** That record supplies what this one lacks: the DOI
+  (10.1159/000152128), the PubMed ID, the **volume and issue (18(2))**, and
+  MeSH terms establishing that the relatives were **adults** of both sexes and
+  that **Heterozygote** and **Pedigree** were indexed. Its
+  `Glucosyltransferases/*metabolism` heading also hints that the **transferase**
+  activity was among what was measured, which bears on whether this study
+  assayed the same thing as its opponents.
 - No GSD III subtype is distinguished.
 
 ## Connections

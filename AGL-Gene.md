@@ -5,7 +5,7 @@ description: "The gene encoding the glycogen debranching enzyme; biallelic loss-
 up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, status/needs-ontology]
 lifecycle: seed
-sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)"]
+sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1159/000152128", "PMID:5243393"]
 updated: 2026-11-09
 ---
 

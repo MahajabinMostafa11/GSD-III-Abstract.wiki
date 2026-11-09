@@ -6,7 +6,7 @@ up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, theme/diagnosis, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: contested
-sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "PMID:5317551", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "WOS:A1968A557100007", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)"]
+sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "PMID:5317551", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "WOS:A1968A557100007", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)", "10.1159/000152128", "PMID:5243393", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)"]
 updated: 2026-11-09
 ---
 
@@ -39,7 +39,14 @@ reason, and the dispute is set out under Open questions rather than resolved.
 |---|---|---|---|
 | Carriers **are** detectable in leucocytes | [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes) | families, **number not stated** | mean carrier activity ~**50% of normal**; leucocytes beat erythrocytes, U-C14-glucose beats limit dextrin |
 | Carriers are detectable, **but the tissue result can mislead** | [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study) | **15 people**, three generations | carriers found in both grandfathers and both parents — **and the affected patient's leucocyte value fell in the carrier range** |
-| Carriers are **not** detectable | [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study) | **31 relatives** | **all** within the normal range, **0.12–0.80 mU/mg protein**, by two methods that agreed |
+| Carriers are **not** detectable | [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study) | **31 adult relatives** | **all** within the normal range, **0.12–0.80 mU/mg protein**, by two methods that agreed |
+
+Each of the two 1968 papers appears **twice** in the corpus, under separate
+records; the samples are counted once. The duplicates are
+[Williams & Field (Scholar record)](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record)
+and
+[Huijing (PubMed record)](Huijing-1968-Debranching-Enzyme-Leucocytes-PubMed-Record),
+the latter establishing that the 31 relatives were **adults** of both sexes.
 
 The page is graded **C**. There is real quantitative work on both sides and no
 basis in the corpus for preferring one.
@@ -209,7 +216,15 @@ recessive pattern.
 - **"Overall activity of the system" versus amylo-1,6-glucosidase
   specifically.** Huijing measures the former; other records assay the latter.
   Whether these are the same measurement is not addressed by any record, and it
-  is a candidate explanation for the disagreement.
+  is a candidate explanation for the disagreement. The duplicate PubMed record
+  of that paper is indexed `Glucosyltransferases/*metabolism` as well as
+  `Glycoside Hydrolases/*metabolism`, which is consistent with the
+  **transferase** activity being included — but that is an inference from an
+  indexing term, not a stated method.
+- **Were Huijing's relatives obligate carriers?** The duplicate record
+  establishes they were **adults** of both sexes and that pedigrees were
+  constructed, but **not their degrees of relationship**. This remains the
+  negative result's weakest point.
 - **What is a normal erythrocyte glycogen level?** No ingested record states
   one, so "twice normal" has no anchor in this wiki yet.
 - Whether the elevation in C1 tracks the debranching enzyme defect, the

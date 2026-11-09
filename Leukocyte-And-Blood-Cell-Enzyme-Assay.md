@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/genetics, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: active
-sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1172/JCI105826", "PMID:5240360"]
+sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1172/JCI105826", "PMID:5240360", "10.1159/000152128", "PMID:5243393", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)"]
 updated: 2026-11-09
 ---
 
@@ -210,8 +210,10 @@ and one finds an affected patient reading in the carrier range.
   thought to be characteristic of heterozygotes"** while his liver and muscle
   enzyme was markedly reduced, with the parents showing reduced leucocyte but
   normal muscle activity. That record is the most direct challenge to reading a
-  leucocyte value as a tissue-wide result. The three positions are set out side
-  by side with their samples on
+  leucocyte value as a tissue-wide result — also entered in the corpus as
+  [Williams & Field 1968 (Scholar record)](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record),
+  the same paper, counted once. The three positions are set out side by side
+  with their samples on
   [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - Evidence: C — the dispute is real and unresolved in the corpus. **For
   diagnosing affected patients the assay's record is better**: it settled two

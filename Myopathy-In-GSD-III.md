@@ -6,7 +6,7 @@ up: "[[Theme-Muscle-And-Neuromuscular]]"
 tags: [theme/muscle, system/muscle, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1016/s0022-3476(68)80328-2", "PMID:5236010"]
+sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1016/s0022-3476(68)80328-2", "PMID:5236010", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)"]
 updated: 2026-11-09
 ontology_id: HP:0003198
 ontology_label: Myopathy
@@ -164,6 +164,18 @@ experimentally increased.
   with **no methods at all**: how muscle involvement was looked for is not
   stated, so subclinical myopathy may simply not have been sought. Patients
   probably overlap the same group's earlier series.
+
+**C10.** Muscle glycogenoses should be suspected when **exertional** muscular
+pain, stiffness or weakness has no vascular, neurological or other recognised
+cause.
+- Subtype scope: unspecified — the source names no glycogenosis type
+- Supported by: [Salter 1968](Salter-1968-Muscle-Glycogenoses-Survey)
+- Contradicted or complicated by: C9, in which thirty type III patients showed
+  no muscular involvement at all — so this symptom triad, whatever its value
+  for the class, may rarely arise in type III
+- Evidence: D — a 1968 narrative review's recommendation, with no series,
+  numbers or type specificity, and reported on that page as the author's
+  recommendation rather than as advice
 
 ## Evidence by subtype
 
