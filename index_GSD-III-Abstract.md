@@ -26,6 +26,7 @@ pages are listed more than once.
 ### Concepts
 
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — Attempts in the corpus to identify carriers of the debranching enzyme defect, and the markers proposed for it.
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — Measuring debranching enzyme and related activities in leukocytes and erythrocytes instead of liver or muscle biopsy, as a route to diagnosis and carrier detection.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — The 1961 dispute over whether limit dextrinosis (type III) should be divided into subgroups, and on what enzymatic grounds.
 
 ### Entities
@@ -37,6 +38,7 @@ pages are listed more than once.
 
 - [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
+- [Field, Williams & Kendig 1963 — Leukocyte debranching enzyme in glycogen storage disease](Field-1963-Leukocyte-Debranching-Enzyme) — Leukocyte debranching enzyme measured in a 3-year-old girl with type III glycogenosis and her family against NIH control subjects aged 3 to 45; the record is truncated before any result.
 
 ## Enzyme and mechanisms
 
@@ -58,10 +60,16 @@ pages are listed more than once.
 - [Hug 1962 — Glucagon tolerance test in glycogen storage disease](Hug-1962-Glucagon-Tolerance-Test) — A two-stage fed-and-fasted glucagon tolerance protocol that separates Cori's disease from von Gierke's disease, with the fasting requirement set at not less than 14 hours.
 - [Illingworth & Brown 1962 — Action of amylo-1,6-glucosidase on low molecular weight substrates, and assay of the enzyme](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates) — Low-molecular-weight substrates that separate amylo-1,6-glucosidase from phosphorylase a by their cleavage products, applied as an enzyme assay across 18 cases of limit dextrinosis.
 - [Perkoff, Parker & Hahn 1962 — Effects of glucagon in three forms of glycogen storage disease](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — Glucagon responses tracked to the underlying enzyme defect across limit dextrinosis, glucose-6-phosphatase deficiency and the combined defect; glucagon treatment of four patients failed to give lasting benefit.
+- [Hers 1963 — α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease)](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe) — Metadata-only: the abstract stored against this record belongs to a different paper, about brain catecholamines, so only the title and bibliographic fields are usable.
+- [Huijing, Van Creveld & Losekoot 1963 — Leukocyte α-glucosidase in the diagnosis of Pompe's disease](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) — Extremely low leukocyte α-glucosidase in one patient with generalized glycogen storage disease, proposed as a diagnostic measurement; a truncated passage extends the leukocyte approach to phosphorylase and debranching enzyme deficiency.
 
 ## Hepatic manifestations
 
 - **[Theme — Hepatic Manifestations](Theme-Hepatic)** — theme hub. Hub for hypoglycemia, hepatomegaly, liver fibrosis and cirrhosis, hepatic tumours, and liver-directed treatment in GSD III.
+
+### Concepts
+
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) — What the corpus reports about the liver in GSD III: hepatomegaly, hypoglycemia, liver histology and the hepatic presentation of the disease.
 
 ### Entities
 
@@ -72,6 +80,7 @@ pages are listed more than once.
 ### Source summaries
 
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
+- [Hug, Krill, Perrin & Guest 1963 — Cori's disease: report of a case](Hug-1963-Coris-Disease-Case-Report) — A 3-year-old girl presenting with hepatomegaly, diagnosed as amylo-1,6-glucosidase deficiency by repeated glucagon tolerance tests, a galactose tolerance test, histology and biochemical tissue analysis.
 
 ## Cardiac manifestations
 
@@ -119,6 +128,7 @@ pages are listed more than once.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — The enzyme whose deficiency defines GSD III, named in the early corpus by one of its activities, amylo-1,6-glucosidase.
 - [Glycogenosis classification](Glycogenosis-Classification) — How the corpus separates the glycogen storage diseases from one another by enzyme defect, and where GSD III sits in that scheme.
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — Attempts in the corpus to identify carriers of the debranching enzyme defect, and the markers proposed for it.
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — Measuring debranching enzyme and related activities in leukocytes and erythrocytes instead of liver or muscle biopsy, as a route to diagnosis and carrier detection.
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) — Functional tests — glucagon, epinephrine and related challenges — used in the corpus to probe glycogenolysis and to distinguish the glycogen storage diseases.
 
 ### Entities
@@ -140,6 +150,10 @@ pages are listed more than once.
 - [Illingworth & Brown 1962 — Action of amylo-1,6-glucosidase on low molecular weight substrates, and assay of the enzyme](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates) — Low-molecular-weight substrates that separate amylo-1,6-glucosidase from phosphorylase a by their cleavage products, applied as an enzyme assay across 18 cases of limit dextrinosis.
 - [Perkoff, Parker & Hahn 1962 — Effects of glucagon in three forms of glycogen storage disease](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — Glucagon responses tracked to the underlying enzyme defect across limit dextrinosis, glucose-6-phosphatase deficiency and the combined defect; glucagon treatment of four patients failed to give lasting benefit.
 - [Chan 1963 — Cardiac glycogenosis](Chan-1963-Cardiac-Glycogenosis) — A single truncated sentence stating that cardiomegaly from myocardial glycogen deposition in generalised glycogenosis poses diagnostic problems resolvable only at autopsy.
+- [Field, Williams & Kendig 1963 — Leukocyte debranching enzyme in glycogen storage disease](Field-1963-Leukocyte-Debranching-Enzyme) — Leukocyte debranching enzyme measured in a 3-year-old girl with type III glycogenosis and her family against NIH control subjects aged 3 to 45; the record is truncated before any result.
+- [Hers 1963 — α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease)](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe) — Metadata-only: the abstract stored against this record belongs to a different paper, about brain catecholamines, so only the title and bibliographic fields are usable.
+- [Hug, Krill, Perrin & Guest 1963 — Cori's disease: report of a case](Hug-1963-Coris-Disease-Case-Report) — A 3-year-old girl presenting with hepatomegaly, diagnosed as amylo-1,6-glucosidase deficiency by repeated glucagon tolerance tests, a galactose tolerance test, histology and biochemical tissue analysis.
+- [Huijing, Van Creveld & Losekoot 1963 — Leukocyte α-glucosidase in the diagnosis of Pompe's disease](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) — Extremely low leukocyte α-glucosidase in one patient with generalized glycogen storage disease, proposed as a diagnostic measurement; a truncated passage extends the leukocyte approach to phosphorylase and debranching enzyme deficiency.
 
 ## Treatment and management
 
@@ -175,17 +189,17 @@ None — every content page carries at least one theme group.
 ## Flagged pages
 
 - `status/contested` (1): [Subdivision-Of-Limit-Dextrinosis](Subdivision-Of-Limit-Dextrinosis)
-- `status/metadata-only` (2): [Manners-1961-Case-Of-Limit-Dextrinosis](Manners-1961-Case-Of-Limit-Dextrinosis), [Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis)
+- `status/metadata-only` (3): [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Manners-1961-Case-Of-Limit-Dextrinosis](Manners-1961-Case-Of-Limit-Dextrinosis), [Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis)
 - `status/needs-ontology` (1): [AGL-Gene](AGL-Gene)
-- `status/needs-review` (3): [Andersen-1962-Muscle-Glycogenosis-Unusual-Features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features), [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
+- `status/needs-review` (4): [Andersen-1962-Muscle-Glycogenosis-Unusual-Features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features), [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
 - `status/possible-duplicate` (1): [Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
 - `status/refuted` (2): [Glucagon-As-Treatment](Glucagon-As-Treatment), [Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)
-- `status/truncated-abstract` (3): [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates)
+- `status/truncated-abstract` (6): [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Field-1963-Leukocyte-Debranching-Enzyme](Field-1963-Leukocyte-Debranching-Enzyme), [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Hug-1963-Coris-Disease-Case-Report](Hug-1963-Coris-Disease-Case-Report), [Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis), [Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates)
 
 ## Counts
 
-- source-summary pages: **12** (one per ingested corpus record)
-- concept pages: 7
+- source-summary pages: **16** (one per ingested corpus record)
+- concept pages: 9
 - treatment pages: 2
 - entity pages: 7
 - theme hubs: 10

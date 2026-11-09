@@ -50,6 +50,14 @@ claims live on the pages of the papers that made them.
 - [Chan 1963](Chan-1963-Cardiac-Glycogenosis) — "generalised glycogenosis" with
   cardiomegaly from myocardial glycogen; the likely subject of that record,
   though it is assigned to type III by the corpus.
+- [Hers 1963](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe) — titles the
+  disease "generalized glycogen-storage disease (Pompe's disease)" and assigns
+  it to α-glucosidase deficiency. The record is metadata-only: the abstract
+  stored against it belongs to a different paper.
+- [Huijing 1963](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) —
+  extremely low **leukocyte** α-glucosidase in one patient, proposed as a
+  diagnostic test, with the approach extended in a truncated passage to
+  debranching enzyme deficiency.
 
 ## See also
 
@@ -57,5 +65,6 @@ claims live on the pages of the papers that made them.
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
 - [Endocardial fibroelastosis](Endocardial-Fibroelastosis)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
   [Theme — Cardiac Manifestations](Theme-Cardiac)

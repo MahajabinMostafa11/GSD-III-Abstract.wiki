@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)"]
 updated: 2026-11-09
 ---
 
@@ -26,9 +26,21 @@ corpus states them, with the hedges the sources used.
 
 It matters for this wiki because the early literature's names and numbers do
 not map cleanly onto the modern ones. "Generalized glycogenosis" and "the
-cardiac type" in 1959–1961 usage mean the disease now called
-[GSD II](GSD-II-Pompe-Disease); "limit dextrinosis" and "Cori's disease" mean
-GSD III. Every source-summary page records its own paper's wording.
+cardiac type" in 1959–1963 usage mean the disease now called
+[GSD II](GSD-II-Pompe-Disease); "limit dextrinosis", "Cori's disease" and
+"Cori's type 3" mean GSD III. Every source-summary page records its own paper's
+wording.
+
+Two 1963 records settle the first of those equations from within the corpus
+rather than by assumption:
+[Hers 1963](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), whose title reads
+"α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's
+disease)", and
+[Huijing 1963](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis), titled
+"Diagnosis of generalized glycogen storage disease (Pompe's disease)". Earlier
+records that say only "generalized glycogenosis" can now be read against that
+usage — though reading is not the same as evidence, and those records are still
+tagged for review rather than reassigned.
 
 ## Claims
 
@@ -195,6 +207,8 @@ subtype distinction and treat type III as one group.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease) ·
   [GSD V (McArdle disease)](GSD-V-McArdle-Disease) · [GSD VI](GSD-VI)

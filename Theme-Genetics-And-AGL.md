@@ -23,6 +23,7 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 ### Concepts
 
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — Attempts in the corpus to identify carriers of the debranching enzyme defect, and the markers proposed for it.
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — Measuring debranching enzyme and related activities in leukocytes and erythrocytes instead of liver or muscle biopsy, as a route to diagnosis and carrier detection.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — The 1961 dispute over whether limit dextrinosis (type III) should be divided into subgroups, and on what enzymatic grounds.
 
 ### Entities
@@ -34,6 +35,7 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 
 - [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
+- [Field, Williams & Kendig 1963 — Leukocyte debranching enzyme in glycogen storage disease](Field-1963-Leukocyte-Debranching-Enzyme) — Leukocyte debranching enzyme measured in a 3-year-old girl with type III glycogenosis and her family against NIH control subjects aged 3 to 45; the record is truncated before any result.
 
 ## See also
 

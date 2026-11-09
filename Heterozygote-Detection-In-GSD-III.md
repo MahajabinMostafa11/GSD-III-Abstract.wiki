@@ -6,7 +6,7 @@ up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, theme/diagnosis, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)"]
+sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)"]
 updated: 2026-11-09
 ---
 
@@ -52,6 +52,18 @@ blood a candidate tissue for both diagnosis and carrier testing.
 - Evidence: D — "presumably" is the source's word; the abstract does not
   report the measurement in both children
 
+**C3.** A family study of a type III patient, with blood-based measurements,
+was carried out against defined control subjects.
+- Subtype scope: unspecified
+- Supported by: [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme) — a
+  3-year-old girl with type III glycogenosis studied "and her family", with
+  leukocyte debranching enzyme and red blood cell glycogen measured, against
+  NIH control subjects aged 3 to 45
+- Contradicted or complicated by: none ingested
+- Evidence: D — **the record is truncated before any result**, so this claim
+  records the design and not a finding. The relatives studied and their
+  relationships are not stated.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.
@@ -65,12 +77,21 @@ blood a candidate tissue for both diagnosis and carrier testing.
 - Whether erythrocyte or leukocyte measurement proves more useful. Several
   later records in this batch are titled for leukocyte debranching enzyme and
   for heterozygote assays, and belong on this page when ingested.
+- **Both family studies in the corpus are unfinished business.**
+  [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) reports a
+  twofold elevation it calls only "suggestive", and
+  [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme) is cut off before its
+  results. The corpus as ingested contains **no completed carrier test**.
+- The control subjects in the one case-control design were themselves hospital
+  patients, one with unexplained hepatomegaly; see
+  [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay).
 
 ## Related
 
 - [GSD III](GSD-III)
 - [AGL gene](AGL-Gene)
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)

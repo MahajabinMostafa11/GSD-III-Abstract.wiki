@@ -20,6 +20,10 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 
 ## Pages
 
+### Concepts
+
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) — What the corpus reports about the liver in GSD III: hepatomegaly, hypoglycemia, liver histology and the hepatic presentation of the disease.
+
 ### Entities
 
 - [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
@@ -29,6 +33,7 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 ### Source summaries
 
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
+- [Hug, Krill, Perrin & Guest 1963 — Cori's disease: report of a case](Hug-1963-Coris-Disease-Case-Report) — A 3-year-old girl presenting with hepatomegaly, diagnosed as amylo-1,6-glucosidase deficiency by repeated glucagon tolerance tests, a galactose tolerance test, histology and biochemical tissue analysis.
 
 ## See also
 

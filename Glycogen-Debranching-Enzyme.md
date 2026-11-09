@@ -39,7 +39,9 @@ MEDLINE uses for the enzyme.
 
 **Tissues it has been measured in, per the corpus so far:** liver, skeletal
 muscle, erythrocyte and leukocyte blood fractions. Which record reports which
-tissue is given in the claims below and on each source page.
+tissue is given in the claims below and on each source page. The move toward
+blood fractions has its own page:
+[Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay).
 
 ## Claims
 
@@ -158,6 +160,8 @@ here may be read as subtype-specific.
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

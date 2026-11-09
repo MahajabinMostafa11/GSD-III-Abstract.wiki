@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387"]
+sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513"]
 updated: 2026-11-09
 ---
 
@@ -125,7 +125,27 @@ patients carrying **both** the type I and type III defects.
 - Contradicted or complicated by: none ingested
 - Evidence: C — the paper's organizing claim; group sizes unstated
 
-**C9.** Functional testing was used alongside enzyme assay in the diagnosis of
+**C9.** Glucagon tolerance testing was used in clinical practice, repeated,
+as one of several converging methods for a definite diagnosis.
+- Subtype scope: unspecified
+- Supported by: [Hug 1963](Hug-1963-Coris-Disease-Case-Report) — "repeated
+  glucagon tolerance tests" named as one of four methods by which the diagnosis
+  of amylo-1,6-glucosidase deficiency was made definite in a 3-year-old girl
+- Contradicted or complicated by: none ingested
+- Evidence: D — a single case, with no dose, schedule, repetition count or
+  result reported
+
+**C10.** A **galactose** tolerance test was also used in the diagnostic workup
+of type III.
+- Subtype scope: unspecified
+- Supported by: [Hug 1963](Hug-1963-Coris-Disease-Case-Report) — named once,
+  among the four methods
+- Contradicted or complicated by: none ingested
+- Evidence: D — **named and never explained.** No dose, no measured response,
+  no interpretation and no rationale appears anywhere in the ingested corpus.
+  This claim records only that the test was used.
+
+**C11.** Functional testing was used alongside enzyme assay in the diagnosis of
 limit dextrinosis.
 - Subtype scope: unspecified
 - Supported by: [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis)
@@ -161,6 +181,9 @@ not have a debrancher defect at all.
   fasted — and those are the only protocol numbers the corpus supplies.
 - **No numerical thresholds, and no sensitivity or specificity**, from any
   record. "Normal rise" is nowhere defined.
+- **The galactose tolerance test is a loose end.** It appears once, in
+  [Hug 1963](Hug-1963-Coris-Disease-Case-Report), with no dose, response or
+  rationale, and nowhere else in the ingested corpus.
 - Hug names one failure mode of his own test: **moderate**
   glucose-6-phosphatase deficiency gives equivocal results.
 - C1 and C2 both come from non-debrancher patients, so for the
@@ -178,6 +201,8 @@ not have a debrancher defect at all.
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin)
 - [Glucagon as treatment](Glucagon-As-Treatment) — the same agent, tried as therapy, and failing
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — the enzymatic alternative
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III) — why the fast must be long
 - [GSD I](GSD-I) · [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

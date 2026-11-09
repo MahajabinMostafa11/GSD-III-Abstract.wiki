@@ -1,0 +1,120 @@
+---
+type: concept
+title: "Hepatic involvement in GSD III"
+description: "What the corpus reports about the liver in GSD III: hepatomegaly, hypoglycemia, liver histology and the hepatic presentation of the disease."
+up: "[[Theme-Hepatic]]"
+tags: [theme/hepatic, system/hepatic, subtype/unspecified]
+evidence: D
+lifecycle: seed
+sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)"]
+updated: 2026-11-09
+ontology_id: HP:0002240
+ontology_label: Hepatomegaly
+---
+
+# Hepatic involvement in GSD III
+
+The liver in [GSD III](GSD-III): how the disease presents, what the organ
+looks like, and what it fails to do.
+
+## Overview
+
+The corpus's hepatic material begins where the patients did — with an enlarged
+liver in a small child. The earliest ingested record in which hepatomegaly is
+the presenting feature of a confirmed amylo-1,6-glucosidase deficiency is
+[Hug 1963](Hug-1963-Coris-Disease-Case-Report), and in the same year
+hepatomegaly is used as the **screening criterion** for excluding liver disease
+in control subjects ([Field 1963](Field-1963-Leukocyte-Debranching-Enzyme)) —
+so by 1963 an enlarged liver was taken as the visible sign of this disease
+class.
+
+What the corpus does **not** yet contain is any quantitative hepatic data: no
+liver size measurement, no glycogen content, no transaminase value, no
+histological description, and nothing at all on the long-term hepatic course.
+The page is a seed, graded **D**.
+
+## Claims
+
+**C1.** Hepatomegaly can be the presenting feature of amylo-1,6-glucosidase
+deficiency.
+- Subtype scope: unspecified
+- Supported by: [Hug 1963](Hug-1963-Coris-Disease-Case-Report) — a 3-year-old
+  girl who presented with hepatomegaly and was "subsequently shown to suffer
+  from glycogen-storage disease", classified as amylo-1,6-glucosidase
+  deficiency
+- Contradicted or complicated by: none ingested
+- Evidence: D — a single case, in a record truncated before any value or
+  description
+
+**C2.** The debranching enzyme deficiency of type III is present in the liver.
+- Subtype scope: unspecified
+- Supported by: [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
+  — deficiency of debranching enzyme in liver and muscle in one sibling;
+  [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) —
+  type III assigned to debranching enzyme deficiency on tissue assay;
+  [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme) — describes type III in
+  its introduction as resulting from a lack of **hepatic** debranching enzyme
+- Contradicted or complicated by: none ingested, though the records disagree on
+  whether the deficiency is specifically hepatic: Eberlein reports it in muscle
+  as well. The difference is one of framing in these records rather than a
+  measured contradiction.
+- Evidence: C — several independent records, none stating an assay method,
+  value or reference range
+
+**C3.** Liver histology and biochemical analysis of liver tissue contribute to
+the diagnosis.
+- Subtype scope: unspecified
+- Supported by: [Hug 1963](Hug-1963-Coris-Disease-Case-Report) — "microscopical
+  tissue examination and biochemical tissue analysis" named as two of the four
+  methods that made the diagnosis definite
+- Contradicted or complicated by: none ingested
+- Evidence: D — the methods are named; **no histological finding and no
+  biochemical value is reported anywhere in the record**
+
+**C4.** Fasting hypoglycemia, or a failure of blood glucose to rise on demand,
+is the functional hepatic defect in type III.
+- Subtype scope: unspecified
+- Supported by: [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) — blood sugar
+  fails to rise after glucagon once the fast exceeds roughly 14 hours;
+  [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — glucagon
+  induced no hyperglycemia in limit dextrinosis
+- Contradicted or complicated by: [Hug 1962](Hug-1962-Glucagon-Tolerance-Test)
+  itself — in the **fed** state the same patients do raise their blood sugar
+  normally, so the defect is conditional on fasting, not absolute
+- Evidence: C — inferred from provocation testing rather than from measured
+  spontaneous hypoglycemia; **no ingested record yet reports a spontaneous
+  fasting glucose value in a GSD III patient**
+
+## Evidence by subtype
+
+**IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
+exactly a liver-versus-liver-and-muscle distinction, and no ingested record
+makes it. [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
+reports deficiency in both liver and muscle in one patient, which is a
+tissue-distribution observation and **not** a subtype label; the label is not
+applied.
+
+## Open questions and disputes
+
+- **Is the deficiency hepatic, or general?** Records of the same period frame
+  it differently (C2). This is the unresolved question that the subtype
+  distinction later answers, and the corpus as ingested does not answer it.
+- **No quantitative hepatic data exists in the corpus yet** — no liver size,
+  glycogen content, transaminase, bilirubin or histology. Every hepatic claim
+  above is qualitative.
+- **Nothing on the long-term hepatic course.** Fibrosis, cirrhosis, adenoma and
+  carcinoma are entirely absent from the ingested records so far; the earliest
+  patients here are 3 years old.
+- Whether hypoglycemia occurs spontaneously, and how severe it is, as opposed
+  to being demonstrable on provocation (C4).
+
+## Related
+
+- [GSD III](GSD-III)
+- [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+  — the attempt to avoid liver biopsy
+- [Glycogenosis classification](Glycogenosis-Classification)
+- [GSD I](GSD-I) — the other hepatic glycogenosis, and the main differential
+- [Theme — Hepatic Manifestations](Theme-Hepatic)

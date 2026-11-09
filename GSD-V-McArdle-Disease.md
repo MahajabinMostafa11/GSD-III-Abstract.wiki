@@ -37,6 +37,10 @@ claims live on the pages of the papers that made them.
 - [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) — a
   severe infantile-onset form of McArdle's disease could not be excluded in a
   case of muscle glycogenosis, because phosphorylase was not assayed.
+- [Huijing 1963](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) — a
+  truncated passage names "disease due to phosphorylase deficiency" as one
+  target of leukocyte enzyme testing. The record does not say whether muscle or
+  liver phosphorylase is meant, so this is a candidate link only.
 
 ## See also
 
