@@ -189,6 +189,24 @@ type III patients.
   though no echocardiographic or ECG values, grading, or symptom
   correlation are given in the abstract.
 
+**C13.** In 20 enzymatically confirmed type III patients, 17 (85%)
+showed subclinical ventricular hypertrophy on ECG and 13 of 16 tested
+(81%) had abnormal echocardiographic features, while only 2 (10%) had
+cardiomegaly on chest X-ray — showing plain radiography substantially
+underestimates cardiac involvement detectable by ECG and
+echocardiography.
+- Subtype scope: unspecified — twenty patients, not individuated by
+  subtype
+- Supported by: [Moses, Wanderman, Myroz & Frydman 1989](Moses-1989-Cardiac-Involvement-Type-III)
+  — by two of the same senior investigators as C12's series, from the
+  same institution; possible patient overlap with C12's sixteen-patient
+  series is not addressed in either record
+- Contradicted or complicated by: none ingested; substantially extends
+  and quantifies C12
+- Evidence: B — the corpus's largest dedicated cardiac series for type
+  III, with a clear modality comparison (ECG/echo versus X-ray), though
+  no numeric ECG or echo values or grading criteria are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
