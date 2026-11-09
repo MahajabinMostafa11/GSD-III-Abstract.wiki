@@ -158,7 +158,12 @@ experimentally increased.
   [Özand 1967](Ozand-1967-Combined-Glycogenosis-Myopathy) — a patient with a
   frank myopathy, restricted exercise tolerance and muscle
   amylo-1,6-glucosidase deficiency; and by C3, the enzyme deficiency measured
-  in muscle in several patients
+  in muscle in several patients. **Substantially complicated by C22**: a
+  1986 sixteen-patient series by the same senior author (Moses), using
+  systematic CPK, EMG and biopsy evaluation, finds muscle involvement in
+  13 of 16 patients and an abnormal biopsy in all 12 tested — suggesting
+  this letter's negative finding reflects its own lack of stated methods
+  rather than the disease's actual muscle involvement.
 - Evidence: C — **by far the largest type III series in the corpus**, and a
   complete negative across it. Held at C and no higher because it is a letter
   with **no methods at all**: how muscle involvement was looked for is not
@@ -326,21 +331,44 @@ fibroblasts, endothelial cells, and pericytes.
 - Evidence: D — one patient, descriptive electron microscopy with no
   quantification.
 
+**C22.** In a systematic sixteen-patient evaluation, myopathy in type III
+is **widespread** (muscle impairment in 13/16, CPK elevated in all 16, EMG
+abnormal in all 9 tested, biopsy enzyme/glycogen-confirmed in all 12
+tested) and **heterogeneous** in severity, while peripheral nerve
+involvement is **rare** (one patient of sixteen). Cardiomyopathy was found
+in 15 of the 16 patients.
+- Subtype scope: mixed-pooled — sixteen patients, not individuated by
+  subtype
+- Supported by: [Moses et al. 1986](Moses-1986-Neuromuscular-Involvement-GSD-III)
+- Contradicted or complicated by: this directly complicates C9
+  ([Moses 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel)'s thirty-patient
+  letter, by the same senior author, reporting **no** muscular
+  involvement, with no methods stated for how it was sought). It also sits
+  alongside C6/C7 (one patient with a frank myopathy) and C3 (enzyme
+  deficiency measured in muscle), of which it is a much larger-scale
+  confirmation.
+- Evidence: B — **by far the most systematic and largest muscle-evaluation
+  series in the corpus**, with multiple converging modalities
+  (CPK, EMG, biopsy, cardiac imaging), though not every patient underwent
+  every test and no numeric CPK values are given.
+
 ## Evidence by subtype
 
-**IIIa, IIIb, IIIc, IIId:** nothing ingested — **and this is now the sharpest
-gap in the wiki.** The IIIa/IIIb distinction is precisely the
-muscle-involvement distinction, and by 1968 the corpus holds both halves of it
-without anyone drawing the line:
-
-- **thirty patients with no muscular involvement** (C9), and
-- **one patient with a myopathy and muscle enzyme deficiency** (C6, C7), plus
-  enzyme deficiency measured in muscle in others (C3).
-
-In modern terms that is a liver-only group and a liver-and-muscle group. **No
-ingested record uses a subtype label for either**, and this wiki does not
-supply one: doing so would be exactly the generalization the project's rules
-forbid. The observation is recorded; the inference is not made.
+**IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted
+in earlier batches has narrowed substantially.** By 1968 the corpus held
+two seemingly opposed data points without anyone drawing a line between
+them: **thirty patients with no muscular involvement** (C9, a one-page
+letter with no stated methods) against **one patient with a myopathy and
+muscle enzyme deficiency** (C6, C7). C22's 1986 sixteen-patient series,
+using systematic CPK, EMG, biopsy and cardiac evaluation, finds muscle
+involvement in the large majority of patients tested — **suggesting the
+1968 "no involvement" finding reflects what a one-page letter with no
+stated methods could detect, not what careful evaluation finds.** Still,
+**no ingested record uses a subtype label**, and this wiki does not supply
+one: whether the residual heterogeneity C22 itself reports (minimal to
+severe) tracks a IIIa/IIIb-style split, or some other variable (age,
+duration of disease, which tissues were biopsied), is not stated and not
+inferred here.
 
 ## Open questions and disputes
 

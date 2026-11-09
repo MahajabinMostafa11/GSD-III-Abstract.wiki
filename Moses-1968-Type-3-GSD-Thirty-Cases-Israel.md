@@ -147,7 +147,7 @@ muscular involvement.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
 
-- Later papers in this wiki: [Waaler, Garatun-Tjeldstø & Moe 1970](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record), [Salter 1968](Salter-1968-Muscle-Glycogenoses-Survey).
+- Later papers in this wiki: [Waaler, Garatun-Tjeldstø & Moe 1970](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record), [Salter 1968](Salter-1968-Muscle-Glycogenoses-Survey), [Moses et al. 1986](Moses-1986-Neuromuscular-Involvement-GSD-III).
 
 ## Ontology terms
 

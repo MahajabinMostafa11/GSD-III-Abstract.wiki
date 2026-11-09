@@ -177,6 +177,18 @@ itself.
   confirmation for type III, though metadata-only, with no specific
   value or histological finding recoverable.
 
+**C12.** In a systematic sixteen-patient evaluation, cardiomyopathy by
+electrocardiographic or echocardiographic evidence was found in 15 of 16
+type III patients.
+- Subtype scope: mixed-pooled — sixteen patients, not individuated by
+  subtype
+- Supported by: [Moses et al. 1986](Moses-1986-Neuromuscular-Involvement-GSD-III)
+  — a neuromuscular-focused series that also evaluated cardiac status
+- Contradicted or complicated by: none ingested
+- Evidence: B — the corpus's largest cardiomyopathy-prevalence finding,
+  though no echocardiographic or ECG values, grading, or symptom
+  correlation are given in the abstract.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above

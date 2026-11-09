@@ -74,6 +74,13 @@ generalized glycogenosis with acid maltase deficiency.
   volume after that journal carried
   [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study).
   Possibly a reply; the record carries no text.
+- [Moses et al. 1986](Moses-1986-Neuromuscular-Involvement-GSD-III) — **not
+  part of this cohort's defining 1966–1968 run**, but by the same senior
+  investigator (S. W. Moses), nearly two decades later, from partly
+  different institutions. A systematic sixteen-patient evaluation finds
+  muscle involvement in the large majority of patients, substantially
+  complicating the 1968 thirty-case "no muscular involvement" letter above.
+  Patient overlap with the earlier series is not stated.
 
 ## The dispute this cohort is part of
 

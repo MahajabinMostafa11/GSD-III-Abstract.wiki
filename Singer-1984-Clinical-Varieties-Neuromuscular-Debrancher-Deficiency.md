@@ -162,6 +162,7 @@ from primary peripheral nerve or motor neuron disease.
   — the corpus's other peripheral-nerve-involvement records, all from
   Japan; this record is the first from a Western group and the first
   with slow nerve conduction velocity specifically measured.
+- Later papers in this wiki: [Moses et al. 1986](Moses-1986-Neuromuscular-Involvement-GSD-III).
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
   — a further confirmed 3-6x glycogen elevation with the
   phosphorylase-limit-dextrin iodine spectrum, and a precise metabolic-
