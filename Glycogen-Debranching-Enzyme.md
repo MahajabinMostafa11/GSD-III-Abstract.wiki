@@ -132,11 +132,18 @@ catalytically inactive.
 - Subtype scope: unspecified
 - Supported by: [Besley 1983](Besley-1983-Amylo-16-Glucosidase-Cultured-Cells-Prenatal)
   — immunoprecipitation of control liver/muscle extracts identified the
-  enzyme at 164,000 molecular weight; the patient's liver showed none
+  enzyme at 164,000 molecular weight; the patient's liver showed none;
+  [He et al. 1987](He-1987-Glycogen-Debranching-Enzyme-Purification-Immunoblot)
+  — immunoblot confirmation across **five** type III patients, no
+  cross-reactive material in liver or muscle in any of them, against a
+  clean positive control of six patients with types I, II and IX
 - Contradicted or complicated by: none ingested
-- Evidence: B — a direct protein-level (not merely activity-level) result
-  in one patient; whether this generalizes to all type III mutations, or
-  only some, is untested.
+- Evidence: B — now a direct protein-level result confirmed in six
+  patients total (one by immunoprecipitation, five by immunoblot), with
+  a positive-control comparator group; whether this generalizes to every
+  type III mutation remains untested, and the two records' reported
+  molecular weights (164,000 human vs. 160,000 porcine) differ slightly,
+  unresolved in either record.
 
 ## Evidence by subtype
 
