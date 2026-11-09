@@ -164,7 +164,9 @@ apply to any of them.
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
 - [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease) — a type III paper
   indexed for **Prognosis**, whose content the corpus does not carry
-- [Diabetes mellitus](Diabetes-Mellitus) — the pregnant patient of C8 — where the same reviewer's
+- [Diabetes mellitus](Diabetes-Mellitus) — the pregnant patient of C8
+- [Cohn 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency) — a
+  multi-generational family sample spanning preschool to adult — where the same reviewer's
   "milder" impression is recorded
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — what made the reclassification in C6 possible

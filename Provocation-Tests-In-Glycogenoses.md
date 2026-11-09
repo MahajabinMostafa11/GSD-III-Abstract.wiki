@@ -367,5 +367,9 @@ not have a debrancher defect at all.
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III) — why the fast must be long
 - [Fructose-1,6-bisphosphatase deficiency](Fructose-16-Bisphosphatase-Deficiency)
+- [Chibisov 1975](Chibisov-1975-Liver-Glycogen-Metabolism-Type-III-PubMed) —
+  galactose and adrenaline loading "typical" for type III, plus oral glucose
+  and protein, the corpus's first use of protein as a loading agent
+- [GSD VI](GSD-VI) — now with a detailed functional characterization
 - [GSD I](GSD-I) · [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

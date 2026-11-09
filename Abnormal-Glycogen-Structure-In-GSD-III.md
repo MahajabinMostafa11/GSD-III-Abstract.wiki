@@ -6,7 +6,7 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: seed
-sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "10.1172/JCI105826", "PMID:5240360", "10.2337/diab.17.1.13"]
+sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "10.1172/JCI105826", "PMID:5240360", "10.2337/diab.17.1.13", "PMID:166513", "Study of glycogen metabolism in the liver in type III glycogenosis (limit dextrinosis) (Voprosy Meditsinskoi Khimii 21(2):162-165, 1975)"]
 updated: 2026-11-09
 ---
 
@@ -131,6 +131,17 @@ chain structure in glycogen storage disease.
   method or values, and **which abnormality belongs to which disease is not
   stated**. Both directions — short and long — are reported, which is itself
   notable: the structural abnormality is not simply "shorter outer chains".
+
+**C9a.** In one type III patient, the erythrocyte glycogen's anomalous
+structure resembled that of the same patient's own liver glycogen.
+- Subtype scope: unspecified
+- Supported by: [Chibisov 1975](Chibisov-1975-Liver-Glycogen-Metabolism-Type-III-PubMed),
+  also entered as a
+  [Scholar record](Chibisov-1975-Liver-Glycogen-Metabolism-Type-III-Scholar)
+- Contradicted or complicated by: none ingested
+- Evidence: D — one patient, no structural method given; but it is a **direct
+  within-patient comparison** across two tissues, which no earlier record in
+  the corpus offers.
 
 **C9.** Glucosyl units entering glycogen in type III cells are incorporated
 **first into the outer tiers**, then **transferred to the core**, where they

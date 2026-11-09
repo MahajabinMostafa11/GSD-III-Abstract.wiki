@@ -5,7 +5,7 @@ description: "The gene encoding the glycogen debranching enzyme; biallelic loss-
 up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, status/needs-ontology]
 lifecycle: seed
-sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1159/000152128", "PMID:5243393", "10.3109/00365517109080218", "PMID:5281102", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)"]
+sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1159/000152128", "PMID:5243393", "10.3109/00365517109080218", "PMID:5281102", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "10.1159/000152716", "PMID:1056894"]
 updated: 2026-11-09
 ---
 
@@ -59,6 +59,17 @@ parents' leucocyte activity was reduced while their muscle activity was normal.
 "The reasons for such findings are not apparent," the authors write. Whether
 carriers can be identified at all is contested in the corpus — see
 [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III).
+
+**A founder population, with the largest pedigree in the corpus.**
+[Cohn 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency) reports
+**seven cases in two probably related Faroese families**, with **78 family
+members** examined by case history, clinical exam, erythrocyte and leucocyte
+enzyme assay, blood and serum grouping, and **HL-A typing**; the pedigree
+distribution **supports autosomal recessive inheritance**, and the disease's
+incidence is reported **high** in that island population (unquantified). The
+same study reports that **heterozygotes could not be diagnosed with
+certainty** by the enzyme methods used — a well-powered negative contribution
+to [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III).
 
 **Kinetic evidence that the defect is quantitative, not qualitative.** The
 affinity constant of amylo-1,6-glucosidase for glucose was the **same** in
@@ -118,6 +129,9 @@ genetic claim about this gene, not because it is established:
   diseases appear to be inherited as autosomal recessives"
 - [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells) — autosomal
   recessive, stated without hedging
+- [Cohn 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency) — the
+  largest pedigree in the corpus, also supporting autosomal recessive
+  inheritance
 - [Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes)
   — the kinetic evidence
 - [GSD I](GSD-I) — the other locus in the proposed relationship above

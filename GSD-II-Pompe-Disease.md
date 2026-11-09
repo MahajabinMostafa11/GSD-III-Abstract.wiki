@@ -69,6 +69,11 @@ claims live on the pages of the papers that made them.
   — lysosomal α-glucosidase absent in 2 type II patients; cord and placental
   enzyme measurement proposed for presymptomatic detection; endocardial
   fibroelastosis argued to be secondary to the disease.
+- [Sakurai 1974](Sakurai-1974-Glycogenosis-Type-II-Fourth-Autopsy-Japan) — a
+  fourth Japanese autopsy case, with a PAS-positive lymphocyte scoring method
+  for diagnosis and a vascular complication (meningeal artery aneurysm and
+  thrombosis, renal infarction) attributed to glycogen-laden vascular smooth
+  muscle.
 - [Toussaint & Danis 1965](Toussaint-1965-Ocular-Histopathology-Generalized-Glycogenosis)
   — a 5-month-old girl with dyspnea, perioral cyanosis, palpebral edema and
   generalized hypotonia after normal development to four months, whose sister
