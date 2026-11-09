@@ -283,6 +283,15 @@ in type III, suggested to reflect inadequate gluconeogenesis.
 - Evidence: D — a second, independent line pointing at impaired gluconeogenesis
   in type III, but n=1 for type III and no values given.
 
+**C21.** Hepatic collagen content varies considerably between glycogen
+storage disease types, compared between debranching enzyme deficiency and
+another disorder.
+- Subtype scope: mixed-reported across diseases
+- Supported by: [Huber 1975 (Proceedings)](Huber-1975-Proceedings-Morphology-Liver-Glycogenosis)
+- Contradicted or complicated by: none ingested
+- Evidence: D — truncated at both ends; whether collagen is higher or lower
+  in type III is not recoverable, nor is the comparator disorder's identity.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
@@ -370,6 +379,8 @@ applied.
   fatty acid synthesis measured in type III livers, and found at control rates
 - [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation) — a glycogen
   assay needing under 1 mg of liver
+- [Huber 1975](Huber-1975-Liver-Glycogenosis-Biochemical-Ultrastructural) —
+  phosphorylase kinase deficiency differentiated against type III and type I
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance) — the other enzyme defects cited as causes of hypoglycemia
 - [GSD I](GSD-I) — the other hepatic glycogenosis, and the main differential
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

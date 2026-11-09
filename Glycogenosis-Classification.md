@@ -367,6 +367,9 @@ subtype distinction and treat type III as one group.
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
 - [Diabetes mellitus](Diabetes-Mellitus) — both directions of the GSD III/diabetes relationship now on record
+- [Huijing 1975](Huijing-1975-Glycogen-Metabolism-And-GSD-Review) — the broadest
+  classificatory review in the corpus, spanning six numbered human types plus
+  animal and bacterial glycogen biology
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — where
   the 1967-1968 dispute over carrier detection is set out
 - [Diabetes mellitus](Diabetes-Mellitus) — an **acquired** glycogen accumulation

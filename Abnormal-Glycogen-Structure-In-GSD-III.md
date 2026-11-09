@@ -223,5 +223,7 @@ subtype.
 - [Diabetes mellitus](Diabetes-Mellitus) — the non-glycogenosis anchor in C11
 - [Mahler 1969](Mahler-1969-Glycogen-Storage-Diseases) — a review's one-sentence
   statement of the structural account, in a garbled text
+- [Huber 1975 (Proceedings)](Huber-1975-Proceedings-Morphology-Liver-Glycogenosis)
+  — hepatic collagen content as a further compositional comparator
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

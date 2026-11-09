@@ -32,6 +32,7 @@ Canine and other spontaneous animal glycogenoses; engineered rodent models; cult
 
 - [Hsia, Ryan, Krmpotik & Justice 1970 — Amylo-1,6-glucosidase in human fibroblasts: studies in type III glycogen storage disease](Hsia-1970-Amylo-16-Glucosidase-Human-Fibroblasts) — Metadata-only: amylo-1,6-glucosidase studied in cultured human fibroblasts in type III disease, with the record indexed for amniotic fluid, pregnancy and fetal disease diagnosis.
 - [Mostafa 1970 — A case of glycogenic cardiomegaly in a dog](Mostafa-1970-Glycogenic-Cardiomegaly-In-A-Dog) — A dog with an enormously hypertrophied heart and multi-organ glycogenosis conforming to the classic form of Pompe's disease, with glycogen deposition in capillaries and all arterial media; its literature review names corticosteroids, dextrose and frequent feedings as thought helpful in Cori's disease.
+- [Huijing 1975 — Glycogen metabolism and glycogen-storage diseases](Huijing-1975-Glycogen-Metabolism-And-GSD-Review) — Metadata-only: a major Physiological Reviews survey of glycogen metabolism and the glycogen storage diseases, indexed across human types I, II, III, V, VI and VII, and spanning animal and bacterial glycogen biology, branching enzyme deficiency, and biodegradation.
 
 ## See also
 
