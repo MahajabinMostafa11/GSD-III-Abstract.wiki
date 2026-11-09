@@ -82,6 +82,8 @@ claims live on the pages of the papers that made them.
 - [Endocardial fibroelastosis](Endocardial-Fibroelastosis)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+- [Canine glycogenosis](Canine-Glycogenosis) — a dog whose histochemistry
+  conformed to the classic form of this disease
 - [Myopathy in GSD III](Myopathy-In-GSD-III) — type II is the comparator there
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·

@@ -3,7 +3,7 @@ type: source-summary
 title: "Waaler, Garatun-Tjeldstø & Moe 1970 — Genetic studies in glycogen storage disease type III"
 description: "Metadata-only: a 1970 Acta Paediatrica Scandinavica genetic study of type III disease, with no abstract in any field."
 up: "[[Theme-Genetics-And-AGL]]"
-tags: [theme/genetics, evidence/genetic-survey, subtype/unspecified, status/metadata-only]
+tags: [theme/genetics, evidence/genetic-survey, subtype/unspecified, status/metadata-only, status/possible-duplicate]
 evidence: D
 lifecycle: active
 sources: ["GENETIC STUDIES IN GLYCOGEN STORAGE DISEASE TYPE-III (Acta Paediatrica Scandinavica 59(5):529, 1970)", "WOS:A1970H113500009"]
@@ -68,11 +68,17 @@ graded above D.
 carried out in glycogen storage disease type III, by three Norwegian-based
 authors, published in 1970.
 
-**A probable duplicate within the corpus.** A separate record, `pmid:5272597`,
-carries the title "Genetic studies in glycogen storage disease type 3." with
-first author Moe, P J, in the same year. It is a later record in this batch and
-has not yet been ingested; when it is, both records keep their own page and
-neither is merged. The pair is noted in the batch log.
+**Duplicated within the corpus.** The same paper is entered a second time as
+`pmid:5272597`; see
+[Waaler 1970 (PubMed record)](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record).
+Both records keep their own page and neither is merged. **Neither has an
+abstract**, so the duplication buys identifiers and MeSH and no content. That
+record supplies the DOI, the full page range (529–535, so a seven-page paper),
+the month, the second author's **uncorrupted surname** — Garatun-Tjeldstø —
+and MeSH terms including **Consanguinity**, **Pedigree**,
+**Glucosidases/\*blood**, and both **Liver Diseases** and **Muscular
+Diseases**. The two records disagree on the first author's initial, E against
+PE.
 
 ## Methods detail
 
@@ -86,7 +92,10 @@ Not stated in the record.
 
 - **Metadata-only and Tier 3.** No claim may be sourced to this page, and none
   is.
-- **The second author's name is corrupted** in every field; see Citation.
+- **The second author's name is corrupted** in every field of this record; the
+  duplicate PubMed record resolves it as Garatun-Tjeldstø.
+- **Both records for this paper are abstract-less**, so the paper's findings are
+  unavailable from the corpus entirely.
 - No GSD III subtype is identified. Times Cited: 6.
 
 ## Connections
@@ -99,6 +108,8 @@ Not stated in the record.
   [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study) and
   [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes) —
   the three positions in that dispute.
+- [Waaler 1970 (PubMed record)](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record)
+  — the same paper's other corpus record, with the MeSH.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 

@@ -29,6 +29,7 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 
 ### Treatments
 
+- [Dietary management](Dietary-Management) — Feeding regimens in GSD III: frequent feedings, carbohydrate supplementation and related approaches, as the corpus reports them.
 - [Portacaval shunt](Portacaval-Shunt) — Surgical diversion of portal blood around the liver, used in severe hepatic glycogenosis; reported once in the corpus so far, in a type I patient.
 
 ### Entities
@@ -61,6 +62,8 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 - [Hermann & Mercer 1969 — Portacaval shunt in the treatment of glycogen storage disease: report of a case](Hermann-1969-Portacaval-Shunt-GSD) — An 18-month-old girl with severe type I disease whose metabolic values reverted to normal and remained normal on a regular diet after a portacaval shunt was performed to divert portal blood around the defective liver.
 - [Larner, Loe & Nelson 1969 — Depression of liver phosphorylase and phosphorylase kinase in type 3 glycogen storage disease associated with hypoglycemia](Larner-1969-Liver-Phosphorylase-Depression-Type-3) — Metadata-only: the title reports depressed liver phosphorylase and phosphorylase kinase in type 3 disease with hypoglycemia, extending the pattern of secondary enzyme deficiencies in GSD III to a third and fourth enzyme.
 - [Baker & Winegrad 1970 — Fasting hypoglycaemia and metabolic acidosis with deficiency of hepatic fructose-1,6-diphosphatase](Baker-1970-Fructose-16-Diphosphatase-Deficiency) — A child in whom limit dextrinosis was first suspected but all glycogen enzymes were normal; hepatic fructose-1,6-diphosphatase was strikingly deficient, defining a new syndrome of impaired gluconeogenesis.
+- [Hülsmann, Eijkenboom, Koster & Fernandes 1970 — Glucose-6-phosphatase deficiency and hyperlipaemia](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia) — Hepatic de novo fatty acid synthesis was high in two glucose-6-phosphatase-deficient patients and much lower in debranching enzyme deficiency, controls and insulinoma; the authors find no correlation with insulin or glucose but a possible one with blood lactate.
+- [Waaler, Garatun-Tjeldstø & Moe 1970 — Genetic studies in glycogen storage disease type 3 (PubMed record)](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record) — The same 1970 paper as the Web of Science record, entered a second time from PubMed; this record supplies the DOI, page range and MeSH terms, including Consanguinity and muscular involvement, but no abstract.
 
 ## See also
 

@@ -26,6 +26,7 @@ Myocardial glycogen content and cardiac pathology; hypertrophic and dilated card
 
 ### Entities
 
+- [Canine glycogenosis](Canine-Glycogenosis) — Spontaneous glycogen storage disease in dogs, as reported in the corpus's veterinary records; the earliest animal material bearing on GSD III.
 - [Endocardial fibroelastosis](Endocardial-Fibroelastosis) — Endocardial pathology reported at necropsy alongside myocardial glycogen storage in one corpus record.
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature.
 - [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
@@ -37,6 +38,7 @@ Myocardial glycogen content and cardiac pathology; hypertrophic and dilated card
 - [Chan 1963 — Cardiac glycogenosis](Chan-1963-Cardiac-Glycogenosis) — A single truncated sentence stating that cardiomegaly from myocardial glycogen deposition in generalised glycogenosis poses diagnostic problems resolvable only at autopsy.
 - [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
 - [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965 — Generalized glycogenosis with endocardial fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis) — Lysosomal alpha-glucosidase absent in two type II patients, cord and placental enzyme measurement proposed for presymptomatic detection, and endocardial fibroelastosis argued to be a secondary and under-recognized phenomenon.
+- [Mostafa 1970 — A case of glycogenic cardiomegaly in a dog](Mostafa-1970-Glycogenic-Cardiomegaly-In-A-Dog) — A dog with an enormously hypertrophied heart and multi-organ glycogenosis conforming to the classic form of Pompe's disease, with glycogen deposition in capillaries and all arterial media; its literature review names corticosteroids, dextrose and frequent feedings as thought helpful in Cori's disease.
 
 ## See also
 

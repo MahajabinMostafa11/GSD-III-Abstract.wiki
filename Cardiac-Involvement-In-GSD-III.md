@@ -162,4 +162,7 @@ to a subtype.
   early literature
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- [Canine glycogenosis](Canine-Glycogenosis) — a dog with gross cardiac
+  hypertrophy and glycogen in capillaries and all arterial media, which no human
+  record in the corpus reports
 - [Theme — Cardiac Manifestations](Theme-Cardiac)

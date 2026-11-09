@@ -22,6 +22,7 @@ Frequent feeding, cornstarch and nocturnal feeding regimens; high-protein and ke
 
 ### Treatments
 
+- [Dietary management](Dietary-Management) — Feeding regimens in GSD III: frequent feedings, carbohydrate supplementation and related approaches, as the corpus reports them.
 - [Glucagon as treatment](Glucagon-As-Treatment) — Glucagon tried therapeutically in the glycogenoses; the one controlled-for-nothing trial in the corpus reports failure in all four patients treated.
 - [Portacaval shunt](Portacaval-Shunt) — Surgical diversion of portal blood around the liver, used in severe hepatic glycogenosis; reported once in the corpus so far, in a type I patient.
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin) — A synthetic androgen reported in 1962 to produce long-term clinical benefit in two siblings with glycogen storage disease.
@@ -37,6 +38,7 @@ Frequent feeding, cornstarch and nocturnal feeding regimens; high-protein and ke
 - [Moses, Levin, Chayoth & Steinitz 1966 — Enzyme induction in a case of glycogen storage disease](Moses-1966-Enzyme-Induction-Triamcinolone) — In a patient with amylo-1,6-glucosidase type A and exceedingly low liver glucose-6-phosphatase, triamcinolone produced a fourfold rise in glucose-6-phosphatase, arguing the low activity was a regulatory rather than a structural gene defect.
 - [Steinitz, Moses, Chayoth & Levin 1966 — Glucose-6-phosphatase induction by triamcinolone in human liver](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — Markedly subnormal liver glucose-6-phosphatase in two cases of type III disease, inducible by triamcinolone, which the authors read as a regulatory rather than a structural defect.
 - [Hermann & Mercer 1969 — Portacaval shunt in the treatment of glycogen storage disease: report of a case](Hermann-1969-Portacaval-Shunt-GSD) — An 18-month-old girl with severe type I disease whose metabolic values reverted to normal and remained normal on a regular diet after a portacaval shunt was performed to divert portal blood around the defective liver.
+- [Mostafa 1970 — A case of glycogenic cardiomegaly in a dog](Mostafa-1970-Glycogenic-Cardiomegaly-In-A-Dog) — A dog with an enormously hypertrophied heart and multi-organ glycogenosis conforming to the classic form of Pompe's disease, with glycogen deposition in capillaries and all arterial media; its literature review names corticosteroids, dextrose and frequent feedings as thought helpful in Cori's disease.
 
 ## See also
 

@@ -276,6 +276,10 @@ applied.
 - [Portacaval shunt](Portacaval-Shunt) — the surgical response to the severe end
   of the hepatic glycogenosis presentation
 - [Fructose-1,6-bisphosphatase deficiency](Fructose-16-Bisphosphatase-Deficiency) — the sharpest differential in the corpus
+- [Hülsmann 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia) — hepatic
+  fatty acid synthesis measured in type III livers, and found at control rates
+- [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation) — a glycogen
+  assay needing under 1 mg of liver
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance) — the other enzyme defects cited as causes of hypoglycemia
 - [GSD I](GSD-I) — the other hepatic glycogenosis, and the main differential
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

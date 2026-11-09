@@ -265,8 +265,14 @@ recessive pattern.
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort) — the families C5 and C6 come from
 - [Cultured cell systems](Cultured-Cell-Systems) · [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
-- [Waaler 1970](Waaler-1970-Genetic-Studies-GSD-Type-III) — a 1970 genetic study
-  of type III whose content the corpus does not carry
+- [Waaler 1970](Waaler-1970-Genetic-Studies-GSD-Type-III) and its duplicate
+  [Waaler 1970 (PubMed record)](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record)
+  — a 1970 genetic study of type III arriving while this dispute was open.
+  **Neither corpus record has an abstract**, so its findings are unavailable.
+  The PubMed record's MeSH shows the enzyme was measured **in blood**, that
+  **pedigrees** were constructed and that **Consanguinity** was indexed — which
+  is exactly the study that might have settled the question, and the corpus
+  carries none of it.
 - [GSD VI](GSD-VI) — the disease in which carrier detection succeeded first
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

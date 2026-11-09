@@ -309,6 +309,8 @@ tissue.
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Cultured cell systems](Cultured-Cell-Systems) — the next accessible tissue,
   which can be grown rather than drawn
+- [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation) — the same
+  author's glycogen assay for sub-milligram samples
 - [Szabó & Cholnoky 1970](Szabo-1970-Laboratory-Tests-Type-3-Diagnosis) — a
   paper on how far these tests can be relied on, whose content the corpus does
   not carry

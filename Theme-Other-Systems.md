@@ -32,6 +32,7 @@ Growth and endocrine changes; bone and dental findings; renal involvement; repro
 - [Clement 1964 — Cori's type III glycogenosis and hypoglycemia caused by hypersensitivity to insulin](Clement-1964-Type-III-Glycogenosis-Insulin-Hypersensitivity) — Metadata-only French report linking Cori's type III glycogenosis to hypoglycemia from insulin hypersensitivity, indexed for insulin antibodies.
 - [Toussaint & Danis 1965 — Ocular histopathology in generalized glycogenosis (Pompe's disease)](Toussaint-1965-Ocular-Histopathology-Generalized-Glycogenosis) — The first comprehensive description of ocular changes in generalized glycogenosis, in a 5-month-old girl whose sister had died at four months; the record is truncated before the ocular findings.
 - [Jakovcic, Khachadurian & Hsia 1966 — The hyperlipidemia in glycogen storage disease](Jakovcic-1966-Hyperlipidemia-In-GSD) — Cholesterol, triglyceride and phospholipid measurements in plasma and lipoprotein fractions in eight cases of glycogen storage disease; the record is truncated before any result.
+- [Hülsmann, Eijkenboom, Koster & Fernandes 1970 — Glucose-6-phosphatase deficiency and hyperlipaemia](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia) — Hepatic de novo fatty acid synthesis was high in two glucose-6-phosphatase-deficient patients and much lower in debranching enzyme deficiency, controls and insulinoma; the authors find no correlation with insulin or glucose but a possible one with blood lactate.
 
 ## See also
 

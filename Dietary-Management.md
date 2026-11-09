@@ -1,0 +1,104 @@
+---
+type: treatment
+title: "Dietary management"
+description: "Feeding regimens in GSD III: frequent feedings, carbohydrate supplementation and related approaches, as the corpus reports them."
+up: "[[Theme-Treatment-And-Management]]"
+tags: [theme/treatment, theme/hepatic, intervention/diet, subtype/unspecified]
+evidence: D
+lifecycle: seed
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)"]
+updated: 2026-11-09
+---
+
+# Dietary management
+
+Feeding as treatment: keeping glucose available so that the blocked glycogen
+store does not have to be drawn on.
+
+> **NOT MEDICAL ADVICE.** This page summarizes what published records say. It
+> gives no regimen, no dosing, no indication and no recommendation, and nothing
+> here should be used to guide the care of any person.
+
+## Overview
+
+Given everything else the corpus establishes — that type III patients mobilize
+glucose normally when **fed** and fail only after a long fast
+([Hug 1962](Hug-1962-Glucagon-Tolerance-Test)), and that fasting hypoglycaemia
+is the central hepatic problem
+([Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia)) — feeding
+is the intervention the biology most obviously suggests.
+
+**The corpus has almost nothing on it.** The only mention so far is a single
+truncated sentence inside the literature review of a **veterinary** paper:
+corticosteroids, dextrose and **frequent feedings** "were thought helpful" in
+Cori's disease ([Mostafa 1970](Mostafa-1970-Glycogenic-Cardiomegaly-In-A-Dog)).
+No source, no patient, no outcome.
+
+The page is a seed, graded **D**, and exists so that the batch's later dietary
+records — on high-protein regimens, parenteral nutrition, nocturnal feeding and
+diet and growth — have somewhere to land.
+
+## Claims
+
+**C1.** Corticosteroids, dextrose and **frequent feedings** were thought
+helpful in Cori's disease.
+- Subtype scope: unspecified
+- Supported by: [Mostafa 1970](Mostafa-1970-Glycogenic-Cardiomegaly-In-A-Dog) —
+  a secondhand statement in the literature review of a veterinary case report,
+  **truncated** at that point
+- Contradicted or complicated by: none ingested
+- Evidence: D, and at the bottom of D. **"Were thought helpful" is the review's
+  own hedge**, with no source, no species, no patient count and no outcome
+  attached. This claim records that the three measures were in circulation as
+  of 1970; it supports nothing about whether any of them works.
+
+**C2.** Metabolic normality can be maintained **on a regular diet** after
+portacaval shunt, in type I disease.
+- Subtype scope: other-disease — the patient had type I
+- Supported by: [Hermann & Mercer 1969](Hermann-1969-Portacaval-Shunt-GSD) —
+  "all metabolic values gradually reverted to normal and have remained normal
+  on a regular diet"
+- Contradicted or complicated by: none ingested
+- Evidence: D — one patient, and the dietary element is incidental: the point of
+  that record is the surgery. It is included here because it is the corpus's
+  only other statement connecting diet to outcome, and because "on a regular
+  diet" implies a special diet was the alternative.
+
+## Evidence by subtype
+
+**IIIa, IIIb, IIIc, IIId:** nothing ingested.
+
+## Open questions and disputes
+
+- **No regimen is described anywhere.** Not a feeding interval, not a
+  carbohydrate type, not an amount, not a time of day. "Frequent feedings" is
+  the whole of it.
+- **No outcome is reported for any dietary measure** in any ingested record.
+- **Why the corpus is so thin here** is itself notable: by 1970 it carries
+  four drugs, a steroid used as a mechanistic probe and a major operation, and
+  one secondhand mention of feeding. Whether that reflects the literature or
+  the corpus's sampling is not determinable from the batch.
+- **Dextrose and corticosteroids sit oddly together with feeding** in C1, and
+  the record does not separate them. Corticosteroids are approached quite
+  differently elsewhere in the corpus — as a test of enzyme inducibility rather
+  than as therapy; see
+  [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction).
+- Several later records in this batch are titled for total parenteral
+  nutrition, high-protein nutrition, diet and growth, and an intraoral
+  nighttime feeding attachment. They belong here when ingested.
+
+## Related
+
+- [GSD III](GSD-III)
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) — the
+  fasting hypoglycaemia feeding would address
+- [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) — the fed-versus-fasted
+  difference that makes feeding rational
+- [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction),
+  [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin),
+  [Glucagon as treatment](Glucagon-As-Treatment),
+  [Triiodothyronine](Triiodothyronine),
+  [Portacaval shunt](Portacaval-Shunt) — the other interventions on record
+- [Canine glycogenosis](Canine-Glycogenosis) — the record C1 comes from
+- [Theme — Treatment and Management](Theme-Treatment-And-Management)

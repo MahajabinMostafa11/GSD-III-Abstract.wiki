@@ -96,6 +96,10 @@ identity anchor and the hub of hubs. Current entry points:
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — a drug
   given not to treat but to test a mechanism
 - [Portacaval shunt](Portacaval-Shunt) — the first surgical treatment on record
+- [Dietary management](Dietary-Management) — the intervention the biology most
+  obviously suggests, and the one the corpus says least about
+- [Canine glycogenosis](Canine-Glycogenosis) ·
+  [Cultured cell systems](Cultured-Cell-Systems) — the non-patient material
 
 ## See also
 

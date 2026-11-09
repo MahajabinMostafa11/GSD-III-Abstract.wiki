@@ -4,9 +4,9 @@ title: "Hyperlipidemia in the glycogenoses"
 description: "Raised blood lipids reported in glycogen storage disease, and what the corpus does and does not establish about them in GSD III."
 up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, theme/hepatic, subtype/unspecified]
-evidence: D
-lifecycle: seed
-sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)"]
+evidence: C
+lifecycle: active
+sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "Glucose-6-Phosphatase deficiency and hyperlipaemia (Clinica Chimica Acta 30(3):775-778, 1970)"]
 updated: 2026-11-09
 ontology_id: HP:0003077
 ontology_label: Hyperlipidemia
@@ -79,6 +79,36 @@ produce **xanthomatous skin lesions**.
   finding. It is the corpus's first **clinical sign** of hyperlipidemia in this
   disease class, as against a laboratory measurement.
 
+**C5.** Hepatic de novo fatty acid synthesis is **high in type I and much
+lower in type III**, where it resembles controls.
+- Subtype scope: mixed-reported across diseases — two type I patients, an
+  unstated number of type III patients, one insulinoma patient and controls
+- Supported by: [Hülsmann 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia)
+  — liver biopsies, with citrate as carbon source
+- Contradicted or complicated by: none ingested
+- Evidence: C — **the first ingested measurement bearing on lipids in
+  debranching enzyme deficiency patients**, and it is a negative: their livers
+  behaved like controls. Held at C because the type III group size is **not
+  stated** and no values are given.
+
+**C6.** The difference does not correlate with blood insulin or glucose, but
+may correlate with **blood lactate**.
+- Subtype scope: mixed-reported across diseases
+- Supported by: [Hülsmann 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia)
+  — the insulinoma patient is what excludes insulin
+- Contradicted or complicated by: none ingested
+- Evidence: D — **"there may be" is the authors' own hedge, and no lactate was
+  measured in that study as reported.** It is a proposal.
+
+**A convergence the corpus makes available and no record states.**
+[Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) reports
+fasting blood lactate **normal in limit dextrinosis and raised in
+glucose-6-phosphatase deficiency**. If lipogenesis tracks lactate as C6
+proposes, that would explain C5 — and would explain why hyperlipidemia is
+treated in C1 as a pointer **toward** type I. **No ingested record measures
+lactate and lipogenesis in the same patients, and none proposes this link.** It
+is recorded as reasoning, not as a finding.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. Nor is there evidence for GSD III
@@ -86,8 +116,10 @@ as a whole; neither record on this page concerns a confirmed GSD III patient.
 
 ## Open questions and disputes
 
-- **Is hyperlipidemia a feature of GSD III?** The corpus as ingested does not
-  say. Both records here are about other diseases or unclassified ones.
+- **Is hyperlipidemia a feature of GSD III?** The corpus still does not report
+  a blood lipid measurement in a confirmed GSD III patient. What it now reports
+  is that type III livers **synthesize** fatty acids at control rates (C5),
+  which points away from the type I picture rather than toward it.
 - **No values and no fractions.** "Hyperlipemia" is the only lipid term in the
   corpus so far; cholesterol, triglyceride and lipoprotein measurements are
   absent.

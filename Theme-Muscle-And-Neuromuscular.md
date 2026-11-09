@@ -40,6 +40,7 @@ Progressive and adult-onset myopathy; muscle histology and ultrastructure; creat
 - [Salter 1968 — Occasional Survey: the muscle glycogenoses](Salter-1968-Muscle-Glycogenoses-Survey) — A Lancet survey proposing a diagnostic pathway for the muscle glycogenoses: suspect them in exertional pain, stiffness and weakness; screen with venous lactate before and after ischaemic exercise; biopsy if no rise.
 - [Williams & Field 1968 — Studies in glycogen storage disease 3. Limit dextrinosis: a genetic study](Williams-1968-Limit-Dextrinosis-Genetic-Study) — A three-generation family study finding tissue variability in the expression of both the homozygous and heterozygous states, with a patient whose leukocyte enzyme fell in the carrier range, and concluding simple Mendelian recessive inheritance.
 - [Williams & Field 1968 — Studies in glycogen storage disease III. Limit dextrinosis: a genetic study (Scholar record)](Williams-1968-Limit-Dextrinosis-Genetic-Study-Scholar-Record) — The same 1968 paper as the PubMed/Web of Science record, entered a second time from Google Scholar; this record supplies the authors' full forenames and a cleaner abstract text.
+- [Waaler, Garatun-Tjeldstø & Moe 1970 — Genetic studies in glycogen storage disease type 3 (PubMed record)](Moe-1970-Genetic-Studies-GSD-Type-3-PubMed-Record) — The same 1970 paper as the Web of Science record, entered a second time from PubMed; this record supplies the DOI, page range and MeSH terms, including Consanguinity and muscular involvement, but no abstract.
 
 ## See also
 
