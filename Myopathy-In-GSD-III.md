@@ -6,7 +6,7 @@ up: "[[Theme-Muscle-And-Neuromuscular]]"
 tags: [theme/muscle, system/muscle, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1016/s0022-3476(68)80328-2", "PMID:5236010", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "Biochemistry of Striated Muscle During Human (Enzyme Activities of Human Tissue, Karger, page 8, 1970)", "PMID:5271188", "10.1002/mus.880020207", "PMID:161799", "10.1016/s0025-7125(16)31673-x", "PMID:157414", "10.1002/ana.410050504", "PMID:288318", "PMID:6317246", "title:6f134fde4650"]
+sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1016/s0022-3476(68)80328-2", "PMID:5236010", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "Biochemistry of Striated Muscle During Human (Enzyme Activities of Human Tissue, Karger, page 8, 1970)", "PMID:5271188", "10.1002/mus.880020207", "PMID:161799", "10.1016/s0025-7125(16)31673-x", "PMID:157414", "10.1002/ana.410050504", "PMID:288318", "PMID:6317246", "title:6f134fde4650", "10.1016/0026-0495(83)90159-2", "PMID:6336817", "PMID:6420103"]
 updated: 2026-11-09
 ontology_id: HP:0003198
 ontology_label: Myopathy
@@ -248,6 +248,32 @@ finding in type III.
 - Evidence: D — metadata-only, one patient; no nerve conduction,
   histology, or hypertrophy measurement is recoverable.
 
+**C16.** In 11 type III patients, postabsorptive alanine was below
+normal, rose markedly after glucose (unlike type I's fall or normal's
+no-change), and was lower than type I/normal after a protein meal, with
+blood glucose rising promptly after protein only in type III — a
+systemic amino-acid/gluconeogenesis signature consistent with the
+muscle's dependence on protein-derived substrate.
+- Subtype scope: unspecified
+- Supported by: [Slonim 1983](Slonim-1983-Amino-Acid-Disturbances-Type-III-Glycogenosis)
+- Contradicted or complicated by: none ingested; it supplies the
+  biochemical mechanism behind
+  [Burr 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition)'s
+  treatment success
+- Evidence: B — 11 patients, a well-controlled comparative design
+  against type I and normal subjects, though no individual values are
+  given.
+
+**C17.** A second adult-onset type III patient has been reported with
+both muscle and sural (peripheral) nerve pathology.
+- Subtype scope: unspecified
+- Supported by: [Takemura 1983](Takemura-1983-Adult-Onset-Type-III-Glycogenosis-Case)
+- Contradicted or complicated by: none ingested; corroborates
+  [Nagamatsu 1983](Nagamatsu-1983-Peripheral-Nerve-Disorder-Muscular-Hypertrophy)'s
+  peripheral-nerve finding from an independent Japanese group
+- Evidence: D — metadata-only, one patient; no pathology detail is
+  recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested — **and this is now the sharpest
@@ -317,6 +343,11 @@ forbid. The observation is recorded; the inference is not made.
 - [Nagamatsu 1983](Nagamatsu-1983-Peripheral-Nerve-Disorder-Muscular-Hypertrophy)
   — peripheral nerve involvement and muscular hypertrophy, the corpus's
   first instance of either in type III
+- [Slonim 1983](Slonim-1983-Amino-Acid-Disturbances-Type-III-Glycogenosis)
+  — a systemic amino-acid/gluconeogenesis signature underlying the
+  muscle phenotype
+- [Takemura 1983](Takemura-1983-Adult-Onset-Type-III-Glycogenosis-Case)
+  — a second adult-onset peripheral-nerve-involvement record
 - [Pellissier 1979](Pellissier-1979-Type-III-Glycogenosis-Multicore-Structures)
   — the most detailed muscle histopathology in a confirmed type III
   patient in the corpus

@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/hepatic, intervention/diet, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590", "PMID:6813261", "WOS:A1982PG27800001", "10.1002/ana.410110417", "PMID:7049057", "PMID:6409953"]
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496", "PMID:210590", "PMID:6813261", "WOS:A1982PG27800001", "10.1002/ana.410110417", "PMID:7049057", "PMID:6409953", "10.1016/0022-3913(83)90397-9", "PMID:6406667"]
 updated: 2026-11-09
 ---
 
@@ -144,6 +144,16 @@ growth and biochemical improvement.
   body-composition shift, corroborating this page's existing nocturnal-
   feeding material, though no type-III-specific breakdown is given.
 
+**C10.** An intraoral, orthodontic-appliance-based device for
+delivering nighttime enteral feeding to glycogen storage disease
+patients (types I and III) has been described.
+- Subtype scope: mixed-pooled — pooled with type I
+- Supported by: [Rhead 1983](Rhead-1983-Intraoral-Nighttime-Feeding-Attachment)
+- Contradicted or complicated by: none ingested
+- Evidence: D — metadata-only; a device description, with no clinical
+  outcome, tolerability, or comparison to nasogastric feeding
+  recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
@@ -164,9 +174,12 @@ pooling with type I.
   differently elsewhere in the corpus — as a test of enzyme inducibility rather
   than as therapy; see
   [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction).
-- Several later records in this batch are titled for total parenteral
-  nutrition, high-protein nutrition, diet and growth, and an intraoral
-  nighttime feeding attachment. They belong here when ingested.
+- **All of the records anticipated here have now arrived.** Total
+  parenteral nutrition ([Böhles 1982](Bohles-1982-TPN-Intragastric-Feeding-D-Thyroxine)),
+  high-protein nutrition ([Burr 1982](Burr-1982-Reversal-Debrancher-Myopathy-High-Protein-Nutrition)),
+  diet and growth ([Janick 1983](Janick-1983-Diet-Growth-Children-GSD-I-III)),
+  and the intraoral nighttime feeding attachment (C10) are all now on
+  record.
 
 ## Related
 
@@ -194,6 +207,11 @@ pooling with type I.
 - [Janick 1983](Janick-1983-Diet-Growth-Children-GSD-I-III) — quantified
   body-composition shift (arm muscle area up, skinfold thickness down)
   from combined daytime/nocturnal feeding
+- [Rhead 1983](Rhead-1983-Intraoral-Nighttime-Feeding-Attachment) — a
+  practical device for delivering nighttime enteral feeding
+- [Slonim 1983](Slonim-1983-Amino-Acid-Disturbances-Type-III-Glycogenosis)
+  — the biochemical (alanine/gluconeogenesis) rationale for
+  protein-based nocturnal feeding
 - [Leont'ev 1978](Leontev-1978-Serum-Lipoproteins-Generalized-Type-III) —
   intravenous glucose plus cholestyramine in a confirmed type III patient
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — the

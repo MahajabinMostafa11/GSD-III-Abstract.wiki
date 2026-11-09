@@ -260,5 +260,8 @@ subtype.
 - [Lundblad 1978](Lundblad-1978-Urinary-Oligosaccharides-GSD-II-III) — urinary
   oligosaccharide structures suggesting branch points may be more closely
   spaced than generally assumed
+- [Pieniążek 1983](Pieniazek-1983-Debranching-Enzyme-Leukocytes-Erythrocyte-Glycogen)
+  — a further confirmed case using erythrocyte glycogen and leukocyte
+  enzyme assay, metadata-only
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)
