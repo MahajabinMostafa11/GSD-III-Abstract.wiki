@@ -92,7 +92,7 @@ glucose and ketone body measurements during a fasting test are indexed.
   — a possible shared co-author (transliterated differently) and a
   closely related title, from a different country and journal.
 - [GSD III](GSD-III) · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Bührdel, Stach & Böhme 1990](Buhrdel-1990-Hemoglobin-A1-Hypoglycemias-Childhood).
 
 ## Ontology terms
 
