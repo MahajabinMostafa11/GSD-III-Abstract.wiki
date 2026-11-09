@@ -20,6 +20,10 @@ Progressive and adult-onset myopathy; muscle histology and ultrastructure; creat
 
 ## Pages
 
+### Concepts
+
+- [Myopathy in GSD III](Myopathy-In-GSD-III) — What the corpus reports about skeletal muscle involvement in GSD III: the clinical picture, its severity relative to the other muscle glycogenoses, and how little was known early on.
+
 ### Entities
 
 - [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
@@ -28,6 +32,8 @@ Progressive and adult-onset myopathy; muscle histology and ultrastructure; creat
 ### Source summaries
 
 - [Andersen, Metcalf & Di Sant'Agnese 1962 — Muscle glycogen storage disease with unusual features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) — Single case of muscle glycogenosis in a 2.5-year-old with normal amylo-1,6-glucosidase and structurally normal glycogen, proposed as a possible fourth muscle glycogenosis; GSD III was excluded in this patient.
+- [McArdle 1963 — Metabolic myopathies: the glycogenoses affecting muscle, and periodic paralysis](McArdle-1963-Metabolic-Myopathies-Review) — A review whose one surviving passage on type III says the clinical picture is not well defined but appears similar to and milder than type II; the record's main abstract field holds a different paper's text.
+- [Rowland, Fahn & Schotland 1963 — McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase](Rowland-1963-McArdles-Disease-Review) — A review of McArdle's disease whose surviving text is a historical account of its discovery; no GSD III content, and the record's disease assignment is wrong.
 
 ## See also
 

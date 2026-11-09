@@ -6,7 +6,7 @@ up: "[[Theme-Hepatic]]"
 tags: [theme/hepatic, system/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)"]
+sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)"]
 updated: 2026-11-09
 ontology_id: HP:0002240
 ontology_label: Hepatomegaly
@@ -85,6 +85,29 @@ is the functional hepatic defect in type III.
   spontaneous hypoglycemia; **no ingested record yet reports a spontaneous
   fasting glucose value in a GSD III patient**
 
+**C5.** A hepatic glycogenosis can present within hours of birth, with
+hepatomegaly, convulsions and irritability, and run a course of recurrent
+severe acidosis with hypoglycemia and hyperlactataemia.
+- Subtype scope: other-disease — the patient's glycogenosis type was never
+  established, and the clinical picture pointed to type I
+- Supported by: [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect)
+  — one girl, ill at a few hours of age, diagnosed clinically within seven
+  days, with recurrent attacks over the first 18 months
+- Contradicted or complicated by: none ingested
+- Evidence: D — a single case with no values of any kind, and **not an
+  established GSD III case**. Recorded as the severe end of the hepatic
+  glycogenosis presentation, not as a GSD III finding.
+
+**C6.** A severe hepatic glycogenosis can present clinically and biochemically
+as type I and still yield no demonstrable enzyme defect on liver biopsy.
+- Subtype scope: other-disease
+- Supported by: [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect)
+- Contradicted or complicated by: none ingested
+- Evidence: D — one case, and **the record does not name which enzymes were
+  assayed**, so the scope of the negative is unknown. Whether the debranching
+  enzyme was among them — which is what would be needed to exclude type III —
+  is not stated.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
@@ -106,7 +129,13 @@ applied.
   carcinoma are entirely absent from the ingested records so far; the earliest
   patients here are 3 years old.
 - Whether hypoglycemia occurs spontaneously, and how severe it is, as opposed
-  to being demonstrable on provocation (C4).
+  to being demonstrable on provocation (C4). One record reports "profound
+  hypoglycemia" and recurrent acidotic attacks, but in an unclassified patient
+  ([Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect)).
+- **A diagnostic gap the corpus states plainly.** C6 is a case the enzymatic
+  classification could not place at all. It is a caution against reading the
+  classification of this period as complete, and against treating a clinical
+  picture as equivalent to an enzyme diagnosis.
 
 ## Related
 
@@ -116,5 +145,8 @@ applied.
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
   — the attempt to avoid liver biopsy
 - [Glycogenosis classification](Glycogenosis-Classification)
+- [Myopathy in GSD III](Myopathy-In-GSD-III) — the other half of the tissue question
+- [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement)
+- [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
 - [GSD I](GSD-I) — the other hepatic glycogenosis, and the main differential
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

@@ -39,6 +39,7 @@ pages are listed more than once.
 - [Illingworth 1961 — Glycogen storage disease: enzyme defects across 89 cases](Illingworth-1961-Glycogenosis-Classification-89-Cases) — Classification of 89 glycogenosis cases by enzyme defect, with type III assigned to amylo-1,6-glucosidase deficiency, a proposed linkage between the type I and type III loci, and a rejection of subdividing limit dextrinosis.
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
 - [Field, Williams & Kendig 1963 — Leukocyte debranching enzyme in glycogen storage disease](Field-1963-Leukocyte-Debranching-Enzyme) — Leukocyte debranching enzyme measured in a 3-year-old girl with type III glycogenosis and her family against NIH control subjects aged 3 to 45; the record is truncated before any result.
+- [Rowland, Fahn & Schotland 1963 — McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase](Rowland-1963-McArdles-Disease-Review) — A review of McArdle's disease whose surviving text is a historical account of its discovery; no GSD III content, and the record's disease assignment is wrong.
 
 ## Enzyme and mechanisms
 
@@ -70,6 +71,8 @@ pages are listed more than once.
 ### Concepts
 
 - [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III) — What the corpus reports about the liver in GSD III: hepatomegaly, hypoglycemia, liver histology and the hepatic presentation of the disease.
+- [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — Raised blood lipids reported in glycogen storage disease, and what the corpus does and does not establish about them in GSD III.
+- [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement) — Raised serum uric acid, uric acid calculi and other renal findings reported in the glycogenoses.
 
 ### Entities
 
@@ -81,6 +84,7 @@ pages are listed more than once.
 
 - [Eberlein, Illingworth & Sidbury 1962 — Heterogeneous GSD in siblings, and response to a synthetic androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) — Two siblings with different enzyme profiles (one glucose-6-phosphatase deficient, one debrancher deficient), shared erythrocyte debrancher deficiency, a possible heterozygote marker in two relatives, and clinical benefit from long-term Halotestin.
 - [Hug, Krill, Perrin & Guest 1963 — Cori's disease: report of a case](Hug-1963-Coris-Disease-Case-Report) — A 3-year-old girl presenting with hepatomegaly, diagnosed as amylo-1,6-glucosidase deficiency by repeated glucagon tolerance tests, a galactose tolerance test, histology and biochemical tissue analysis.
+- [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
 
 ## Cardiac manifestations
 
@@ -106,6 +110,10 @@ pages are listed more than once.
 
 - **[Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)** — theme hub. Hub for myopathy, exercise physiology, neuropathy and muscle pathology in GSD III.
 
+### Concepts
+
+- [Myopathy in GSD III](Myopathy-In-GSD-III) — What the corpus reports about skeletal muscle involvement in GSD III: the clinical picture, its severity relative to the other muscle glycogenoses, and how little was known early on.
+
 ### Entities
 
 - [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
@@ -114,10 +122,21 @@ pages are listed more than once.
 ### Source summaries
 
 - [Andersen, Metcalf & Di Sant'Agnese 1962 — Muscle glycogen storage disease with unusual features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) — Single case of muscle glycogenosis in a 2.5-year-old with normal amylo-1,6-glucosidase and structurally normal glycogen, proposed as a possible fourth muscle glycogenosis; GSD III was excluded in this patient.
+- [McArdle 1963 — Metabolic myopathies: the glycogenoses affecting muscle, and periodic paralysis](McArdle-1963-Metabolic-Myopathies-Review) — A review whose one surviving passage on type III says the clinical picture is not well defined but appears similar to and milder than type II; the record's main abstract field holds a different paper's text.
+- [Rowland, Fahn & Schotland 1963 — McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase](Rowland-1963-McArdles-Disease-Review) — A review of McArdle's disease whose surviving text is a historical account of its discovery; no GSD III content, and the record's disease assignment is wrong.
 
 ## Other systems
 
 - **[Theme — Other Systems](Theme-Other-Systems)** — theme hub. Hub for bone, dental, endocrine, reproductive, renal, gastrointestinal and other organ involvement in GSD III.
+
+### Concepts
+
+- [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — Raised blood lipids reported in glycogen storage disease, and what the corpus does and does not establish about them in GSD III.
+- [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement) — Raised serum uric acid, uric acid calculi and other renal findings reported in the glycogenoses.
+
+### Source summaries
+
+- [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
 
 ## Diagnosis and biomarkers
 
@@ -154,6 +173,7 @@ pages are listed more than once.
 - [Hers 1963 — α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease)](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe) — Metadata-only: the abstract stored against this record belongs to a different paper, about brain catecholamines, so only the title and bibliographic fields are usable.
 - [Hug, Krill, Perrin & Guest 1963 — Cori's disease: report of a case](Hug-1963-Coris-Disease-Case-Report) — A 3-year-old girl presenting with hepatomegaly, diagnosed as amylo-1,6-glucosidase deficiency by repeated glucagon tolerance tests, a galactose tolerance test, histology and biochemical tissue analysis.
 - [Huijing, Van Creveld & Losekoot 1963 — Leukocyte α-glucosidase in the diagnosis of Pompe's disease](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis) — Extremely low leukocyte α-glucosidase in one patient with generalized glycogen storage disease, proposed as a diagnostic measurement; a truncated passage extends the leukocyte approach to phosphorylase and debranching enzyme deficiency.
+- [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
 
 ## Treatment and management
 
@@ -181,6 +201,7 @@ pages are listed more than once.
 ### Source summaries
 
 - [Wilson & Clark 1960 — Endocardial fibroelastosis with generalized glycogenosis in siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings) — Three siblings with generalized glycogenosis, two with endocardial fibroelastosis at necropsy; the GSD type is not identified in the record.
+- [McArdle 1963 — Metabolic myopathies: the glycogenoses affecting muscle, and periodic paralysis](McArdle-1963-Metabolic-Myopathies-Review) — A review whose one surviving passage on type III says the clinical picture is not well defined but appears similar to and milder than type II; the record's main abstract field holds a different paper's text.
 
 ## Pages with no theme group
 
@@ -191,15 +212,15 @@ None — every content page carries at least one theme group.
 - `status/contested` (1): [Subdivision-Of-Limit-Dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - `status/metadata-only` (3): [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Manners-1961-Case-Of-Limit-Dextrinosis](Manners-1961-Case-Of-Limit-Dextrinosis), [Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis)
 - `status/needs-ontology` (1): [AGL-Gene](AGL-Gene)
-- `status/needs-review` (4): [Andersen-1962-Muscle-Glycogenosis-Unusual-Features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features), [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
+- `status/needs-review` (7): [Andersen-1962-Muscle-Glycogenosis-Unusual-Features](Andersen-1962-Muscle-Glycogenosis-Unusual-Features), [Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect), [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Hers-1963-Alpha-Glucosidase-Deficiency-Pompe](Hers-1963-Alpha-Glucosidase-Deficiency-Pompe), [McArdle-1963-Metabolic-Myopathies-Review](McArdle-1963-Metabolic-Myopathies-Review), [Rowland-1963-McArdles-Disease-Review](Rowland-1963-McArdles-Disease-Review), [Wilson-1960-Endocardial-Fibroelastosis-Siblings](Wilson-1960-Endocardial-Fibroelastosis-Siblings)
 - `status/possible-duplicate` (1): [Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)
 - `status/refuted` (2): [Glucagon-As-Treatment](Glucagon-As-Treatment), [Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)
-- `status/truncated-abstract` (6): [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Field-1963-Leukocyte-Debranching-Enzyme](Field-1963-Leukocyte-Debranching-Enzyme), [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Hug-1963-Coris-Disease-Case-Report](Hug-1963-Coris-Disease-Case-Report), [Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis), [Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates)
+- `status/truncated-abstract` (8): [Chan-1963-Cardiac-Glycogenosis](Chan-1963-Cardiac-Glycogenosis), [Field-1963-Leukocyte-Debranching-Enzyme](Field-1963-Leukocyte-Debranching-Enzyme), [Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates](Hug-1961-Glycogen-Degradation-In-Tissue-Homogenates), [Hug-1963-Coris-Disease-Case-Report](Hug-1963-Coris-Disease-Case-Report), [Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis](Huijing-1963-Leukocyte-Alpha-Glucosidase-Diagnosis), [Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates](Illingworth-1962-Amylo-16-Glucosidase-Assay-Low-MW-Substrates), [McArdle-1963-Metabolic-Myopathies-Review](McArdle-1963-Metabolic-Myopathies-Review), [Rowland-1963-McArdles-Disease-Review](Rowland-1963-McArdles-Disease-Review)
 
 ## Counts
 
-- source-summary pages: **16** (one per ingested corpus record)
-- concept pages: 9
+- source-summary pages: **19** (one per ingested corpus record)
+- concept pages: 12
 - treatment pages: 2
 - entity pages: 7
 - theme hubs: 10

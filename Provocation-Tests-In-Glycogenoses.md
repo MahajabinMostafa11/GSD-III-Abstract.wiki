@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513"]
+sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)"]
 updated: 2026-11-09
 ---
 
@@ -145,6 +145,19 @@ of type III.
   no interpretation and no rationale appears anywhere in the ingested corpus.
   This claim records only that the test was used.
 
+**C12.** An abnormal provocation result does not establish an enzyme defect:
+adrenalin and glucagon both failed to raise blood sugar, and galactose
+conversion appeared impaired, in a patient in whom liver biopsy showed **no
+demonstrable enzyme defect**.
+- Subtype scope: other-disease — the patient's glycogenosis type was never
+  established
+- Supported by: [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect)
+- Contradicted or complicated by: none ingested. The force of the claim is
+  limited by the record not naming which enzymes were assayed.
+- Evidence: D — a single case, every finding qualitative. It is a **negative**
+  result for the specificity of these tests, and alongside C1 it is the second
+  such case in the corpus.
+
 **C11.** Functional testing was used alongside enzyme assay in the diagnosis of
 limit dextrinosis.
 - Subtype scope: unspecified
@@ -181,9 +194,28 @@ not have a debrancher defect at all.
   fasted — and those are the only protocol numbers the corpus supplies.
 - **No numerical thresholds, and no sensitivity or specificity**, from any
   record. "Normal rise" is nowhere defined.
-- **The galactose tolerance test is a loose end.** It appears once, in
-  [Hug 1963](Hug-1963-Coris-Disease-Case-Report), with no dose, response or
-  rationale, and nowhere else in the ingested corpus.
+- **The galactose tolerance test is a loose end.** It appears in
+  [Hug 1963](Hug-1963-Coris-Disease-Case-Report) as one of four diagnostic
+  methods, and in
+  [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect)
+  as an "apparent inability to convert galactose to glucose". **Neither record
+  states a dose, a measured response, or how the result is interpreted**, so
+  what the test shows remains unknown in this corpus.
+- **Specificity is the recurring problem.** Two of the ingested records report
+  abnormal provocation results in patients who did **not** have a debranching
+  enzyme defect — one with a normal enzyme assay
+  ([Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features)) and one
+  with no demonstrable defect at all
+  ([Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect)).
+  Against that, two records report the tests tracking the enzyme defect
+  faithfully ([Hug 1962](Hug-1962-Glucagon-Tolerance-Test),
+  [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD)). Both sides
+  are small and uncontrolled; the corpus does not settle it.
+- **Adrenalin joins glucagon and epinephrine as a challenge agent** in
+  [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect).
+  The corpus uses "adrenalin" and "epinephrine" for what is presumably the same
+  agent; each page keeps its own paper's word, and no record states a dose for
+  either.
 - Hug names one failure mode of his own test: **moderate**
   glucose-6-phosphatase deficiency gives equivocal results.
 - C1 and C2 both come from non-debrancher patients, so for the

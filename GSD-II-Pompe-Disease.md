@@ -58,6 +58,9 @@ claims live on the pages of the papers that made them.
   extremely low **leukocyte** α-glucosidase in one patient, proposed as a
   diagnostic test, with the approach extended in a truncated passage to
   debranching enzyme deficiency.
+- [McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review) — type II is the
+  comparator against which the type III muscle picture is called "similar
+  although milder".
 
 ## See also
 
@@ -66,5 +69,7 @@ claims live on the pages of the papers that made them.
 - [Endocardial fibroelastosis](Endocardial-Fibroelastosis)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+- [Myopathy in GSD III](Myopathy-In-GSD-III) — type II is the comparator there
+- [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
   [Theme — Cardiac Manifestations](Theme-Cardiac)

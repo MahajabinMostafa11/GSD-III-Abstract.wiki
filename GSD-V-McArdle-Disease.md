@@ -41,10 +41,17 @@ claims live on the pages of the papers that made them.
   truncated passage names "disease due to phosphorylase deficiency" as one
   target of leukocyte enzyme testing. The record does not say whether muscle or
   liver phosphorylase is meant, so this is a candidate link only.
+- [Rowland 1963](Rowland-1963-McArdles-Disease-Review) — a review of this
+  disease: McArdle's single 1951 case, an eight-year gap, then two 1959 reports
+  that established the enzyme defect. Assigned to type III by the corpus, which
+  is wrong.
+- [McArdle 1963](McArdle-1963-Metabolic-Myopathies-Review) — the same year's
+  review of the muscle glycogenoses by the clinician this disease is named for.
 
 ## See also
 
 - [GSD III](GSD-III) · [Glycogenosis classification](Glycogenosis-Classification)
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
+- [Myopathy in GSD III](Myopathy-In-GSD-III)
 - [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

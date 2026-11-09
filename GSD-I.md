@@ -50,6 +50,11 @@ claims live on the pages of the papers that made them.
 - [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD) — raised
   fasting blood lactate, a modest glucose rise and a marked lactate rise after
   glucagon; glucagon treatment failed in 2 such patients.
+- [Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) —
+  a newborn whose severity, profound hypoglycemia, hyperlactataemia,
+  hyperlipemia, failed adrenalin and glucagon responses and impaired galactose
+  conversion all suggested type I, and in whom **no enzyme defect was
+  demonstrated** on liver biopsy.
 
 ## See also
 
@@ -59,6 +64,8 @@ claims live on the pages of the papers that made them.
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin)
 - [Glucagon as treatment](Glucagon-As-Treatment)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement)
+- [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
   [Theme — Hepatic Manifestations](Theme-Hepatic)
