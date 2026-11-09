@@ -406,5 +406,8 @@ subtype distinction and treat type III as one group.
   broad review, metadata-only
 - [Hübner 1984](Hubner-1984-Morphology-Metabolic-Myopathies) — a
   German review of metabolic myopathy morphology
+- [Lemonnier 1984](Lemonnier-1984-Genetic-Heterogeneity-Diagnosis-Hepatic-Glycogenoses)
+  — a further enzyme-based classificatory review of four hepatic GSD
+  types
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

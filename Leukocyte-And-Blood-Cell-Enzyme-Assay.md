@@ -344,6 +344,9 @@ tissue.
 - [Fellows 1983](Fellows-1983-Type-III-Liver-Disease-Adults-Atypical-Histology)
   — electron microscopy of leukocytes for excess glycogen, a structural
   rather than enzymatic diagnostic aid
+- [Lemonnier 1984](Lemonnier-1984-Genetic-Heterogeneity-Diagnosis-Hepatic-Glycogenoses)
+  — direct corroboration that enzyme assay is the only reliable
+  diagnosis, with a tissue-heterogeneity caveat
 
 ## Related
 
