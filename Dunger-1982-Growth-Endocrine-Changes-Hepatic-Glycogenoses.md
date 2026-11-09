@@ -109,6 +109,10 @@ defect.
 
 ## Connections
 
+- [Dunger 1984](Dunger-1984-Patterns-Growth-Hepatic-Glycogenoses) — the
+  same first author's 1984 longitudinal growth-pattern study, with a
+  much larger type III cohort (13 vs. 3 patients) and a favorable
+  long-term growth-velocity and final-height finding.
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
   — a well-powered, multi-hormone account of growth retardation spanning
   type III, converging with and substantially extending

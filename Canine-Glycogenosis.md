@@ -56,6 +56,9 @@ debrancher-deficiency mechanism.
 - [Mochizuki 1977](Mochizuki-1977-Glycogen-Storage-Disease-Dogs) — a third,
   independent canine report (Japan, 1977), metadata-only, whose own title
   marks the type III identification as uncertain ("III?").
+- [Walvoort 1983](Walvoort-1983-GSD-Animal-Models-Review) — an independent
+  external review confirming the dog as the established spontaneous
+  animal counterpart of human GSD III.
 
 ## What the corpus does not establish
 
