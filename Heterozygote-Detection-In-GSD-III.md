@@ -251,6 +251,18 @@ detect heterozygous carriers of type III disease.
   the title's finding is unambiguous, but no values, sensitivity, or
   patient count are recoverable.
 
+**C15.** Parents of type IIIA patients can be identified as carriers by
+immunoblot: the parents of 2 affected children showed an intermediate
+level of debranching enzyme protein, consistent with the presumed
+heterozygote state — a fourth, protein-based carrier-detection route.
+- Subtype scope: iiia
+- Supported by: [Ding, de Barsy, Brown, Coleman & Chen 1990](Ding-1990-Immunoblot-Subtypes-GSD-III)
+- Contradicted or complicated by: none ingested; a fourth independent
+  carrier-detection route after C12's fibroblast method, C13's urinary
+  tetrasaccharide method, and C14's erythrocyte assay
+- Evidence: C — only 2 parent pairs, categorical ("intermediate") rather
+  than a quantitative cutoff.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.

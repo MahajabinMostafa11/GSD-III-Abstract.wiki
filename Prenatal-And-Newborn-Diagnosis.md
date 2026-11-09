@@ -123,6 +123,21 @@ assay; the type III case's result is not recoverable from the abstract.
 - Evidence: D — truncated before the type III case's result; only one
   case, no value, protocol, or pregnancy outcome recoverable.
 
+**C8.** Immunoblot of cultured amniotic fluid cells — detecting the
+debranching enzyme protein directly, rather than measuring its
+activity — correctly predicted an unaffected fetus in a pregnancy at
+risk for type IIIA, a prediction confirmed postnatally: a second,
+protein-based route to prenatal diagnosis alongside C3's
+activity-based result.
+- Subtype scope: IIIa
+- Supported by: [Ding, de Barsy, Brown, Coleman & Chen 1990](Ding-1990-Immunoblot-Subtypes-GSD-III)
+- Contradicted or complicated by: none ingested; independent of, and
+  consistent with, [Besley 1983](Besley-1983-Amylo-16-Glucosidase-Cultured-Cells-Prenatal)'s
+  activity-based result (C3)
+- Evidence: B — one pregnancy, but with a postnatal outcome confirming
+  the prenatal prediction, and backed by the same paper's 41-patient
+  subtype-level immunoblot validation.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. For GSD III as a whole, the

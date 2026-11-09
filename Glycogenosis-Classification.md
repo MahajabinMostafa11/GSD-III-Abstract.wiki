@@ -307,10 +307,24 @@ definitive diagnosis.
 - Evidence: D — a review-style survey; no type-III-specific criteria survive
   in the record.
 
+**C23.** Among 41 GSD III patients classified by immunoblot, the large
+majority (31) had disease affecting both liver and muscle (type IIIA);
+a minority had liver-only disease (4, type IIIB) or an isolated
+transferase deficiency with retained glucosidase activity (3, type
+IIID); 3 patients' muscle status was unknown.
+- Subtype scope: mixed-reported — 31 IIIA, 4 IIIB, 3 IIID, 3 unknown
+- Supported by: [Ding, de Barsy, Brown, Coleman & Chen 1990](Ding-1990-Immunoblot-Subtypes-GSD-III)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a single-center cohort of 41, so proportions may not
+  generalize to the population at large, but methodologically direct
+  (protein-level) subtyping, not a clinical estimate.
+
 ## Evidence by subtype
 
-**IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above predate the
-subtype distinction and treat type III as one group.
+**IIIa, IIIb, IIIc, IIId:** C23 now gives a protein-level subtype
+breakdown (31 IIIA, 4 IIIB, 3 IIID, 3 unknown, of 41 patients), the
+first in this wiki to classify a sizeable cohort by subtype rather than
+treating type III as one group. No type IIIc patients are reported.
 
 ## Open questions and disputes
 

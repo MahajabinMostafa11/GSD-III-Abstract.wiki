@@ -95,7 +95,7 @@ the Web of Science record explicitly flags `has_abstract: N`.
   the corpus's protein-level (rather than gene-level) debrancher work.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Ding, de Barsy, Brown, Coleman & Chen 1990](Ding-1990-Immunoblot-Subtypes-GSD-III).
 
 ## Ontology terms
 

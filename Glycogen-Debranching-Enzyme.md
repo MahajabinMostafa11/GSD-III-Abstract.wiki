@@ -145,6 +145,27 @@ catalytically inactive.
   molecular weights (164,000 human vs. 160,000 porcine) differ slightly,
   unresolved in either record.
 
+**C9.** The debranching enzyme is a single 160-kDa protein band on
+immunoblot across many human and porcine tissues, and its presence or
+absence tracks the IIIA/IIIB/IIID subtype split at the protein level:
+IIID patients (transferase-only deficiency, glucosidase retained) have
+nearly normal amounts of the protein, while IIIA and IIIB patients
+(both activities deficient) have the protein absent or greatly reduced,
+in 41 patients overall.
+- Subtype scope: mixed-reported — 31 IIIA, 4 IIIB, 3 IIID, 3 unknown
+  muscle status, of 41 total
+- Supported by: [Ding, de Barsy, Brown, Coleman & Chen 1990](Ding-1990-Immunoblot-Subtypes-GSD-III)
+  — confirms and extends C8's null-allele finding (He et al. 1987;
+  Besley 1983) to a 41-patient, subtype-resolved immunoblot survey, and
+  confirms the 160-kDa (porcine antibody) band this page's C8 already
+  flagged against the 164,000 human-immunoprecipitation figure
+- Contradicted or complicated by: none ingested; the 160 vs. 164 kDa
+  discrepancy noted under C8 persists, now also attached to a larger
+  cohort
+- Evidence: B — 41 patients, categorical ("nearly normal," "absent,"
+  "greatly reduced") rather than quantitative CRM values, and 3
+  patients left unclassified by muscle status.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above treat type III
