@@ -372,6 +372,20 @@ all elements of the nerve, including the axons themselves.
 - Evidence: D — one patient, descriptive electron microscopy with no
   quantification or nerve conduction values.
 
+**C24.** The ischemic forearm exercise test (serum ammonia and lactate
+response), with normal limits established in 23 subjects, distinguishes
+type III patients lacking muscle debrancher enzyme activity from other
+causes of weakness, fatigue or cramps.
+- Subtype scope: unspecified
+- Supported by: [Pact et al. 1986](Pact-1986-Ischemic-Exercise-Test-Normal-Adults-Weakness-Cramps)
+  — among 70 symptomatic patients evaluated, the test also identified 5
+  with glycolytic or purine-metabolism defects
+- Contradicted or complicated by: none ingested
+- Evidence: C — a well-powered normal-range study (23 subjects) applied
+  to a sizeable symptomatic cohort (70 patients), but the number of type
+  III patients identified and their specific ammonia/lactate pattern are
+  not stated.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted
