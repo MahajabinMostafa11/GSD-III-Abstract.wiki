@@ -3,10 +3,10 @@ type: concept
 title: "Leukocyte and blood cell enzyme assay"
 description: "Measuring debranching enzyme and related activities in leukocytes and erythrocytes instead of liver or muscle biopsy, as a route to diagnosis and carrier detection."
 up: "[[Theme-Diagnosis-And-Biomarkers]]"
-tags: [theme/diagnosis, theme/genetics, subtype/unspecified]
+tags: [theme/diagnosis, theme/genetics, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: active
-sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008"]
+sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009"]
 updated: 2026-11-09
 ---
 
@@ -176,6 +176,50 @@ non-specificity problem of C8.
 - Evidence: C — the design difference is real and visible in the two records;
   the advantage it confers is reasoning, not a measured comparison.
 
+**C13.** The leucocyte assay has a stated normal range: **0.12–0.80 mU/mg
+protein**, for the overall activity of the debranching-enzyme system measured
+as glucose production from phosphorylase limit dextrin.
+- Subtype scope: not applicable — a reference range
+- Supported by: [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study)
+- Contradicted or complicated by: none ingested
+- Evidence: C — **the only numerical reference range anywhere in the ingested
+  corpus**, with units. How many normal subjects established it is not stated,
+  and the range spans close to sevenfold, which bears on everything built on
+  top of it.
+
+**C14.** A **new, simplified** method for the leucocyte assay gives essentially
+the same results as the previously described method.
+- Subtype scope: not applicable
+- Supported by: [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study)
+- Contradicted or complicated by: none ingested
+- Evidence: C — a method-agreement result, which is the strongest internal
+  control in any assay study in the corpus. **Neither method is described in
+  the record**, so the agreement cannot be interpreted further.
+
+**C15.** For **carrier detection** the leucocyte assay is contested: one study
+separates carriers at about 50% of normal, one finds all 31 relatives normal,
+and one finds an affected patient reading in the carrier range.
+- Subtype scope: unspecified
+- Supported by: [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes)
+  — carriers at a mean of about 50% of normal, leucocytes the better fraction
+- Contradicted or complicated by:
+  [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study) — all
+  31 relatives within the normal range, by two agreeing methods; and
+  [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study) —
+  **an affected patient whose leucocyte activity fell "more in the range
+  thought to be characteristic of heterozygotes"** while his liver and muscle
+  enzyme was markedly reduced, with the parents showing reduced leucocyte but
+  normal muscle activity. That record is the most direct challenge to reading a
+  leucocyte value as a tissue-wide result. The three positions are set out side
+  by side with their samples on
+  [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
+- Evidence: C — the dispute is real and unresolved in the corpus. **For
+  diagnosing affected patients the assay's record is better**: it settled two
+  decades-old misdiagnoses in
+  [Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults).
+  Diagnosing the affected and detecting carriers are different problems, and
+  this page keeps them apart.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -192,9 +236,20 @@ tissue.
 
 ## Open questions and disputes
 
-- **Resolved, so far as this corpus goes: leukocytes, and the radiolabel
-  method.** C10 and C11 answer the tissue and method questions that the
-  1962–1966 records raised and could not settle.
+- **Partly resolved, then reopened.** C10 and C11 answer the tissue and method
+  questions for carrier detection — leucocytes, radiolabel — and then
+  [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study)
+  reports that **no** leucocyte method detects carriers at all, in 31
+  relatives. See C15 and the dispute table on
+  [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III).
+- **The assay works better for diagnosis than for carriers.** Every ingested
+  record in which blood cell enzyme measurement **decided** something concerned
+  an **affected** patient. Every record in which it is contested concerns
+  **carriers**.
+- **The reference range may be the real problem.** C13's range spans close to
+  sevenfold, and a carrier at half of normal falls inside it. Whether the
+  disagreement is about measurement or about where normal ends is not addressed
+  by any record.
 - **Does it work?** One record shows it **deciding** a diagnosis
   ([Van Creveld & Huijing 1964](VanCreveld-1964-Differential-Diagnosis-Two-Adults)),
   but no ingested record reports the sensitivity, specificity, reference range

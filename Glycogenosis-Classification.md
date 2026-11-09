@@ -274,6 +274,8 @@ subtype distinction and treat type III as one group.
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
+- [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — where
+  the 1967-1968 dispute over carrier detection is set out
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease) ·

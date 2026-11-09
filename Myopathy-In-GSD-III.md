@@ -6,7 +6,7 @@ up: "[[Theme-Muscle-And-Neuromuscular]]"
 tags: [theme/muscle, system/muscle, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002"]
+sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009"]
 updated: 2026-11-09
 ontology_id: HP:0003198
 ontology_label: Myopathy
@@ -79,7 +79,12 @@ in liver.
 - Contradicted or complicated by: [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme),
   whose introduction describes type III as a lack of **hepatic** debranching
   enzyme. That is a difference of framing in a one-sentence introduction, not a
-  measured contradiction, but it is the open question of this period.
+  measured contradiction, but it is the open question of this period. Also
+  complicated by [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study),
+  which reports the enzyme **markedly reduced in both liver and muscle** in an
+  affected patient while his parents had reduced leucocyte but **normal
+  muscle** activity — so the tissue distribution differs between homozygote and
+  heterozygote.
 - Evidence: C — reported in more than one record, with no assay method, value
   or reference range anywhere
 

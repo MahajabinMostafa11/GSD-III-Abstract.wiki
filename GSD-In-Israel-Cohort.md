@@ -5,7 +5,7 @@ description: "The patient series and investigator group behind a run of 1966-196
 up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/genetics, population/israel, subtype/unspecified]
 lifecycle: seed
-sources: ["PMID:5317551", "PMID:5317552", "10.1542/peds.38.1.111", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)"]
+sources: ["PMID:5317551", "PMID:5317552", "10.1542/peds.38.1.111", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)"]
 updated: 2026-11-09
 ---
 
@@ -59,6 +59,21 @@ generalized glycogenosis with acid maltase deficiency.
   argument and the proposed induction test.
 - [Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — the
   companion report of the same finding in two cases.
+
+- [Chayoth & Moses 1968](Chayoth-1968-Limit-Dextrinosis-Letter) — a one-page
+  **letter** titled "Limit dextrinosis" in the Journal of Pediatrics, in the
+  volume after that journal carried
+  [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study).
+  Possibly a reply; the record carries no text.
+
+## The dispute this cohort is part of
+
+This group's 1967 carrier-detection result is one of three positions the corpus
+holds on whether heterozygotes can be identified at all. The other two come
+from a three-generation American family study and from a 31-relative Dutch
+study that found no carriers. The three are set out side by side on
+[Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III), and
+the corpus does not settle between them.
 
 ## See also
 

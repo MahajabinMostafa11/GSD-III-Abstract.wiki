@@ -5,7 +5,7 @@ description: "The gene encoding the glycogen debranching enzyme; biallelic loss-
 up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, status/needs-ontology]
 lifecycle: seed
-sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)"]
+sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)"]
 updated: 2026-11-09
 ---
 
@@ -41,6 +41,23 @@ which is what a recessive defect in a single gene predicts, and the first
 ingested measurement consistent with it. The study reports no sample size or
 dispersion, and its authors limit the test to separating carriers from normals
 "on a statistical basis"; see
+[Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III).
+
+**Inheritance.** [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study)
+traced a family across three generations — carrier-level enzyme activity in
+both the maternal and the paternal grandfather, normal levels in both
+grandmothers, reduced leucocyte activity in both parents, plus assays in 8
+further relatives — and concluded the pattern "would be most consistent with a
+simple Mendelian recessive mode of inheritance … in this patient". Both
+qualifications are theirs.
+
+**And a complication for every enzyme-based pedigree.** The same paper reports
+**tissue variability in the expression of both the homozygous and the
+heterozygous state**: the affected patient's leucocyte activity fell in the
+carrier range while his liver and muscle were markedly reduced, and the
+parents' leucocyte activity was reduced while their muscle activity was normal.
+"The reasons for such findings are not apparent," the authors write. Whether
+carriers can be identified at all is contested in the corpus — see
 [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III).
 
 **A structural-versus-regulatory distinction was drawn before either gene was

@@ -6,7 +6,7 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, theme/diagnosis]
 lifecycle: active
 evidence: C
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Degradation of glycogen in tissues from generalized glycogen storage disease", "PMID:14485050", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "10.1172/JCI104561", "PMID:5317552", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(67)80077-5"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Degradation of glycogen in tissues from generalized glycogen storage disease", "PMID:14485050", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "10.1172/JCI104561", "PMID:5317552", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(67)80077-5", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)"]
 updated: 2026-11-09
 ---
 
@@ -150,9 +150,22 @@ here may be read as subtype-specific.
   18 cases of limit dextrinosis — but **the record is truncated exactly where
   those 18 results would be**. No reference range, cut-off or discriminating
   performance is available from any ingested record.
-- **Every clinical record still reports activity as a label, not a number.**
-  "Normal", "diminished", "marked deficiency" and "moderate diminution" appear
-  without values, methods or thresholds.
+- **One reference range finally appears**, in 1968: **0.12–0.80 mU/mg
+  protein** for the overall activity of the debranching-enzyme system in
+  leucocytes, measured as glucose production from phosphorylase limit dextrin
+  ([Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study)).
+  It spans close to sevenfold, and a carrier value at half of normal falls
+  inside it — which is one reason carrier detection is contested.
+- **The enzyme's expression varies by tissue within an individual.**
+  [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study) found
+  activity markedly reduced in liver and muscle in a patient whose **leucocyte**
+  activity read in the heterozygote range, and reduced leucocyte with **normal
+  muscle** activity in his parents. The authors state that "the reasons for
+  such findings are not apparent". **No tissue's result may be taken to stand
+  for another's.**
+- **Every other clinical record still reports activity as a label, not a
+  number.** "Normal", "diminished", "marked deficiency" and "moderate
+  diminution" appear without values, methods or thresholds.
 - The substrate names "Fast B5", "Slow B6" and "B4" are used without definition
   in their source record, so the chemistry is recorded as quoted and not
   reinterpreted.

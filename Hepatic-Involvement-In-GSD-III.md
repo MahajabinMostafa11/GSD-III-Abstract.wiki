@@ -6,7 +6,7 @@ up: "[[Theme-Hepatic]]"
 tags: [theme/hepatic, system/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418"]
+sources: ["10.1056/NEJM196301172680301", "PMID:13955513", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14117401", "10.2337/diab.14.6.333", "PMID:14237418", "10.1016/s0022-3476(68)80311-7", "PMID:5236009"]
 updated: 2026-11-09
 ontology_id: HP:0002240
 ontology_label: Hepatomegaly
@@ -53,7 +53,10 @@ deficiency.
   [Illingworth 1961](Illingworth-1961-Glycogenosis-Classification-89-Cases) —
   type III assigned to debranching enzyme deficiency on tissue assay;
   [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme) — describes type III in
-  its introduction as resulting from a lack of **hepatic** debranching enzyme
+  its introduction as resulting from a lack of **hepatic** debranching enzyme;
+  [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study) —
+  amylo-1,6-glucosidase **markedly reduced in liver and muscle** in the index
+  patient
 - Contradicted or complicated by: none ingested, though the records disagree on
   whether the deficiency is specifically hepatic. Eberlein reports it in muscle
   as well, and [Kahana 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase)
@@ -173,6 +176,12 @@ applied.
 - **Is the deficiency hepatic, or general?** Records of the same period frame
   it differently (C2). This is the unresolved question that the subtype
   distinction later answers, and the corpus as ingested does not answer it.
+- **And the enzyme's expression varies by tissue within one person.**
+  [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study) found
+  markedly reduced liver and muscle activity in a patient whose leucocyte
+  activity read as a carrier's, and normal muscle activity in parents whose
+  leucocyte activity was reduced. **No single tissue stands for the others**,
+  which bears on every tissue-based claim on this page.
 - **No quantitative hepatic data exists in the corpus yet** — no liver size,
   glycogen content, transaminase, bilirubin or histology. Every hepatic claim
   above is qualitative.

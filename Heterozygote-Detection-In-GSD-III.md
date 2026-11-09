@@ -3,10 +3,10 @@ type: concept
 title: "Heterozygote detection in GSD III"
 description: "Attempts in the corpus to identify carriers of the debranching enzyme defect, and the markers proposed for it."
 up: "[[Theme-Genetics-And-AGL]]"
-tags: [theme/genetics, theme/diagnosis, subtype/unspecified]
+tags: [theme/genetics, theme/diagnosis, subtype/unspecified, status/contested]
 evidence: C
-lifecycle: active
-sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "PMID:5317551"]
+lifecycle: contested
+sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "PMID:5317551", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "WOS:A1968A557100007", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)"]
 updated: 2026-11-09
 ---
 
@@ -18,24 +18,31 @@ biochemically, and on what measurement.
 ## Overview
 
 [GSD III](GSD-III) is recessive, so unaffected parents and siblings are
-expected to be carriers, and the early corpus looks for a measurable trace of
-that carrier state. The first attempts use **indirect** markers: erythrocyte
-glycogen at twice normal in two relatives of one family, which the authors
-call only "suggestive"
-([Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)), and a
-family study whose results the corpus truncates
+expected to be carriers, and the corpus spends a decade looking for a
+measurable trace of that carrier state. The problem is stated plainly by one of
+the investigators: genetic studies are "hampered by the obvious difficulty of
+obtaining tissue from apparently healthy relatives for enzyme assays"
+([Wallis 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood)).
+Everything on this page is an attempt to get round that.
+
+The early attempts use **indirect** markers — erythrocyte glycogen at twice
+normal in two relatives, which the authors call only "suggestive"
+([Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen)) — or are
+truncated before their results
 ([Field 1963](Field-1963-Leukocyte-Debranching-Enzyme)).
 
-**[Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes)
-settles it**, by measuring the enzyme itself rather than a surrogate. In
-families with diagnosed type III disease, carriers averaged about **50% of
-normal** debranching enzyme activity — the value a recessive single-gene defect
-predicts — and the comparison of two tissues against two methods identified
-**leukocytes with U-C14-glucose incorporation** as the best combination.
+**Then, in 1967–1968, three papers reach three different answers, and the
+disagreement is explicit.** This page is `lifecycle: contested` for that
+reason, and the dispute is set out under Open questions rather than resolved.
 
-The page is graded **C**. The result is specific and quantified, but the study
-reports **no sample size, no dispersion and no normal reference range**, and its
-authors limit the test to separating groups "on a statistical basis".
+| Position | Record | Sample | Finding |
+|---|---|---|---|
+| Carriers **are** detectable in leucocytes | [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes) | families, **number not stated** | mean carrier activity ~**50% of normal**; leucocytes beat erythrocytes, U-C14-glucose beats limit dextrin |
+| Carriers are detectable, **but the tissue result can mislead** | [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study) | **15 people**, three generations | carriers found in both grandfathers and both parents — **and the affected patient's leucocyte value fell in the carrier range** |
+| Carriers are **not** detectable | [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study) | **31 relatives** | **all** within the normal range, **0.12–0.80 mU/mg protein**, by two methods that agreed |
+
+The page is graded **C**. There is real quantitative work on both sides and no
+basis in the corpus for preferring one.
 
 ## Claims
 
@@ -114,16 +121,95 @@ limit dextrin.
   which is the most useful methodological result in the batch. **The comparison
   is reported without any of the figures behind it.**
 
+**C7.** Carrier status in GSD III **cannot** be detected by leucocyte
+debranching-enzyme activity: all 31 relatives of affected patients fell within
+the normal range of 0.12–0.80 mU/mg protein.
+- Subtype scope: unspecified
+- Supported by: [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study)
+  — the largest family sample in the corpus, with **two assay methods that
+  gave essentially the same results**, and the corpus's **only stated reference
+  range**
+- Contradicted or complicated by: **C5 and C6 directly**, and by C8 below. The
+  authors state their finding is "in contrast with" other reports and **the
+  record is truncated before naming them.**
+- Evidence: C — 31 relatives and an internal two-method control make this the
+  most robust single study on the page. Held at C because **the relatives'
+  relationships are not stated**: 31 relatives of unspecified degree is a
+  weaker test than 31 obligate carriers, and if few were parents a negative
+  result follows without the method being at fault.
+
+**C8.** The enzyme deficiency is expressed **variably across tissues**, in
+affected patients as well as in carriers — so a single tissue's result can
+misclassify.
+- Subtype scope: unspecified
+- Supported by: [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study)
+  — an affected patient whose liver and muscle enzyme was markedly reduced but
+  whose **leucocyte** activity was "more in the range thought to be
+  characteristic of heterozygotes"; parents with reduced leucocyte activity but
+  **normal muscle** activity, normal hepatic activity in the father and
+  "probably reduced" in the mother
+- Contradicted or complicated by: none ingested, and the authors add that
+  **"the reasons for such findings are not apparent."**
+- Evidence: C — one family of 15, with **no values and no reference range**, so
+  the central comparison cannot be audited. **This is the claim most likely to
+  reconcile the dispute**, since overlapping tissue-variable ranges would
+  explain both a 50% mean and a failure to separate individuals.
+
+**C9.** Inheritance in GSD III is most consistent with a simple Mendelian
+recessive pattern.
+- Subtype scope: unspecified
+- Supported by: [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study)
+  — carrier-level activity in both the maternal and the paternal grandfather,
+  normal levels in both grandmothers, reduced leucocyte activity in both
+  parents, plus leucocyte assays in 8 further relatives;
+  [Chayoth 1967](Chayoth-1967-Debrancher-Enzyme-Blood-Cells-Heterozygotes) — a
+  mean carrier activity of ~50% of normal, which is what a recessive
+  single-gene defect predicts
+- Contradicted or complicated by: C7, in that carriers identified by a
+  contested method make a pedigree only as reliable as that method. The
+  Williams & Field authors limit their own conclusion to **"would be most
+  consistent with"** and **"in this patient"**.
+- Evidence: C — two independent lines converging on the expected pattern, both
+  from single families or unstated samples, with no values in one and no sample
+  size in the other
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.
 
 ## Open questions and disputes
 
-- **Can an individual be classified, or only a group?** This is the live
-  question. The 50% mean is a group statistic and its authors say so. Without
-  dispersion or an overlap figure, **a single person's leukocyte result cannot
+- **The central dispute: is carrier detection possible at all?** Three papers,
+  three answers, set out in the table above. **The corpus does not settle it**,
+  and this wiki does not either.
+  - The strongest case **for** is Chayoth's quantified 50% mean plus Williams &
+    Field's pedigree, in which carrier-level activity tracked correctly through
+    two grandfathers.
+  - The strongest case **against** is Huijing's 31 relatives, all normal, by
+    two methods that agreed, with a stated reference range.
+  - **A possible reconciliation the records do not make.** Huijing's normal
+    range, 0.12–0.80 mU/mg protein, spans close to sevenfold. A carrier value
+    at ~50% of normal would sit comfortably inside a range that wide, so the
+    two results may be arithmetically compatible, with the real disagreement
+    being whether the normal range is drawn too broadly. Williams & Field's
+    tissue variability (C8) would predict exactly such overlap. **This is
+    reasoning about the published numbers, not a finding**, and no ingested
+    record proposes it.
+  - **Huijing's "in contrast with the…" is cut off** in the record, so we do not
+    even have the authors' own account of whom they were disagreeing with.
+  - A one-page **letter** titled "Limit dextrinosis" appeared in the Journal of
+    Pediatrics later in 1968, from the authors of the opposing study
+    ([Chayoth & Moses 1968](Chayoth-1968-Limit-Dextrinosis-Letter)), in the
+    volume after Williams & Field's paper. It may be a reply; **the record
+    carries no text.**
+- **Can an individual be classified, or only a group?** Even on the favourable
+  reading, the 50% mean is a group statistic and its authors say so. Without
+  dispersion or an overlap figure, **a single person's leucocyte result cannot
   be called carrier or normal from anything in this corpus.**
+- **"Overall activity of the system" versus amylo-1,6-glucosidase
+  specifically.** Huijing measures the former; other records assay the latter.
+  Whether these are the same measurement is not addressed by any record, and it
+  is a candidate explanation for the disagreement.
 - **What is a normal erythrocyte glycogen level?** No ingested record states
   one, so "twice normal" has no anchor in this wiki yet.
 - Whether the elevation in C1 tracks the debranching enzyme defect, the
