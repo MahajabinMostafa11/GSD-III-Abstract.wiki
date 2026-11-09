@@ -153,4 +153,4 @@ unclassified, or comparator cases.
 - [Theme — Hepatic Manifestations](Theme-Hepatic)
 
 - [Hematologic findings in GSD III](Hematologic-Findings-In-GSD-III)
-- Further papers (passing mentions, no distinct claim): [Greene 1982](Greene-1982-Glycogen-Storage-Disease-Review), [Shimizu, Mineo, Tarui et al. 1987](Shimizu-1987-Myogenic-Hyperuricemia-Scholar-Record), [Kao, Coleman & Pizzo 1980](Kao-1980-Bleeding-Diathesis-GSD-I-Platelet-Aggregation), [Miller, Stanley & Gates 1979](Miller-1979-Radiography-Glycogen-Storage-Diseases).
+- Further papers (passing mentions, no distinct claim): [Hisatome et al. 1990](Hisatome-1990-Excess-Purine-Degradation-Hyperthyroidism), [Greene 1982](Greene-1982-Glycogen-Storage-Disease-Review), [Shimizu, Mineo, Tarui et al. 1987](Shimizu-1987-Myogenic-Hyperuricemia-Scholar-Record), [Kao, Coleman & Pizzo 1980](Kao-1980-Bleeding-Diathesis-GSD-I-Platelet-Aggregation), [Miller, Stanley & Gates 1979](Miller-1979-Radiography-Glycogen-Storage-Diseases).
