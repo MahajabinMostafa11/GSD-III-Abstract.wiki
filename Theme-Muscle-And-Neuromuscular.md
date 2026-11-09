@@ -26,6 +26,7 @@ Progressive and adult-onset myopathy; muscle histology and ultrastructure; creat
 
 ### Entities
 
+- [Canine glycogenosis](Canine-Glycogenosis) — Spontaneous glycogen storage disease in dogs, as reported in the corpus's veterinary records; the earliest animal material bearing on GSD III.
 - [GSD III (glycogen storage disease III)](GSD-III) — The disease this wiki is about: autosomal recessive deficiency of the glycogen debranching enzyme, MONDO:0009291.
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease) — Glycogen storage disease V, muscle phosphorylase deficiency, the main muscle-glycogenosis differential for GSD III myopathy.
 
@@ -49,6 +50,8 @@ Progressive and adult-onset myopathy; muscle histology and ultrastructure; creat
 - [Miller, Alleyne & Brooks 1972 — Gross cardiac involvement in glycogen storage disease type 3 (full abstract)](Miller-1972-Gross-Cardiac-Involvement-Full-Abstract) — The same 1972 paper as the metadata-only Brooks record, entered a second time with a real abstract: a patient diagnosed with type III during life who died suddenly at home, found at necropsy to have gross cardiac involvement whose relation to death was uncertain.
 - [Lubran 1975 — McArdle's disease: a review](Lubran-1975-McArdles-Disease-Review) — A review of McArdle's disease (skeletal muscle phosphorylase deficiency), its clinical, histological and biochemical features, diagnostic tests, and a proposed primary motoneuron defect; unrelated to GSD III.
 - [Zacks 1975 — Myopathies related to diabetes mellitus and other metabolic diseases](Zacks-1975-Myopathies-Diabetes-Metabolic-Diseases) — A review of diabetic muscle and nerve lesions, noting that types II, III and VII glycogen storage disease are other metabolic diseases with significant muscle pathology, and reviewing myopathy with abnormal mitochondria.
+- [Strande, Rafiquzzaman, Svenkerud & Hauge 1976 — Glycogenosis in the dog](Strande-1976-Glycogenosis-In-The-Dog) — Four German Shepherd dogs, all female, with a generalized glycogenosis: muscular weakness, abdominal distension, hepatomegaly with fibrosis, and glycogen deposition in liver, cardiac/skeletal/smooth muscle and CNS; the clinical and pathological companion paper to Ceh 1976's enzymatic confirmation, judged probably related to type III (Cori's disease).
+- [Strande, Ceh, Svenkerud & Hauge 1976 — Glycogenosis type III in the dog](Strande-1976-Glycogenosis-Type-III-In-The-Dog) — Enzymatic and structural confirmation of the companion clinical paper's dogs: muscle and liver debranching enzyme activity reduced to 0-7% of normal by two independent assay methods, with abnormally short glycogen branches, equivalent to Cori's disease; preliminary data suggest leukocyte-based heterozygote identification may be possible.
 
 ## See also
 

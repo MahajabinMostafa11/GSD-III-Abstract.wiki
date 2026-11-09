@@ -237,5 +237,8 @@ subtype.
   — hepatic collagen content as a further compositional comparator
 - [Chibisov 1976](Chibisov-1976-Five-Cases-Type-III-GSD) — glycogen structure
   differs between confirmed type III patients
+- [Strande/Ceh 1976](Strande-1976-Glycogenosis-Type-III-In-The-Dog) — abnormally
+  short glycogen branches in an independent species, direct structural
+  corroboration of the branch-point mechanism
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

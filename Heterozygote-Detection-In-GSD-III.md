@@ -6,7 +6,7 @@ up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, theme/diagnosis, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: contested
-sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "PMID:5317551", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "WOS:A1968A557100007", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)", "10.1159/000152128", "PMID:5243393", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)", "Studies in Glycogen Storage Disease Type III: Kinetics of Amylo-1, 6-Glucosidase in Human Erythrocytes (Scandinavian Journal of Clinical and Laboratory Investigation 27(3):269-272, 1971)", "10.3109/00365517109080218", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "10.1159/000152716", "PMID:1056894"]
+sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "PMID:5317551", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "WOS:A1968A557100007", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)", "10.1159/000152128", "PMID:5243393", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)", "Studies in Glycogen Storage Disease Type III: Kinetics of Amylo-1, 6-Glucosidase in Human Erythrocytes (Scandinavian Journal of Clinical and Laboratory Investigation 27(3):269-272, 1971)", "10.3109/00365517109080218", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "10.1159/000152716", "PMID:1056894", "10.1186/BF03547929", "PMID:181976"]
 updated: 2026-11-09
 ---
 
@@ -192,6 +192,24 @@ recessive trait.
   heterozygotes.
 - Evidence: C — a clear positive result within a five-enzyme programme across
   three diseases, with **no values, no reference range and no patient count**.
+
+**C11.** In an animal model (canine), a preliminary leukocyte debranching
+enzyme assay may permit heterozygote identification.
+- Subtype scope: non-human
+- Supported by: [Strande/Ceh 1976](Strande-1976-Glycogenosis-Type-III-In-The-Dog)
+  — "preliminary data indicate that it may be possible to identify
+  heterozygotes based on a study of the debranching enzyme of leukocytes,"
+  in dogs whose homozygous debrancher deficiency (0-7% of normal) is the
+  most severely quantified in the corpus
+- Contradicted or complicated by: the human record remains split (C5-C10);
+  this is the first **positive-leaning** signal using the same tissue
+  (leukocytes) that gave **negative** results in
+  [Huijing 1968](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study)
+  and [Cohn 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency).
+  Species difference, assay difference, or chance are all live
+  explanations; no ingested record bridges them.
+- Evidence: D — explicitly "preliminary," no values, no sample size, and in
+  a different species from every other claim on this page.
 
 ## Evidence by subtype
 

@@ -134,5 +134,9 @@ genetic claim about this gene, not because it is established:
   inheritance
 - [Garatun-Tjeldstø 1971](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes)
   — the kinetic evidence
+- [Strande/Ceh 1976](Strande-1976-Glycogenosis-Type-III-In-The-Dog) — a
+  canine debrancher deficit of 0-7% of normal activity, by two independent
+  methods in both liver and muscle; the most severely quantified AGL deficit
+  in the corpus
 - [GSD I](GSD-I) — the other locus in the proposed relationship above
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
