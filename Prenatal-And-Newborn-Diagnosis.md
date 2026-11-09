@@ -98,6 +98,17 @@ reported first prenatal diagnosis of type III glycogenosis.
 - Evidence: C — one pregnancy, "possible" is the paper's own hedge, and
   no numeric reliability data or confirmed pregnancy outcome is given.
 
+**C6.** A first-trimester prenatal diagnosis of type III, via chorionic
+villi sampling, is reported by title, with no recoverable methodological
+or outcome detail.
+- Subtype scope: unspecified
+- Supported by: [Mandon, Maire & Mathieu 1989](Mandon-1989-First-Trimester-Prenatal-Diagnosis-Type-III)
+  — by the same investigators as C5, extending the amniotic-fluid-cell
+  route to first-trimester chorionic villus sampling
+- Contradicted or complicated by: none ingested
+- Evidence: D — metadata-only (`has_abstract: N`); no value, protocol,
+  or pregnancy outcome is recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. For GSD III as a whole, the
