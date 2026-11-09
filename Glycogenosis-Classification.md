@@ -388,5 +388,8 @@ subtype distinction and treat type III as one group.
 - [Osang 1976](Osang-1976-Congenital-Enzyme-Deficiency-Carbohydrate-Metabolism)
 - [Mahler 1976](Mahler-1976-Disorders-Of-Glycogen-Metabolism) — a metadata-only
   review indexed for type III genetics specifically
+- [Eastwood 1977](Eastwood-1977-Disorders-Glycogen-Lipid-Metabolism) — a
+  metadata-only neurology review grouping type III with types II, IV, V and
+  VII
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

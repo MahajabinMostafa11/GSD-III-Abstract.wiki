@@ -6,7 +6,7 @@ up: "[[Theme-Treatment-And-Management]]"
 tags: [theme/treatment, theme/hepatic, intervention/diet, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)"]
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "PMID:4502688", "Triglyceride clearing in glycogen storage disease (Pediatric Research 8(2):114-119, 1974)", "10.1002/9780470720363.ch16", "PMID:207496"]
 updated: 2026-11-09
 ---
 
@@ -82,9 +82,23 @@ guided by the intravenous fat tolerance test result.
 - Contradicted or complicated by: none ingested
 - Evidence: D — the authors' own "Speculation" heading; untested.
 
+**C5.** Continuous night feeding, via an intermittently placed gastric tube
+or through a gastrostomy, has been shown helpful either before or after
+portacaval shunt, and may eliminate the need for a shunt in some patients or
+serve as an adjuvant in others.
+- Subtype scope: mixed-pooled — reported for a ten-patient glycogen storage
+  disease series spanning type I and type III, not broken down
+- Supported by: [Porter 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia)
+- Contradicted or complicated by: none ingested
+- Evidence: C — the corpus's first dietary measure described as
+  **comparable in effect to major surgery**, though with no values, no
+  per-type breakdown, and the claim is secondary to a paper whose main
+  subject is the surgery itself.
+
 ## Evidence by subtype
 
-**IIIa, IIIb, IIIc, IIId:** nothing ingested.
+**IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
+pooling with type I.
 
 ## Open questions and disputes
 
@@ -122,6 +136,8 @@ guided by the intravenous fat tolerance test result.
 - [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) — "no specific
   therapy exists at present", with supportive measures "very beneficial in some
   of the varieties" and neither measures nor varieties named
+- [Porter 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia) — continuous
+  night feeding as an alternative or adjuvant to portacaval shunt
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — the
   fat-tolerance-guided proposal of C4
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)

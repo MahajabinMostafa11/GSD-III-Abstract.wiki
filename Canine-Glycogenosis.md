@@ -5,7 +5,7 @@ description: "Spontaneous glycogen storage disease in dogs, as reported in the c
 up: "[[Theme-Models]]"
 tags: [theme/models, theme/cardiac, theme/hepatic, theme/muscle, subtype/non-human]
 lifecycle: active
-sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "10.1186/BF03547928", "PMID:1066041", "10.1186/BF03547929", "PMID:181976"]
+sources: ["A case of glycogenic cardiomegaly in a dog (Acta Veterinaria Scandinavica 11(2):197-208, 1970)", "10.1186/BF03547928", "PMID:1066041", "10.1186/BF03547929", "PMID:181976", "PMID:267585"]
 updated: 2026-11-09
 ---
 
@@ -53,6 +53,9 @@ debrancher-deficiency mechanism.
   abnormally short glycogen branches on structural analysis — "the
   equivalent of Cori's disease." Preliminary data suggest leukocyte
   debrancher assay may identify heterozygotes.
+- [Mochizuki 1977](Mochizuki-1977-Glycogen-Storage-Disease-Dogs) — a third,
+  independent canine report (Japan, 1977), metadata-only, whose own title
+  marks the type III identification as uncertain ("III?").
 
 ## What the corpus does not establish
 

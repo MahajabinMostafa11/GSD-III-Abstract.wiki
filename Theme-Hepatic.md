@@ -30,7 +30,7 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 ### Treatments
 
 - [Dietary management](Dietary-Management) — Feeding regimens in GSD III: frequent feedings, carbohydrate supplementation and related approaches, as the corpus reports them.
-- [Portacaval shunt](Portacaval-Shunt) — Surgical diversion of portal blood around the liver, used in severe hepatic glycogenosis; reported once in the corpus so far, in a type I patient.
+- [Portacaval shunt](Portacaval-Shunt) — Surgical diversion of portal blood around the liver, used in severe hepatic glycogenosis; one type I case report, plus a ten-patient case series (types I and III pooled) with favourable effects on growth and metabolic abnormalities.
 
 ### Entities
 
@@ -88,6 +88,8 @@ Fasting hypoglycemia and ketosis; hepatomegaly and liver histology; fibrosis, ci
 - [Popova, Rozenfel'd & Chibisov 1976 — Disorder of liver glycogen metabolism in glycogenosis 3](Popova-1976-Liver-Glycogen-Disorder-Glycogenosis-3) — Metadata-only Russian case report, one preschool female patient, on liver glycogen metabolism in type III glycogen storage disease, by the same author group (Rozenfel'd, Chibisov) as the ingested five-patient Chibisov 1976 series.
 - [Strande, Rafiquzzaman, Svenkerud & Hauge 1976 — Glycogenosis in the dog](Strande-1976-Glycogenosis-In-The-Dog) — Four German Shepherd dogs, all female, with a generalized glycogenosis: muscular weakness, abdominal distension, hepatomegaly with fibrosis, and glycogen deposition in liver, cardiac/skeletal/smooth muscle and CNS; the clinical and pathological companion paper to Ceh 1976's enzymatic confirmation, judged probably related to type III (Cori's disease).
 - [Strande, Ceh, Svenkerud & Hauge 1976 — Glycogenosis type III in the dog](Strande-1976-Glycogenosis-Type-III-In-The-Dog) — Enzymatic and structural confirmation of the companion clinical paper's dogs: muscle and liver debranching enzyme activity reduced to 0-7% of normal by two independent assay methods, with abnormally short glycogen branches, equivalent to Cori's disease; preliminary data suggest leukocyte-based heterozygote identification may be possible.
+- [Paris, Claerbout, Lecieux & Razemon-Pinta 1977 — [Apropos of a case of hepatic glycogenosis 3]](Paris-1977-Case-Hepatic-Glycogenosis-3) — Metadata-only French case report: one adult female patient, diagnosed by erythrocyte and liver glycoside hydrolase (debranching enzyme) assay; no abstract recovered.
+- [Porter, Putnam, Benichou & Starzl 1977 — Portacaval shunt for glycogen storage disease and hyperlipidaemia](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia) — Ten GSD patients (types I and III pooled) treated with complete portacaval shunt, with favourable effects on body growth and metabolic abnormalities, plus a separate cohort of three children with unrelated homozygous type II (familial) hyperlipidaemia treated the same way with cholesterol and xanthoma benefit; continuous night feeding noted as a newer alternative or adjuvant.
 
 ## See also
 

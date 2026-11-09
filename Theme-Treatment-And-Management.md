@@ -24,7 +24,7 @@ Frequent feeding, cornstarch and nocturnal feeding regimens; high-protein and ke
 
 - [Dietary management](Dietary-Management) — Feeding regimens in GSD III: frequent feedings, carbohydrate supplementation and related approaches, as the corpus reports them.
 - [Glucagon as treatment](Glucagon-As-Treatment) — Glucagon tried therapeutically in the glycogenoses; the one controlled-for-nothing trial in the corpus reports failure in all four patients treated.
-- [Portacaval shunt](Portacaval-Shunt) — Surgical diversion of portal blood around the liver, used in severe hepatic glycogenosis; reported once in the corpus so far, in a type I patient.
+- [Portacaval shunt](Portacaval-Shunt) — Surgical diversion of portal blood around the liver, used in severe hepatic glycogenosis; one type I case report, plus a ten-patient case series (types I and III pooled) with favourable effects on growth and metabolic abnormalities.
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin) — A synthetic androgen reported in 1962 to produce long-term clinical benefit in two siblings with glycogen storage disease.
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — Triamcinolone used to induce liver glucose-6-phosphatase in GSD III patients, as a mechanistic test of whether the low activity is regulatory or structural, and proposed as a diagnostic tool.
 - [Triiodothyronine](Triiodothyronine) — Triiodothyronine tried therapeutically in Forbes' disease in 1965; the corpus records the attempt and not its outcome.
@@ -42,6 +42,7 @@ Frequent feeding, cornstarch and nocturnal feeding regimens; high-protein and ke
 - [Drash & Field 1971 — The glycogen storage diseases](Drash-1971-The-Glycogen-Storage-Diseases) — A 40-page review whose conclusion ties symptomatology to the organ involved, states that conclusive diagnosis requires enzyme assay of the involved tissue, that most types are autosomal recessive and many become less severe with age, and that no specific therapy exists.
 - [Chibisov, Akhmina, Barashnev, Popova & Rozenfel'd 1972 — Significance of type 3 glycogen storage disease (limit dextrinosis)](Chibisov-1972-Significance-Of-Type-3-GSD) — Metadata-only Russian paper on type 3 disease in an infant boy, indexed for biopsy, liver and glycogen storage disease pathology and therapy, hypoglycaemia aetiology, and Diet Therapy.
 - [Begemann, Fernandes & Forget 1974 — Triglyceride clearing in glycogen storage disease](Begemann-1974-Triglyceride-Clearing-GSD) — Intravenous fat tolerance tests and postheparin lipoprotein lipase measurements across three enzyme-defined hepatic glycogenosis groups: triglyceride elimination was diminished in both glucose-6-phosphatase and debranching enzyme deficiency, but lipoprotein lipase activity was diminished only in the former.
+- [Porter, Putnam, Benichou & Starzl 1977 — Portacaval shunt for glycogen storage disease and hyperlipidaemia](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia) — Ten GSD patients (types I and III pooled) treated with complete portacaval shunt, with favourable effects on body growth and metabolic abnormalities, plus a separate cohort of three children with unrelated homozygous type II (familial) hyperlipidaemia treated the same way with cholesterol and xanthoma benefit; continuous night feeding noted as a newer alternative or adjuvant.
 
 ## See also
 

@@ -1,12 +1,12 @@
 ---
 type: treatment
 title: "Portacaval shunt"
-description: "Surgical diversion of portal blood around the liver, used in severe hepatic glycogenosis; reported once in the corpus so far, in a type I patient."
+description: "Surgical diversion of portal blood around the liver, used in severe hepatic glycogenosis; one type I case report, plus a ten-patient case series (types I and III pooled) with favourable effects on growth and metabolic abnormalities."
 up: "[[Theme-Treatment-And-Management]]"
-tags: [theme/treatment, theme/hepatic, intervention/transplant, population/pediatric, subtype/other-disease, status/needs-ontology]
-evidence: D
-lifecycle: seed
-sources: ["Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)"]
+tags: [theme/treatment, theme/hepatic, intervention/transplant, population/pediatric, population/adult, subtype/mixed-pooled, status/needs-ontology]
+evidence: C
+lifecycle: active
+sources: ["Portacaval shunt in the treatment of glycogen storage disease: Report of a case (Surgery 65(3):499-503, 1969)", "10.1002/9780470720363.ch16", "PMID:207496"]
 updated: 2026-11-09
 ---
 
@@ -64,25 +64,56 @@ systemic organs.
 - Evidence: D — a stated rationale, not a tested mechanism. Nothing was
   measured to confirm that diverted portal glucose was what improved.
 
-**There is no claim on this page about portacaval shunt in GSD III**, because
-the corpus contains no such record.
+**C3.** A ten-patient case series of glycogen storage disease (types I and
+III pooled, not broken down) treated with complete portacaval shunt showed a
+favourable effect on body growth and a number of metabolic abnormalities.
+- Subtype scope: mixed-pooled — the abstract does not separate type I from
+  type III outcomes
+- Supported by: [Porter 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia)
+  — ten patients, from the Starzl surgical group, eight years after the
+  corpus's one earlier (type I) case
+- Contradicted or complicated by: none ingested
+- Evidence: C — the corpus's first case-series-scale (rather than
+  single-case) evidence for this procedure, though still uncontrolled, with
+  no values, no per-type breakdown, and no follow-up duration.
+
+**C4.** Continuous night feeding (via intermittent gastric tube or
+gastrostomy) is a newer, less invasive alternative or adjuvant to
+portacaval shunt, which may eliminate the need for shunt surgery in some
+patients.
+- Subtype scope: mixed-pooled
+- Supported by: [Porter 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia)
+- Contradicted or complicated by: none ingested
+- Evidence: D — a stated clinical observation, with no comparative data,
+  patient count, or outcome measure given for the feeding technique itself.
+
+**There is still no claim on this page isolating portacaval shunt's effect
+in GSD III specifically**, because no ingested record reports a type-III-only
+outcome; C3 pools type I and type III.
 
 ## Evidence by subtype
 
-**IIIa, IIIb, IIIc, IIId:** nothing ingested — and nothing for GSD III at all.
+**IIIa, IIIb, IIIc, IIId:** nothing ingested. **Type III specifically, as
+distinct from type I:** C3 includes type III patients within a ten-patient
+pooled series, but reports no type-III-only count, value, or outcome.
 
-**Why the rationale may not transfer.** C2's logic assumes the liver cannot
-release glucose. In type III the block is at the glycogen branch points, and
-the corpus reports that **fed** type III patients mobilize glucose normally in
-response to glucagon ([Hug 1962](Hug-1962-Glucagon-Tolerance-Test)) — so the
-hepatic defect is conditional rather than absolute. **Whether a shunt would
-help in GSD III is untouched by the corpus**, and this page does not speculate.
+**Why the rationale may not transfer cleanly.** C2's logic assumes the liver
+cannot release glucose. In type III the block is at the glycogen branch
+points, and the corpus reports that **fed** type III patients mobilize
+glucose normally in response to glucagon
+([Hug 1962](Hug-1962-Glucagon-Tolerance-Test)) — so the hepatic defect is
+conditional rather than absolute. C3 now reports a favourable pooled effect
+that **includes** type III patients, which is some evidence the rationale
+does extend to type III in practice, but the corpus still gives no
+type-III-isolated result to confirm or quantify it.
 
 ## Open questions and disputes
 
-- **Does it help in GSD III?** Unknown. One later record in this batch is
-  titled for portacaval shunt in glycogen storage disease and hyperlipidaemia
-  and belongs here when ingested.
+- **Does it help in GSD III specifically?** Still unknown. C3 reports a
+  ten-patient series with a favourable effect, but pools type I and type III
+  without a per-type breakdown — so the magnitude, or even the direction, of
+  benefit specifically attributable to type III patients is not recoverable
+  from the corpus as ingested.
 - **How long did the benefit last?** No follow-up duration is given.
 - **What happened to growth and development?** Failure of both was part of the
   presentation and neither is reported as an outcome.
@@ -103,4 +134,7 @@ help in GSD III is untouched by the corpus**, and this page does not speculate.
   [Triiodothyronine](Triiodothyronine),
   [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — the
   non-surgical interventions in the corpus
+- [Dietary management](Dietary-Management) — continuous night feeding as an
+  alternative or adjuvant to shunt surgery
+- [Porter 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia)
 - [Theme — Treatment and Management](Theme-Treatment-And-Management)

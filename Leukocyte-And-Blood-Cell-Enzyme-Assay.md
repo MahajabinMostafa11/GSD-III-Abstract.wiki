@@ -321,6 +321,10 @@ tissue.
 - How Hers diagnosed type III in 1963 — a question the corpus raises and then
   cuts off. Several later records in this batch are titled for leukocyte
   debranching enzyme assays and heterozygote detection, and belong here.
+- [Paris 1977](Paris-1977-Case-Hepatic-Glycogenosis-3) is exactly such a
+  record: a single adult female case diagnosed by glycoside hydrolase
+  deficiency assayed in both erythrocytes and liver, with no values
+  recoverable from the metadata-only abstract.
 
 ## Related
 

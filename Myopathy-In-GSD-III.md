@@ -243,7 +243,10 @@ forbid. The observation is recorded; the inference is not made.
   [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) — massive
   muscle glycogen with a **normal** debranching enzyme — bears on type III at
   all. It does not, and is kept as the exclusion case it is.
-- [Zacks 1975](Zacks-1975-Myopathies-Diabetes-Metabolic-Diseases) names type
+- [Zacks 1975](Zacks-1975-Myopathies-Diabetes-Metabolic-Diseases)
+- [Eastwood 1977](Eastwood-1977-Disorders-Glycogen-Lipid-Metabolism) —
+  another metadata-only neurology review spanning type III among several
+  muscle glycogenoses, with no type-III-specific finding recoverable names type
   III, alongside II and VII, as a metabolic disease with "significant muscle
   pathology" — a bare title-level assertion, with no patient, value or
   mechanism given, and no engagement with the thirty-patients-versus-one-case
