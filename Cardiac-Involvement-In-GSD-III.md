@@ -6,7 +6,7 @@ up: "[[Theme-Cardiac]]"
 tags: [theme/cardiac, system/cardiac, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1136/hrt.34.8.862", "PMID:4262699", "WOS:A1972N219900019"]
+sources: ["PMID:13627929", "Endocardial fibroelastosis associated with generalized glycogenosis: occurrence in siblings", "Cardiac glycogenosis (Singapore Med. J. 4:55-61, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1136/hrt.34.8.862", "PMID:4262699", "WOS:A1972N219900019", "Gross cardiac involvement in glycogen storage disease type 3 (British Heart Journal 34(8):862, 1972)"]
 updated: 2026-11-09
 ontology_id: HP:0001638
 ontology_label: Cardiomyopathy
@@ -133,6 +133,19 @@ III, ending in sudden death and established at autopsy.
   recoverable. It is nonetheless the **strongest unhedged title-level cardiac
   claim for GSD III in the corpus**, and the first ingested record of a death.
 
+**C9.** A type III patient diagnosed during life died suddenly at home and was
+found at necropsy to have gross cardiac involvement, whose relation to the
+death the authors call only a possibility.
+- Subtype scope: unspecified
+- Supported by: [Miller 1972](Miller-1972-Gross-Cardiac-Involvement-Full-Abstract)
+  — the same paper as C8, now with its abstract
+- Contradicted or complicated by: the authors' own hedge — "the immediate
+  cause of death was not apparent" — so C9 does not establish that the cardiac
+  finding caused the death
+- Evidence: C — the corpus's fullest cardiac narrative for a confirmed, live-
+  diagnosed type III patient, though the record is truncated exactly where it
+  was comparing glycogen deposition in skeletal muscle.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
@@ -154,9 +167,12 @@ to a subtype.
   `status/needs-review` rather than being reassigned.
 - Whether the "only at autopsy" position of C5 was ever tenable. C7 is a direct
   counter-example from the year after.
-- **A death is now on record, with almost nothing behind it.** C8 is a title
-  and five MeSH terms. Whether the cardiomegaly was hypertrophic, dilated, or
-  something else, and what enzyme result underlay it, is unrecoverable.
+- **A death is now on record, and partly explained.** C9 supplies the
+  narrative C8 could only gesture at: diagnosed in life, sudden death at home,
+  gross cardiac involvement at necropsy, cause of death only possibly cardiac.
+  Still unrecoverable: the cardiomegaly's type, any enzyme value, and the
+  comparison with skeletal muscle glycogen the record was making when it cuts
+  off.
 - **Most of this page is not about GSD III.** Of seven claims, three come from
   records whose disease assignment is doubtful or wrong (C4, C5) or explicitly
   about type II (C6, C7), and the three that do concern type III (C1, C2, C3)
@@ -179,4 +195,6 @@ to a subtype.
 - [Canine glycogenosis](Canine-Glycogenosis) — a dog with gross cardiac
   hypertrophy and glycogen in capillaries and all arterial media, which no human
   record in the corpus reports
+- [Myopathy in GSD III](Myopathy-In-GSD-III) — the comparison with skeletal
+  muscle glycogen that C9's source was making when the text cuts off
 - [Theme — Cardiac Manifestations](Theme-Cardiac)

@@ -14,7 +14,7 @@ ingestion_depth: metadata-only
 study_design: case-series
 subject: human
 subtype_scope: other-disease
-related: "[[Glycogenosis-Classification]]"
+related: "[[Sanna-1972-Hepatic-Glycogenosis-No-Enzyme-Deficiency-PubMed]]"
 ---
 
 # Badoual, Sanna, Tichet, Lestrade & Grenet 1972 — Hepatic glycogenoses without known enzyme deficiency
@@ -55,11 +55,18 @@ reported eight years earlier, and the corpus now holds it twice.
 - **DOI:** none in the record. **PubMed ID:** none in the record.
 - **Web of Science ID:** WOS:A1972M639400007
 
-**Duplicated within the corpus.** A separate record, `pmid:4341584`, carries
-the title "[Hepatic glycogenosis without known enzyme deficiency with clinical
-and biologic…" with first author Sanna, N, in the same year. It is a later
-record in this batch and has not yet been ingested; when it is, both records
-keep their own page and neither is merged.
+**Duplicated within the corpus.** The same paper is entered a second time as
+`pmid:4341584`; see
+[Sanna 1972 (PubMed record)](Sanna-1972-Hepatic-Glycogenosis-No-Enzyme-Deficiency-PubMed).
+Both records keep their own page and neither is merged. That record supplies
+the DOI-less but fuller citation (Annales de Pédiatrie, 19(6):507–514), the
+resolved fourth author (**Lestradet**, not "Lestrade.H"), and an extensive
+MeSH panel — glucagon test, glucose-6-phosphatase and glucosidase assays,
+liver glycogen, lactate, uric acid — plus a clinical picture of hypoglycaemia,
+seizures, respiratory insufficiency and psychomotor disorder, none of it
+explained. **It also records a journal-name discrepancy** between the two
+database entries (Semaine des Hôpitaux here, Annales de Pédiatrie there),
+which is flagged rather than resolved.
 
 ## Study type and design
 
@@ -123,6 +130,8 @@ Not stated in the record.
 - [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) — whose
   position that conclusive diagnosis requires enzyme assay of the involved
   tissue is exactly what these patients defeat.
+- [Sanna 1972 (PubMed record)](Sanna-1972-Hepatic-Glycogenosis-No-Enzyme-Deficiency-PubMed)
+  — the same paper's other corpus record, with the fuller MeSH.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Hepatic Manifestations](Theme-Hepatic)
 

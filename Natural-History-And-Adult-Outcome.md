@@ -6,7 +6,7 @@ up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/hepatic, population/adult, subtype/unspecified]
 evidence: C
 lifecycle: seed
-sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188"]
+sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831"]
 updated: 2026-11-09
 ---
 
@@ -115,6 +115,14 @@ believed to have type I from the late 1920s or early 1930s until 1964.
   type specificity** behind it. Three independent lines pointing the same way is
   worth recording; it is not a measured natural history.
 
+**C8.** An adult type III patient has been pregnant.
+- Subtype scope: unspecified
+- Supported by: [Moe 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus) — MeSH
+  indexes `Pregnancy`
+- Contradicted or complicated by: none ingested
+- Evidence: D — metadata-only; an indexing fact, not a described case. No
+  pregnancy outcome, complication or management detail is available.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -155,7 +163,8 @@ apply to any of them.
   whose course C2 describes
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
 - [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease) — a type III paper
-  indexed for **Prognosis**, whose content the corpus does not carry — where the same reviewer's
+  indexed for **Prognosis**, whose content the corpus does not carry
+- [Diabetes mellitus](Diabetes-Mellitus) — the pregnant patient of C8 — where the same reviewer's
   "milder" impression is recorded
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay) — what made the reclassification in C6 possible

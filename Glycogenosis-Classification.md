@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase (Archives of Neurology 9(4):325-342, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "PMID:4957138", "10.2337/diab.14.6.333", "10.1542/peds.38.1.111", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "PMID:5317551", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "High liver glycogen in hereditary fructose intolerance (Gut 12(11):929-932, 1971)", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "HEPATIC GLYCOGENOSES WITHOUT KNOWN ENZYME DEFICIENCY WITH CLINICAL AND LABORATORY SIGNS OF TYPE-1 CORI DISEASE (Semaine des Hopitaux 48(26):507, 1972)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase (Archives of Neurology 9(4):325-342, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "PMID:4957138", "10.2337/diab.14.6.333", "10.1542/peds.38.1.111", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "PMID:5317551", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "High liver glycogen in hereditary fructose intolerance (Gut 12(11):929-932, 1971)", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "HEPATIC GLYCOGENOSES WITHOUT KNOWN ENZYME DEFICIENCY WITH CLINICAL AND LABORATORY SIGNS OF TYPE-1 CORI DISEASE (Semaine des Hopitaux 48(26):507, 1972)", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "Gross cardiac involvement in glycogen storage disease type 3 (British Heart Journal 34(8):862, 1972)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)"]
 updated: 2026-11-09
 ---
 
@@ -283,6 +283,18 @@ a second such case, eight years after the first.
 - Evidence: D — metadata-only, and which enzymes were tested is unknown, as with
   the first such case ([Briggs & Haworth 1964](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect))
 
+**C21.** Type III glycogen storage disease has been proposed as an aetiology
+for type 1 diabetes mellitus.
+- Subtype scope: unspecified
+- Supported by: [Moe 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus) — MeSH
+  indexes `Diabetes Mellitus, Type 1/*etiology`, naming GSD III as the cause
+- Contradicted or complicated by: none ingested. **This is the reverse
+  relationship from the corpus's other diabetes record**
+  ([Manderson 1968](Manderson-1968-Liver-Glycogen-Unstable-Diabetes)), where
+  diabetes mimics a glycogenosis rather than being caused by one. Neither
+  record cites the other.
+- Evidence: D — metadata-only; no case count, value or mechanism available.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above predate the
@@ -342,6 +354,7 @@ subtype distinction and treat type III as one group.
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
+- [Diabetes mellitus](Diabetes-Mellitus) — both directions of the GSD III/diabetes relationship now on record
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — where
   the 1967-1968 dispute over carrier detection is set out
 - [Diabetes mellitus](Diabetes-Mellitus) — an **acquired** glycogen accumulation

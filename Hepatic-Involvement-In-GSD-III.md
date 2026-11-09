@@ -234,7 +234,13 @@ storage disease on clinical grounds.
 known type and **no identifiable enzyme deficiency** is on record, eight years
 after the first.
 - Subtype scope: other-disease
-- Supported by: [Badoual 1972](Badoual-1972-Hepatic-Glycogenoses-Without-Known-Enzyme-Deficiency)
+- Supported by: [Badoual 1972](Badoual-1972-Hepatic-Glycogenoses-Without-Known-Enzyme-Deficiency),
+  also entered as
+  [Sanna 1972 (PubMed record)](Sanna-1972-Hepatic-Glycogenosis-No-Enzyme-Deficiency-PubMed)
+  — whose fuller MeSH shows an extensive panel (glucagon, glucose-6-phosphatase,
+  glucosidases, liver glycogen, lactate, uric acid) and a clinical picture of
+  hypoglycaemia, seizures, respiratory insufficiency and psychomotor disorder,
+  none explained
 - Contradicted or complicated by: none ingested
 - Evidence: D — metadata-only; see C13 for the first such case.
 

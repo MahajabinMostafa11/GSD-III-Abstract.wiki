@@ -33,6 +33,7 @@ Growth and endocrine changes; bone and dental findings; renal involvement; repro
 - [Toussaint & Danis 1965 — Ocular histopathology in generalized glycogenosis (Pompe's disease)](Toussaint-1965-Ocular-Histopathology-Generalized-Glycogenosis) — The first comprehensive description of ocular changes in generalized glycogenosis, in a 5-month-old girl whose sister had died at four months; the record is truncated before the ocular findings.
 - [Jakovcic, Khachadurian & Hsia 1966 — The hyperlipidemia in glycogen storage disease](Jakovcic-1966-Hyperlipidemia-In-GSD) — Cholesterol, triglyceride and phospholipid measurements in plasma and lipoprotein fractions in eight cases of glycogen storage disease; the record is truncated before any result.
 - [Hülsmann, Eijkenboom, Koster & Fernandes 1970 — Glucose-6-phosphatase deficiency and hyperlipaemia](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia) — Hepatic de novo fatty acid synthesis was high in two glucose-6-phosphatase-deficient patients and much lower in debranching enzyme deficiency, controls and insulinoma; the authors find no correlation with insulin or glucose but a possible one with blood lactate.
+- [Moe, Waaler & Garatun-Tjeldstø 1972 — Glycogen storage disease type 3 and diabetes mellitus](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus) — Metadata-only: a paper proposing type III glycogen storage disease as an etiology for type 1 diabetes mellitus, indexed for erythrocyte metabolism, glucose tolerance testing, liver glycogen and pregnancy.
 
 ## See also
 

@@ -65,6 +65,7 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 - [Garatun-Tjeldstø & Garatun-Tjeldstø 1971 — Kinetics of amylo-1,6-glucosidase in human erythrocytes](GaratunTjeldsto-1971-Kinetics-Amylo-16-Glucosidase-Erythrocytes) — A common affinity constant for glucose across probable type III heterozygotes and normal people with high and low enzyme values, indicating the deficiency is quantitative rather than a structural change in the enzyme.
 - [Garatun-Tjeldstø & Garatun-Tjeldstø 1971 — Kinetics of amylo-1,6-glucosidase in human erythrocytes (PubMed record)](GaratunTjeldsto-1971-Kinetics-PubMed-Record) — The same 1971 paper as the Scholar record, entered a second time from PubMed; this record supplies the DOI and MeSH terms including Isoenzymes, Kinetics and Heterozygote, but no abstract.
 - [Wagner 1971 — Enzyme studies on white blood cells and their significance for genetics](Wagner-1971-Enzyme-Studies-White-Blood-Cells) — A leukocyte enzyme programme across five enzymes and three inherited diseases, reporting amylo-1,6-glucosidase lacking in the leukocytes of limit dextrinosis patients and the defect inherited as an autosomal recessive trait.
+- [Moe, Waaler & Garatun-Tjeldstø 1972 — Glycogen storage disease type 3 and diabetes mellitus](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus) — Metadata-only: a paper proposing type III glycogen storage disease as an etiology for type 1 diabetes mellitus, indexed for erythrocyte metabolism, glucose tolerance testing, liver glycogen and pregnancy.
 
 ## See also
 

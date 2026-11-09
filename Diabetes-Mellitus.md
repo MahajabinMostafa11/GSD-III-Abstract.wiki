@@ -5,7 +5,7 @@ description: "A comparison disease in this corpus: brittle diabetes can produce 
 up: "[[Theme-Hepatic]]"
 tags: [theme/hepatic, theme/diagnosis, subtype/other-disease]
 lifecycle: seed
-sources: ["MONDO:0005015"]
+sources: ["MONDO:0005015", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831"]
 updated: 2026-11-09
 ontology_id: MONDO:0005015
 ontology_label: diabetes mellitus
@@ -41,6 +41,13 @@ claims live on the pages of the papers that made them.
   storage disorders". The authors attribute the accumulation to blood sugar
   swings and soluble insulin, **not** to enzyme deficiency.
 
+- [Moe 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus) — the **reverse**
+  relationship: type III glycogen storage disease proposed as an **aetiology**
+  for type 1 diabetes mellitus (MeSH: `Diabetes Mellitus, Type
+  1/*etiology`), indexed with a glucose tolerance test, erythrocyte and blood
+  enzyme measurement, liver glycogen, and a pregnant patient. Metadata-only; no
+  mechanism or case count available.
+
 ## See also
 
 - [GSD III](GSD-III)
@@ -49,5 +56,7 @@ claims live on the pages of the papers that made them.
 - [Glycogenosis classification](Glycogenosis-Classification) — glycogenosis
   mimics and acquired glycogen accumulation
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
+- [Natural history and adult outcome](Natural-History-And-Adult-Outcome) — the
+  pregnant adult patient indexed on the Moe 1972 record
 - [Theme — Hepatic Manifestations](Theme-Hepatic)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

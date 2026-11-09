@@ -3,7 +3,7 @@ type: source-summary
 title: "Brooks, Alleyne & Miller 1972 — Gross cardiac involvement in glycogen storage disease type III"
 description: "Metadata-only: a title asserting gross cardiac involvement in type III disease, indexed for cardiomegaly, sudden death, autopsy, electrocardiography and muscular disease complications."
 up: "[[Theme-Cardiac]]"
-tags: [theme/cardiac, theme/muscle, theme/hepatic, evidence/case-report, population/pediatric, subtype/unspecified, status/metadata-only]
+tags: [theme/cardiac, theme/muscle, theme/hepatic, evidence/case-report, population/pediatric, subtype/unspecified, status/metadata-only, status/possible-duplicate]
 evidence: D
 lifecycle: active
 sources: ["10.1136/hrt.34.8.862", "PMID:4262699", "WOS:A1972N219900019"]
@@ -15,6 +15,7 @@ study_design: case-report
 subject: human
 subtype_scope: unspecified
 supports: "[[Cardiac-Involvement-In-GSD-III]]"
+related: "[[Miller-1972-Gross-Cardiac-Involvement-Full-Abstract]]"
 pmid: "4262699"
 doi: "10.1136/hrt.34.8.862"
 ---
@@ -26,11 +27,13 @@ exists in any field; Web of Science records `has_abstract: "N"`. Everything
 below is read from the title and the metadata fields. The page is
 `ingestion_depth: metadata-only`.
 
-The title itself is a direct, unhedged claim that **GSD III can involve the
-heart grossly** — a stronger statement than anything the corpus's cardiac
-concept page has carried so far, where the available evidence has been
-secondhand, truncated, or about other diseases. The MeSH confirms this is a
-case ending in **sudden death**, established at **autopsy**.
+**This is the same paper as
+[Miller 1972 (full abstract)](Miller-1972-Gross-Cardiac-Involvement-Full-Abstract)**,
+a separate corpus record that does carry the content: a patient diagnosed with
+type III during life who died suddenly at home, found at necropsy to have
+gross cardiac involvement whose relation to the death was uncertain. **Read
+that page for the narrative**; this page supplies the identifiers and MeSH the
+other one lacks, and the two together describe **one patient.**
 
 ## Citation
 
@@ -142,6 +145,8 @@ Not stated in the record.
 - [Canine glycogenosis](Canine-Glycogenosis) — the only other ingested record
   of gross cardiac pathology in a glycogenosis, there in a dog with the classic
   form of Pompe's disease.
+- [Miller 1972 (full abstract)](Miller-1972-Gross-Cardiac-Involvement-Full-Abstract)
+  — the same paper's other corpus record, which carries the actual findings.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
 ## Ontology terms
