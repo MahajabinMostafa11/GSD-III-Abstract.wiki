@@ -432,6 +432,20 @@ hyperlipidemia) improve with age in the same patients.
   patient count or numeric incidence value is given for the myopathy
   finding itself.
 
+**C28.** Muscle histopathology in a confirmed juvenile type III case
+shows vacuoles, PAS-positive material, type 2B fiber deficiency, and
+a strikingly positive non-specific esterase reaction, suggesting the
+enzyme activity localizes to membrane-bound, glycogen-containing sacs.
+- Subtype scope: unspecified
+- Supported by: [Hachisuka, Umezu, Nagayoshi, Hasegawa & Ohnishi 1990](Hachisuka-1990-Histopathological-Findings-Juvenile-Type-III)
+  — possibly the same patient as this corpus's companion fibroblast
+  record ([Furutani et al. 1990](Furutani-1990-Fibroblast-Properties-Debrancher-Deficiency)),
+  same institution, year, and immediately adjacent journal pages, but
+  not confirmed as such in either record
+- Contradicted or complicated by: none ingested
+- Evidence: C — one patient, histochemical/qualitative findings only,
+  no quantitative values.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted

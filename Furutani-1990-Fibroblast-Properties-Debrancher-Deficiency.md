@@ -104,9 +104,12 @@ the molecular mechanism of the disease.
   remains minimal, a second cultured-fibroblast result alongside
   [Brown 1978](Brown-1978-Lysosomal-Glycogen-Catabolism-Fibroblasts)'s
   much lower (<1%) residual-activity finding ([*extends*](Edge-Types#extends)).
+- [Myopathy in GSD III](Myopathy-In-GSD-III) — C28's muscle
+  histopathology companion record, same journal issue, possibly the
+  same patient.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD
   III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Hachisuka, Umezu, Nagayoshi, Hasegawa & Ohnishi 1990](Hachisuka-1990-Histopathological-Findings-Juvenile-Type-III) (same journal issue, immediately following; possibly the same patient).
 
 ## Ontology terms
 
