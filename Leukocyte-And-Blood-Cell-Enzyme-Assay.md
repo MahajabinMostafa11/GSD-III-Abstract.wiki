@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/genetics, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: active
-sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009"]
+sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "PMID:5317552", "WOS:A19679484900008", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1172/JCI105826", "PMID:5240360"]
 updated: 2026-11-09
 ---
 
@@ -220,10 +220,25 @@ and one finds an affected patient reading in the carrier range.
   Diagnosing the affected and detecting carriers are different problems, and
   this page keeps them apart.
 
+**C16.** The biological warrant for using blood cells: **mature erythrocytes
+carry the activity of all enzymes required for glycogen synthesis and
+degradation**, and carry out active glycogen turnover.
+- Subtype scope: unspecified — demonstrated in both normal and type III cells
+- Supported by: [Moses 1968](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes)
+- Contradicted or complicated by: none ingested
+- Evidence: C — this is the claim that makes the whole blood-cell programme
+  reasonable rather than merely convenient, and it is demonstrated rather than
+  assumed. No values or sample sizes reported.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
 distinguishes a subtype.
+
+**Why blood works at all.** C16 answers a question the earlier records simply
+assumed: the mature red cell has the complete glycogen enzyme apparatus and
+metabolizes glycogen actively, so measuring the pathway there is not an
+accident of convenience. That does **not** answer the next question.
 
 **A tissue-restriction caution.** One ingested record describes type III as a
 lack of **hepatic** debranching enzyme ([Field 1963](Field-1963-Leukocyte-Debranching-Enzyme),

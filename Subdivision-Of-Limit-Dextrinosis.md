@@ -6,7 +6,7 @@ up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, theme/mechanisms, subtype/unspecified, status/contested]
 evidence: D
 lifecycle: contested
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease (Advances in Metabolic Disorders 1:1-44, 1964)", "A CASE OF LIMIT DEXTRINOSIS (Biochemical Journal 79(3):P18, 1961)", "10.1542/peds.38.1.111"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease (Advances in Metabolic Disorders 1:1-44, 1964)", "A CASE OF LIMIT DEXTRINOSIS (Biochemical Journal 79(3):P18, 1961)", "10.1542/peds.38.1.111", "10.1016/s0022-3476(68)80328-2", "PMID:5236010", "10.1016/s0022-3476(67)80077-5"]
 updated: 2026-11-09
 ---
 
@@ -94,6 +94,27 @@ introduced it: a 1966 case report describes its patient as
   by a different group, two years after
   [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter).
 
+**C5.** The corpus contains, by 1968, a clear split in **tissue involvement**
+among type III patients that no record names as a subdivision: thirty patients
+with no muscular involvement, against patients with muscle enzyme deficiency
+and one with a frank myopathy.
+- Subtype scope: unspecified
+- Supported by: [Moses 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel) — thirty
+  cases, none with muscular involvement; against
+  [Özand 1967](Ozand-1967-Combined-Glycogenosis-Myopathy) — muscle limit
+  dextrinosis with myopathy and restricted exercise tolerance, and
+  [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) and
+  [Williams & Field 1968](Williams-1968-Limit-Dextrinosis-Genetic-Study) —
+  enzyme deficiency in liver **and** muscle
+- Contradicted or complicated by: **no record draws the inference.** The
+  thirty-case letter states no method for assessing muscle, and the myopathy
+  patient had a second enzyme defect.
+- Evidence: C — the observation is on record from independent groups. **The
+  subdivision is not**, and this claim deliberately stops at describing the
+  split. See
+  [Myopathy in GSD III](Myopathy-In-GSD-III) for why no subtype label is
+  applied.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The modern subtypes do not
@@ -126,6 +147,12 @@ anywhere in this wiki.
 - **Whether the 1964 A/B division and the modern IIIa/IIIb subtypes are the
   same distinction.** The corpus as ingested does not say, and this wiki does
   not assume it.
+- **The most interesting unasked question in the batch.** By 1968 the corpus
+  holds a thirty-patient series without muscle involvement alongside patients
+  with muscle enzyme deficiency (C5), and separately holds two unrelated
+  subdivision proposals (C1–C4). **No ingested record connects them** — nobody
+  proposes dividing the disease by tissue involvement, which is what the modern
+  subtypes do. If a later record does, it belongs here.
 
 ## Related
 
@@ -136,6 +163,9 @@ anywhere in this wiki.
 - [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter) — the A/B division
 - [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) — "type A" in clinical use
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
+- [Myopathy in GSD III](Myopathy-In-GSD-III) — the tissue split of C5
+- [Moses 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel) — the thirty-case series
+- [Özand 1967](Ozand-1967-Combined-Glycogenosis-Myopathy) — the myopathy case
 - [GSD I](GSD-I) — "von Gierke's disease" in the 1964 chapter's wording
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)

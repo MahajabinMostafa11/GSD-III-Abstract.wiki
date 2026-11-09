@@ -6,7 +6,7 @@ up: "[[Theme-Muscle-And-Neuromuscular]]"
 tags: [theme/muscle, system/muscle, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009"]
+sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1016/s0022-3476(68)80328-2", "PMID:5236010"]
 updated: 2026-11-09
 ontology_id: HP:0003198
 ontology_label: Myopathy
@@ -148,12 +148,38 @@ experimentally increased.
   record not stating **how** glycolysis was increased, so it cannot be judged
   whether the manipulation was adequate.
 
+**C9.** Thirty type III patients in Israel showed **no muscular involvement**.
+- Subtype scope: unspecified — **the record applies no subtype label, and none
+  is applied here**
+- Supported by: [Moses 1968](Moses-1968-Type-3-GSD-Thirty-Cases-Israel) — a
+  one-page letter: "Thirty cases of this disease in Israel are reported. None
+  of the patients showed muscular involvement."
+- Contradicted or complicated by: C6 and C7, from
+  [Özand 1967](Ozand-1967-Combined-Glycogenosis-Myopathy) — a patient with a
+  frank myopathy, restricted exercise tolerance and muscle
+  amylo-1,6-glucosidase deficiency; and by C3, the enzyme deficiency measured
+  in muscle in several patients
+- Evidence: C — **by far the largest type III series in the corpus**, and a
+  complete negative across it. Held at C and no higher because it is a letter
+  with **no methods at all**: how muscle involvement was looked for is not
+  stated, so subclinical myopathy may simply not have been sought. Patients
+  probably overlap the same group's earlier series.
+
 ## Evidence by subtype
 
-**IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
-precisely the muscle-involvement distinction, and no ingested record makes it.
-C3 reports liver-and-muscle deficiency in one patient **without** using a
-subtype label, and the label is not applied here.
+**IIIa, IIIb, IIIc, IIId:** nothing ingested — **and this is now the sharpest
+gap in the wiki.** The IIIa/IIIb distinction is precisely the
+muscle-involvement distinction, and by 1968 the corpus holds both halves of it
+without anyone drawing the line:
+
+- **thirty patients with no muscular involvement** (C9), and
+- **one patient with a myopathy and muscle enzyme deficiency** (C6, C7), plus
+  enzyme deficiency measured in muscle in others (C3).
+
+In modern terms that is a liver-only group and a liver-and-muscle group. **No
+ingested record uses a subtype label for either**, and this wiki does not
+supply one: doing so would be exactly the generalization the project's rules
+forbid. The observation is recorded; the inference is not made.
 
 ## Open questions and disputes
 
@@ -161,6 +187,13 @@ subtype label, and the label is not applied here.
   disease?** The records of 1961–1963 split on how to describe it (C3). This
   is the question the subtypes later answer, and the corpus as ingested does
   not answer it.
+- **The corpus now contains both a positive and a negative, and neither can be
+  dismissed.** Thirty patients without muscular involvement (C9) and one
+  patient with a clear myopathy (C6). The likeliest explanation is that GSD III
+  is heterogeneous in which tissues it affects — which is what the subtypes
+  later encode — but **no ingested record says so**, and the alternative
+  explanations are live: the thirty may not have been examined for muscle
+  disease at all, and the one myopathy patient had a second enzyme defect.
 - **One patient, and he is confounded.** The sole source for C6 to C8 had
   **both** muscle amylo-1,6-glucosidase deficiency and defective liver
   glucose-6-phosphatase, and the attribution of the myopathy to the former is
@@ -196,4 +229,6 @@ subtype label, and the label is not applied here.
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — the comparator in C2
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — the
   regulatory account of the combined enzyme picture C6's patient had
+- [GSD in Israel (cohort)](GSD-In-Israel-Cohort) — the thirty-patient series
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)

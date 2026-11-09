@@ -5,7 +5,7 @@ description: "The patient series and investigator group behind a run of 1966-196
 up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/genetics, population/israel, subtype/unspecified]
 lifecycle: seed
-sources: ["PMID:5317551", "PMID:5317552", "10.1542/peds.38.1.111", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)"]
+sources: ["PMID:5317551", "PMID:5317552", "10.1542/peds.38.1.111", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)", "LIMIT DEXTRINOSIS (Journal of Pediatrics 73(3):456, 1968)", "10.1016/s0022-3476(68)80328-2", "PMID:5236010", "10.1172/JCI105826", "PMID:5240360"]
 updated: 2026-11-09
 ---
 
@@ -60,6 +60,15 @@ generalized glycogenosis with acid maltase deficiency.
 - [Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — the
   companion report of the same finding in two cases.
 
+- [Moses 1968 — thirty cases](Moses-1968-Type-3-GSD-Thirty-Cases-Israel) — a
+  one-page letter reporting **thirty cases of type III in Israel, none with
+  muscular involvement**. The largest type III series in the corpus, and the
+  first substantive clinical statement about this cohort that the corpus
+  actually carries.
+- [Moses 1968 — erythrocyte metabolism](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes)
+  — the group's mechanistic work: intact type III erythrocytes carry the full
+  glycogen enzyme set, and glucosyl units enter the outer tiers then transfer
+  to an undegradable core.
 - [Chayoth & Moses 1968](Chayoth-1968-Limit-Dextrinosis-Letter) — a one-page
   **letter** titled "Limit dextrinosis" in the Journal of Pediatrics, in the
   volume after that journal carried
@@ -82,6 +91,8 @@ the corpus does not settle between them.
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — its
   other main contribution
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+- [Myopathy in GSD III](Myopathy-In-GSD-III) — the thirty-case negative
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — the
   "type A" designation this group used

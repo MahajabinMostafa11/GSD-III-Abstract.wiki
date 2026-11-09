@@ -35,6 +35,7 @@ Incidence and prevalence estimates; founder populations and geographic clusters;
 - [Brombacher, Van Creveld, Damme, Huijing & Ploem 1964 — Two adult patients with glycogen storage disease](Brombacher-1964-Two-Adult-Patients-GSD) — Two adult women followed over many years: one with type III debranching enzyme deficiency whose originally very large liver had decreased in volume, one with type I and gout.
 - [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
 - [Levin, Moses, Chayoth, Jagoda & Steinitz 1967 — Glycogen storage disease in Israel: a clinical, biochemical and genetic study](Levin-1967-GSD-In-Israel) — Metadata-only: a clinical, biochemical and genetic study of glycogen storage disease in Israel covering types I, II and III, indexed for ethnology, Israel and Jews across all ages from newborn to adolescent.
+- [Moses, Levin & Chayoth 1968 — Type 3 glycogen storage disease (letter): thirty cases in Israel](Moses-1968-Type-3-GSD-Thirty-Cases-Israel) — A one-sentence letter reporting thirty cases of type III glycogen storage disease in Israel, none of whom showed muscular involvement.
 
 ## See also
 

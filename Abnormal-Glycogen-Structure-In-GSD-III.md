@@ -6,7 +6,7 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: seed
-sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)"]
+sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "10.1172/JCI105826", "PMID:5240360", "10.2337/diab.17.1.13"]
 updated: 2026-11-09
 ---
 
@@ -29,8 +29,10 @@ conflated:
    generalized (cardiac-type) disease, one ingested in-vitro paper answers no.
    That paper's parallel test on limit dextrinosis is cut off in the record,
    so it does **not** answer the question for type III.
-3. **What, concretely, is left undegraded?** Here the corpus becomes specific
-   and the three records agree. Glycogen's branch points are **1,6-bonds** and
+3. **What, concretely, is left undegraded?** Here the corpus becomes specific,
+   the records agree, and by 1968 one of them shows it happening directly in
+   intact cells
+   ([Moses 1968](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes)). Glycogen's branch points are **1,6-bonds** and
    everything else is **1,4**; phosphorylase takes the 1,4-linked units and
    amylo-1,6-glucosidase is needed for the branch points, so **degradation
    ceases at the branch points** when the debrancher is deficient. The
@@ -130,6 +132,43 @@ chain structure in glycogen storage disease.
   stated**. Both directions — short and long — are reported, which is itself
   notable: the structural abnormality is not simply "shorter outer chains".
 
+**C9.** Glucosyl units entering glycogen in type III cells are incorporated
+**first into the outer tiers**, then **transferred to the core**, where they
+accumulate because amylo-1,6-glucosidase is absent.
+- Subtype scope: unspecified
+- Supported by: [Moses 1968](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes)
+  — radiolabel incorporation in **intact** erythrocytes from type III patients,
+  with glycogen structure read by β-amylolysis
+- Contradicted or complicated by: none ingested
+- Evidence: C — **the corpus's only direct demonstration of the mechanism**,
+  rather than an inference from a test's behaviour. It is in erythrocytes, not
+  liver or muscle, and the record reports **no values and no sample size**.
+
+**C10.** Glycogen in type III cells is turned over, not inert, and in the
+absence of substrate the **outer branches progressively shorten**.
+- Subtype scope: unspecified
+- Supported by: [Moses 1968](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes)
+  — a chase experiment in which unlabelled glucose displaced label from
+  cellular glycogen, and incubation without substrate shortened the outer
+  branches of intact glycogen-rich cells
+- Contradicted or complicated by: none ingested. **It confirms directly the
+  premise of C4**, the rationale
+  [Hug 1962](Hug-1962-Glucagon-Tolerance-Test) gave for requiring a 14-hour
+  fast before the fasted arm of his glucagon test.
+- Evidence: C — a specific, well-posed experiment; no values, no sample size,
+  and in erythrocytes rather than the affected tissues
+
+**C11.** Glycogen can be loaded into the liver to 8 per cent with **virtually
+normal molecular structure** and no enzyme deficiency.
+- Subtype scope: other-disease — two patients with brittle diabetes mellitus
+- Supported by: [Manderson 1968](Manderson-1968-Liver-Glycogen-Unstable-Diabetes)
+  — β-amylolysis limit virtually normal despite the load; β-amylolysis limit and
+  phosphorylase activity slightly low but far from glycogenosis levels
+- Contradicted or complicated by: none ingested
+- Evidence: C — the corpus's **first numerical liver glycogen value**, and it
+  comes from a non-glycogenosis patient, which makes it a useful anchor. Two
+  patients, and the enzyme panel does not name amylo-1,6-glucosidase.
+
 **C8.** Massive muscle glycogen accumulation can occur with **structurally
 normal** glycogen, so storage does not imply a structural abnormality.
 - Subtype scope: other-disease — the patient's debranching enzyme was normal
@@ -170,5 +209,6 @@ subtype.
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+- [Diabetes mellitus](Diabetes-Mellitus) — the non-glycogenosis anchor in C11
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

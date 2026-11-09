@@ -276,6 +276,8 @@ subtype distinction and treat type III as one group.
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III) — where
   the 1967-1968 dispute over carrier detection is set out
+- [Diabetes mellitus](Diabetes-Mellitus) — an **acquired** glycogen accumulation
+  that mimics a glycogenosis
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease) ·

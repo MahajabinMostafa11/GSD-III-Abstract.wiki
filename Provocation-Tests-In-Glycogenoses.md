@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified, status/contested]
 evidence: C
 lifecycle: active
-sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14237418", "WOS:A19656233900012", "10.2337/diab.14.6.333"]
+sources: ["PMID:14485050", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485387", "10.1056/NEJM196301172680301", "PMID:13955513", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "PMID:14237418", "WOS:A19656233900012", "10.2337/diab.14.6.333", "10.1172/JCI105826", "PMID:5240360"]
 updated: 2026-11-09
 ---
 
@@ -247,6 +247,12 @@ not have a debrancher defect at all.
   They also differ on type I: Hug reports **no** glucose rise even after a
   meal, Perkoff a **modest** rise. Both positions are recorded here with their
   sources; neither is preferred.
+- **C4's mechanistic premise is now directly supported.** Hug justified the
+  14-hour fast by the outer glycogen branches being consumed, and
+  [Moses 1968](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes) shows
+  exactly that: in intact glycogen-rich cells incubated **without substrate**,
+  the outer branches progressively shortened. That supports the rationale; it
+  does not resolve the dispute over whether the test works in practice.
 - **No dose is on record.** Neither paper states a glucagon dose, route (Hug
   says intravenous; Perkoff does not say), sampling schedule, or assay. Hug
   gives the two timing parameters — 2 hours post-meal, not less than 14 hours

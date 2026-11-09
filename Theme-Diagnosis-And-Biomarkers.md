@@ -35,6 +35,7 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 
 ### Entities
 
+- [Diabetes mellitus](Diabetes-Mellitus) — A comparison disease in this corpus: brittle diabetes can produce hepatomegaly with high liver glycogen and no enzyme deficiency.
 - [Galactosemia](Galactosemia) — An inherited enzyme defect cited alongside the glycogenoses as a cause of hypoglycemia, with a secondary-inhibition mechanism.
 - [GSD I](GSD-I) — Glycogen storage disease I, the glucose-6-phosphatase-deficient hepatic glycogenosis, GSD III's closest clinical differential.
 - [GSD II (Pompe disease)](GSD-II-Pompe-Disease) — Glycogen storage disease II, the "generalized" or "cardiac type" glycogenosis of the early corpus literature.
@@ -78,6 +79,8 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 - [Özand, Tokatli & Amiri 1967 — Biochemical investigation of an unusual case of glycogenosis](Ozand-1967-Combined-Glycogenosis-Myopathy) — A combined glycogenosis with muscle limit dextrinosis, myopathy and defective liver glucose-6-phosphatase, clinically resembling McArdle's syndrome but with normal muscle phosphorylase, and exercise tolerance that did not improve when glycolysis was experimentally increased.
 - [Özand, Tokatli & Amiri 1967 — Deficient hepatic glucose-6-phosphatase and muscle amylo-1,6-glucosidase with severe myopathy](Ozand-1967-Deficient-Hepatic-G6Pase-Severe-Myopathy) — The same 1967 paper as the Özand record, entered a second time in the corpus from PubMed and Web of Science; this record carries the DOI, PubMed ID, MeSH terms and citation count the other lacks.
 - [Huijing, Klein Obbink & Van Creveld 1968 — The activity of the debranching-enzyme system in leucocytes: a genetic study of GSD type III](Huijing-1968-Debranching-Enzyme-Leucocytes-Genetic-Study) — All 31 relatives of patients with debranching enzyme deficiency had leucocyte activity within the normal range (0.12-0.80 mU/mg protein), so heterozygotes could not be detected; stated in explicit contrast with other reports.
+- [Manderson, McKiddie, Manners & Stark 1968 — Liver glycogen accumulation in unstable diabetes](Manderson-1968-Liver-Glycogen-Unstable-Diabetes) — Two patients with brittle diabetes and hepatomegaly whose liver glycogen was high (8 per cent) with virtually normal structure and no enzyme deficiency, attributed to blood sugar swings and soluble insulin rather than a glycogenosis.
+- [Moses, Chayoth, Levin, Lazarovitz & Rubinstein 1968 — Glucose and glycogen metabolism in erythrocytes from normal and GSD type III subjects](Moses-1968-Glucose-Glycogen-Metabolism-Erythrocytes) — Intact erythrocytes from type III patients carry the full glycogen enzyme set and turn glycogen over; glucosyl units enter the outer tiers and are then transferred to the core, where they accumulate because amylo-1,6-glucosidase is absent.
 - [Williams & Field 1968 — Studies in glycogen storage disease 3. Limit dextrinosis: a genetic study](Williams-1968-Limit-Dextrinosis-Genetic-Study) — A three-generation family study finding tissue variability in the expression of both the homozygous and heterozygous states, with a patient whose leukocyte enzyme fell in the carrier range, and concluding simple Mendelian recessive inheritance.
 
 ## See also
