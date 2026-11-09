@@ -88,6 +88,9 @@ glucose and ketone body measurements during a fasting test are indexed.
 - [Glycogenosis classification](Glycogenosis-Classification) — the
   type III/IV-or-VI title discrepancy, an indexing-level reminder that
   these are distinct diseases.
+- [Khubal'd, Tabolin, Kotlukova & Biurdel' 1987](Khubald-1987-Metabolic-Adaptation-Food-Intake-Intervals)
+  — a possible shared co-author (transliterated differently) and a
+  closely related title, from a different country and journal.
 - [GSD III](GSD-III) · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - Later papers in this wiki: none yet link to this record specifically.
 
