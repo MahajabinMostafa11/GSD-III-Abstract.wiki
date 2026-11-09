@@ -391,5 +391,8 @@ subtype distinction and treat type III as one group.
 - [Eastwood 1977](Eastwood-1977-Disorders-Glycogen-Lipid-Metabolism) — a
   metadata-only neurology review grouping type III with types II, IV, V and
   VII
+- [Bosch 1979](Bosch-1979-Metabolic-Myopathies) — a closely parallel
+  metadata-only review two years later, grouping type III with types II, V
+  and VII
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

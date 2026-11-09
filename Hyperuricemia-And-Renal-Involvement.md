@@ -6,7 +6,7 @@ up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, theme/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "10.1007/BF00445157", "PMID:1057811", "10.1203/00006450-197803000-00008", "PMID:273863"]
+sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "10.1007/BF00445157", "PMID:1057811", "10.1203/00006450-197803000-00008", "PMID:273863", "10.1111/j.1651-2227.1979.tb18458.x", "PMID:294126"]
 updated: 2026-11-09
 ontology_id: HP:0002149
 ontology_label: Hyperuricemia
@@ -78,12 +78,23 @@ measurements (0.68% and 0.40%) in the same study.
   no context to interpret it as representative, high, low, or normal for
   type III.
 
+**C5.** Two children presenting with severe failure to thrive were found
+to have type III glycogen storage disease, and both also had defects of
+tubular acidification — an association the authors state had not
+previously been described.
+- Subtype scope: unspecified
+- Supported by: [Cohen 1979](Cohen-1979-Renal-Tubular-Acidosis-Type-III-Glycogenosis)
+- Contradicted or complicated by: none ingested
+- Evidence: C — the corpus's **first designed, type-III-specific renal
+  finding**, in two confirmed patients, though no enzyme values, lesion
+  type (proximal/distal), or treatment outcome is given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C4's single, undescribed
-control value. There is still no designed study of hyperuricemia **in** GSD
-III: C1-C3 concern other or unclassified diseases, and C4's type III patient
-is a comparator in someone else's type I study.
+control value and C5's two-patient series. C5 is the first designed study
+**of** a renal finding in confirmed type III patients; C1-C4 concern other,
+unclassified, or comparator cases.
 
 ## Open questions and disputes
 
@@ -98,11 +109,12 @@ is a comparator in someone else's type I study.
 - **No renal function data.** Beyond hematuria and the passage of calculi,
   nothing about the kidney — function, histology, tubular handling — appears in
   the corpus so far.
-- **A renal tubular acidosis record remains open.** A later record in this
-  batch is titled for renal tubular acidosis in type III glycogenosis and
-  belongs on this page when ingested. Until then this page should not be read
-  as giving a designed, type-III-specific account of renal or urate
-  involvement — C4's value is a comparator, not a study.
+- **The renal tubular acidosis record has arrived.** C5 now gives the
+  corpus's first designed, type-III-specific renal finding — two patients,
+  an association the source authors call previously undescribed. It
+  concerns **acidification**, not urate handling, so it does not resolve
+  C1-C4's urate questions; both mechanisms are now on record but
+  unconnected.
 
 ## Related
 
@@ -113,6 +125,8 @@ is a comparator in someone else's type I study.
 - [Benke 1978](Benke-1978-Uric-Acid-Metabolism-GSD-I-Therapy) — the single
   quantitative type III urate value in the corpus, reported only as a
   comparator for a type I therapeutic study
+- [Cohen 1979](Cohen-1979-Renal-Tubular-Acidosis-Type-III-Glycogenosis) —
+  the first designed, type-III-specific renal finding in the corpus
 - [GSD I](GSD-I) — the type both records point to
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Schaub 1975](Schaub-1975-Incidence-GSD-German-Federal-Republic) — the

@@ -6,7 +6,7 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: seed
-sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "10.1172/JCI105826", "PMID:5240360", "10.2337/diab.17.1.13", "PMID:166513", "Study of glycogen metabolism in the liver in type III glycogenosis (limit dextrinosis) (Voprosy Meditsinskoi Khimii 21(2):162-165, 1975)", "10.1016/0009-8981(76)90250-3", "PMID:1061645"]
+sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)", "10.1172/JCI105826", "PMID:5240360", "10.2337/diab.17.1.13", "PMID:166513", "Study of glycogen metabolism in the liver in type III glycogenosis (limit dextrinosis) (Voprosy Meditsinskoi Khimii 21(2):162-165, 1975)", "10.1016/0009-8981(76)90250-3", "PMID:1061645", "10.1111/j.1432-1033.1978.tb12098.x", "PMID:272984"]
 updated: 2026-11-09
 ---
 
@@ -197,6 +197,20 @@ patients — the abnormality is not uniform across the disease.
 - Evidence: C — a direct statement from a confirmed five-patient series,
   though the structural method is unstated and no values are given.
 
+**C13.** Urine from type III (and type II) patients contains glucose-only
+oligosaccharides beyond the previously known tetrasaccharide, including a
+type-III-associated branched heptasaccharide with four 1,4- and two
+1,6-linkages; the 1,6-linkage frequency may indicate branch points are more
+closely spaced in glycogen than generally assumed.
+- Subtype scope: unspecified
+- Supported by: [Lundblad 1978](Lundblad-1978-Urinary-Oligosaccharides-GSD-II-III)
+- Contradicted or complicated by: none ingested; it is a tentative
+  reinterpretation of the branch-point spacing this page's C4-C6 describe,
+  not a direct contradiction
+- Evidence: B — specific structural chemistry with proposed full
+  structures for three compounds, though the fourth (type-III-associated)
+  compound is only partially characterized and no patient count is given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record above distinguishes a
@@ -243,5 +257,8 @@ subtype.
 - [Brown 1978](Brown-1978-Lysosomal-Glycogen-Catabolism-Fibroblasts) — the
   undegraded core left by the branch-point block is not permanently inert:
   a slow lysosomal pathway degrades it further, in cultured fibroblasts
+- [Lundblad 1978](Lundblad-1978-Urinary-Oligosaccharides-GSD-II-III) — urinary
+  oligosaccharide structures suggesting branch points may be more closely
+  spaced than generally assumed
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

@@ -6,7 +6,7 @@ up: "[[Theme-Muscle-And-Neuromuscular]]"
 tags: [theme/muscle, system/muscle, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1016/s0022-3476(68)80328-2", "PMID:5236010", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "Biochemistry of Striated Muscle During Human (Enzyme Activities of Human Tissue, Karger, page 8, 1970)", "PMID:5271188"]
+sources: ["Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "10.1016/s0022-3476(67)80077-5", "PMID:4291476", "Biochemical investigation of an unusual case of glycogenosis (The Journal of Pediatrics 71(2):225-232, 1967)", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "10.1016/s0022-3476(68)80328-2", "PMID:5236010", "Occasional Survey: THE MUSCLE GLYCOGENOSES (The Lancet 291(7555):1301-1304, 1968)", "Studies in glycogen storage disease: III. Limit dextrinosis: a genetic study (The Journal of Pediatrics 72(2):214-221, 1968)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "Biochemistry of Striated Muscle During Human (Enzyme Activities of Human Tissue, Karger, page 8, 1970)", "PMID:5271188", "10.1002/mus.880020207", "PMID:161799", "10.1016/s0025-7125(16)31673-x", "PMID:157414"]
 updated: 2026-11-09
 ontology_id: HP:0003198
 ontology_label: Myopathy
@@ -188,6 +188,21 @@ cramps and frequently myoglobinuria**.
   numbers. **Myoglobinuria is new to the corpus here and is unattached to type
   III.**
 
+**C12.** In a confirmed infantile type III patient, muscle biopsy showed
+multicore structures (by light microscopy, histochemistry and electron
+microscopy) and type 1 fiber predominance with hypotrophy; the authors
+conclude two distinct disease entities — Forbes disease and multicore
+myopathy — may coexist, rather than the glycogenosis causing the multicore
+change.
+- Subtype scope: unspecified
+- Supported by: [Pellissier 1979](Pellissier-1979-Type-III-Glycogenosis-Multicore-Structures)
+- Contradicted or complicated by: none ingested; the authors' own
+  coexistence framing is itself a complication of reading any muscle
+  structural finding as part of type III pathology by default
+- Evidence: C — three convergent histopathological techniques in one
+  confirmed case, with a carefully hedged interpretation; no enzyme values
+  or quantification of the multicore burden are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested — **and this is now the sharpest
@@ -243,6 +258,11 @@ forbid. The observation is recorded; the inference is not made.
   [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features) — massive
   muscle glycogen with a **normal** debranching enzyme — bears on type III at
   all. It does not, and is kept as the exclusion case it is.
+- [Pellissier 1979](Pellissier-1979-Type-III-Glycogenosis-Multicore-Structures)
+  — the most detailed muscle histopathology in a confirmed type III
+  patient in the corpus
+- [Bosch 1979](Bosch-1979-Metabolic-Myopathies) — a metadata-only neurology
+  review, closely paralleling Eastwood 1977's scope two years later
 - [Zacks 1975](Zacks-1975-Myopathies-Diabetes-Metabolic-Diseases)
 - [Eastwood 1977](Eastwood-1977-Disorders-Glycogen-Lipid-Metabolism) —
   another metadata-only neurology review spanning type III among several
