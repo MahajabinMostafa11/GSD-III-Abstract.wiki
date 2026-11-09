@@ -90,6 +90,22 @@ phenomenon analogous to McArdle disease's phosphorylase isoenzyme switch.
   contrast (debrancher absent, phosphorylase normal); no activity values
   are given.
 
+**C5.** Residual debrancher activity need not be near-zero to keep
+glycogen accumulation minimal in cultured fibroblasts: one patient's
+fibroblasts had debrancher activity at about half of normal — matching
+the reduction in his own muscle biopsy — yet showed little glycogen by
+light or electron microscopy.
+- Subtype scope: unspecified
+- Supported by: [Furutani, Yano, Gotoh, Higashi, Hasegawa & Ohnishi 1990](Furutani-1990-Fibroblast-Properties-Debrancher-Deficiency)
+- Contradicted or complicated by: complements C3's much lower (<1%)
+  residual-activity figure in a different patient
+  ([Brown 1978](Brown-1978-Lysosomal-Glycogen-Catabolism-Fibroblasts));
+  the two records together suggest a wide range of residual fibroblast
+  activity can coexist with minimal visible glycogen accumulation, but
+  neither gives enough detail to reconcile the two figures directly
+- Evidence: C — single patient, no quantitative glycogen or activity
+  values beyond the qualitative "about half" and "little."
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.

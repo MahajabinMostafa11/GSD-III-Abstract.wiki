@@ -149,7 +149,7 @@ rather than enzyme kinetics.
   · [Theme — Models](Theme-Models)
 
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Furutani, Yano, Gotoh, Higashi, Hasegawa & Ohnishi 1990](Furutani-1990-Fibroblast-Properties-Debrancher-Deficiency).
 
 ## Ontology terms
 
