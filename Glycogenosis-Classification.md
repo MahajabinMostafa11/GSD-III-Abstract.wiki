@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase (Archives of Neurology 9(4):325-342, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "PMID:4957138", "10.2337/diab.14.6.333"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "10.1172/JCI104561", "PMID:14485050", "α-Glucosidase deficiency in generalized glycogen-storage disease (Pompe's disease) (Biochemical Journal 86(1):11, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "McArdle's disease: hereditary myopathy due to absence of muscle phosphorylase (Archives of Neurology 9(4):325-342, 1963)", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "PMID:4957138", "10.2337/diab.14.6.333", "10.1542/peds.38.1.111", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)"]
 updated: 2026-11-09
 ---
 
@@ -200,6 +200,26 @@ shown in 1964 to have type III.
   that the classification was being applied beyond what the assays could
   support.
 
+**C16.** The low glucose-6-phosphatase that frequently accompanies type III is
+**not** a second structural gene defect but a failure to regulate that enzyme's
+synthesis — so the combined picture does not require two mutations.
+- Subtype scope: unspecified
+- Supported by: [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) — a
+  fourfold induction of liver glucose-6-phosphatase by triamcinolone in a
+  patient with repeatedly demonstrated exceedingly low values;
+  [Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — induction
+  in two cases
+- Contradicted or complicated by: none ingested. **It bears directly on C7**,
+  the 1961 suggestion that the type I and type III loci are closely related: if
+  the low glucose-6-phosphatase is regulatory rather than structural, a shared
+  or adjacent locus is not needed to explain the co-occurrence. The two claims
+  are not strictly inconsistent — C7 was offered to explain sibling
+  co-occurrence of the two **diseases**, C16 explains co-occurrence of the two
+  **enzyme deficiencies** in one patient — and both are kept.
+- Evidence: C — at most two patients, probably overlapping between the two
+  reports, with the inference hedged as "suggests" in both. Developed on
+  [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction).
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above predate the
@@ -210,9 +230,12 @@ subtype distinction and treat type III as one group.
 - Whether type III is a single entity or divisible. See
   [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis), where
   the one ingested dispute on this point is recorded.
-- C7 is a genetic hypothesis from 1961 drawn from family co-occurrence. Later
-  batches may bear on it; until they do, it stands on this page as a hedged
-  suggestion and nothing more.
+- **C7 versus C16.** The 1961 locus-relationship suggestion and the 1966
+  regulatory account are the corpus's two competing explanations for why type
+  III and type I findings keep appearing together. C16 has an experiment behind
+  it and C7 has only family co-occurrence, but C16 rests on at most two
+  patients and explains a different observation. Both stand; neither is
+  withdrawn.
 - Whether "generalized glycogenosis" in a given early paper means the cardiac
   type or something else must be decided per paper. One ingested record
   carries conflicting assignments:
@@ -245,6 +268,7 @@ subtype distinction and treat type III as one group.
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [GSD I](GSD-I) · [GSD II (Pompe disease)](GSD-II-Pompe-Disease) ·

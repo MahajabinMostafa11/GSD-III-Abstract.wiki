@@ -69,6 +69,11 @@ claims live on the pages of the papers that made them.
   — lysosomal α-glucosidase absent in 2 type II patients; cord and placental
   enzyme measurement proposed for presymptomatic detection; endocardial
   fibroelastosis argued to be secondary to the disease.
+- [Toussaint & Danis 1965](Toussaint-1965-Ocular-Histopathology-Generalized-Glycogenosis)
+  — a 5-month-old girl with dyspnea, perioral cyanosis, palpebral edema and
+  generalized hypotonia after normal development to four months, whose sister
+  had died at four months; presented as the first comprehensive description of
+  the **ocular** changes, which the record truncates before giving.
 
 ## See also
 

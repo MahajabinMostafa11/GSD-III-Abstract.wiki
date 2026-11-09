@@ -54,6 +54,11 @@ claims live on the pages of the papers that made them.
   with a persistently enlarged liver and clinical and radiological gout,
   classified as type I on glucose-6-phosphatase deficiency; studied alongside an
   adult type III patient whose liver had shrunk.
+- [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) and
+  [Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — low liver
+  glucose-6-phosphatase **frequently** accompanies type III disease, and is
+  inducible fourfold by triamcinolone, which the authors read as a regulatory
+  rather than a structural defect in this enzyme.
 - [Illingworth 1965](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) — "In
   Type I glycogenosis, the hypoglycemia is explained by the deficiency of
   glucose-6-phosphatase", against which the other glycogenoses show
@@ -85,6 +90,7 @@ claims live on the pages of the papers that made them.
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement)
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance)
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)

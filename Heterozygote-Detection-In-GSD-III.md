@@ -6,7 +6,7 @@ up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, theme/diagnosis, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)"]
+sources: ["Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)"]
 updated: 2026-11-09
 ---
 
@@ -64,6 +64,22 @@ was carried out against defined control subjects.
   records the design and not a finding. The relatives studied and their
   relationships are not stated.
 
+**C4.** Carrier detection in a glycogenosis has been achieved by leukocyte
+enzyme assay — in a different disease, and with an inheritance conclusion that
+does not transfer to GSD III.
+- Subtype scope: other-disease — hepatic phosphorylase defect
+- Supported by: [Wallis 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood)
+  — summarizing the 1961 reports of Williams and Field and of Hülsmann et al:
+  in two families the **mother** had low leukocyte phosphorylase activity while
+  the **father and male siblings** were normal, and the mothers were healthy;
+  both groups postulated **sex-linked dominant** inheritance
+- Contradicted or complicated by: none ingested
+- Evidence: D — reported secondhand, five patients and two families across two
+  papers, neither ingested. **The sex-linked dominant conclusion is about
+  hepatic phosphorylase defect and says nothing about GSD III**, which is
+  autosomal recessive; it is recorded here as a worked example of the method,
+  not as an inheritance claim for this disease.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.
@@ -77,7 +93,16 @@ was carried out against defined control subjects.
 - Whether erythrocyte or leukocyte measurement proves more useful. Several
   later records in this batch are titled for leukocyte debranching enzyme and
   for heterozygote assays, and belong on this page when ingested.
-- **Both family studies in the corpus are unfinished business.**
+- **The one problem is stated plainly in the corpus**: genetic studies are
+  "hampered by the obvious difficulty of obtaining tissue from apparently
+  healthy relatives for enzyme assays"
+  ([Wallis 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood)).
+  Every claim on this page is an attempt to get round it.
+- **The most promising marker is not specific.** Raised erythrocyte glycogen
+  occurs in hepatic phosphorylase defect as well as in limit dextrinosis, so a
+  raised value in a relative does not identify which disease is being carried.
+  See [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay).
+- **Both GSD III family studies in the corpus are unfinished business.**
   [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen) reports a
   twofold elevation it calls only "suggestive", and
   [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme) is cut off before its
@@ -94,5 +119,7 @@ was carried out against defined control subjects.
 - [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
 - [Glycogenosis classification](Glycogenosis-Classification)
+- [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
+- [GSD VI](GSD-VI) — the disease in which carrier detection succeeded
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)

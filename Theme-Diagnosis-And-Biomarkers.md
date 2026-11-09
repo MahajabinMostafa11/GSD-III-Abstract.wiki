@@ -29,6 +29,10 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis) — Detecting a glycogenosis before it is clinically manifest: cord blood, placenta, and the tissues proposed for presymptomatic and prenatal testing.
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) — Functional tests — glucagon, epinephrine and related challenges — used in the corpus to probe glycogenolysis and to distinguish the glycogen storage diseases.
 
+### Treatments
+
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — Triamcinolone used to induce liver glucose-6-phosphatase in GSD III patients, as a mechanistic test of whether the low activity is regulatory or structural, and proposed as a diagnostic tool.
+
 ### Entities
 
 - [Galactosemia](Galactosemia) — An inherited enzyme defect cited alongside the glycogenoses as a cause of hypoglycemia, with a secondary-inhibition mechanism.
@@ -64,6 +68,10 @@ Debranching enzyme assay in leukocytes, erythrocytes, fibroblasts, liver and mus
 - [Limbeck & Kelley 1965 — \"Double barrel\" glucagon test: correlation with enzyme assays in limit dextrinosis](Limbeck-1965-Double-Barrel-Glucagon-Test) — In a patient with enzyme-confirmed type III disease the double barrel glucagon test gave results inconsistent with those previously reported and failed to establish the diagnosis; the authors conclude the test alone should not be relied on.
 - [Maki, Nakajima, Iida, Tarui & Ikura 1965 — A case of limit dextrinosis with lowered glucose-6-phosphatase activity](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase) — Metadata-only case report of limit dextrinosis in an adolescent male with lowered glucose-6-phosphatase activity; the record's MeSH indexes it to type I while the title says type III.
 - [Taricco Lavin & Repetto 1965 — Forbes' disease: a clinical case and a therapeutic trial with triiodothyronine](TariccoLavin-1965-Forbes-Disease-Triiodothyronine) — Metadata-only Spanish case report of Forbes' disease in a boy, with a therapeutic trial of triiodothyronine whose outcome is not in the record.
+- [Toussaint & Danis 1965 — Ocular histopathology in generalized glycogenosis (Pompe's disease)](Toussaint-1965-Ocular-Histopathology-Generalized-Glycogenosis) — The first comprehensive description of ocular changes in generalized glycogenosis, in a 5-month-old girl whose sister had died at four months; the record is truncated before the ocular findings.
+- [Jakovcic, Khachadurian & Hsia 1966 — The hyperlipidemia in glycogen storage disease](Jakovcic-1966-Hyperlipidemia-In-GSD) — Cholesterol, triglyceride and phospholipid measurements in plasma and lipoprotein fractions in eight cases of glycogen storage disease; the record is truncated before any result.
+- [Moses, Levin, Chayoth & Steinitz 1966 — Enzyme induction in a case of glycogen storage disease](Moses-1966-Enzyme-Induction-Triamcinolone) — In a patient with amylo-1,6-glucosidase type A and exceedingly low liver glucose-6-phosphatase, triamcinolone produced a fourfold rise in glucose-6-phosphatase, arguing the low activity was a regulatory rather than a structural gene defect.
+- [Wallis, Sidbury & Harris 1966 — Hepatic phosphorylase defect: studies on peripheral blood](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood) — Introduction to a peripheral blood study of hepatic phosphorylase defect, which records high erythrocyte glycogen in limit dextrinosis with demonstrably abnormal chain structure, and a postulated sex-linked dominant inheritance for the phosphorylase defect.
 
 ## See also
 

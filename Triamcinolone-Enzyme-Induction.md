@@ -1,0 +1,157 @@
+---
+type: treatment
+title: "Triamcinolone and enzyme induction"
+description: "Triamcinolone used to induce liver glucose-6-phosphatase in GSD III patients, as a mechanistic test of whether the low activity is regulatory or structural, and proposed as a diagnostic tool."
+up: "[[Theme-Treatment-And-Management]]"
+tags: [theme/treatment, theme/mechanisms, theme/genetics, theme/diagnosis, intervention/pharma, population/pediatric, subtype/unspecified]
+evidence: C
+lifecycle: active
+sources: ["10.1542/peds.38.1.111", "Enzyme induction in a case of glycogen storage disease (Pediatrics 38(1):111-121, 1966)", "Glucose-6-phosphatase induction by triamcinolone in human liver (Life Sciences 5(3):219-222, 1966)"]
+updated: 2026-11-09
+ontology_id: NCIT:C901
+ontology_label: Triamcinolone
+---
+
+# Triamcinolone and enzyme induction
+
+The steroid triamcinolone, given to patients with [GSD III](GSD-III) **not to
+treat the disease but to interrogate it**: can the low glucose-6-phosphatase
+that so often accompanies debranching enzyme deficiency be induced?
+
+> **NOT MEDICAL ADVICE.** This page summarizes two 1966 reports in which a
+> steroid was given to patients as a mechanistic and diagnostic test. It gives
+> no dosing, no indication and no recommendation, and nothing here should be
+> used to guide the care of any person. **No ingested record reports any
+> clinical benefit from triamcinolone in this disease**, and neither paper
+> proposes it as treatment.
+
+## Overview
+
+This is the corpus's most interesting use of a drug so far, and it is not
+therapeutic. Four Israeli investigators had noticed what three earlier records
+had also seen without explaining: **low liver glucose-6-phosphatase keeps
+turning up in type III patients whose debranching enzyme is entirely absent**.
+They framed two possibilities — two structural gene defects, or one structural
+defect plus a failure to *regulate* the other enzyme's synthesis — and found a
+way to tell them apart. A structural mutation should not be inducible; a
+regulatory failure might be. Triamcinolone induced the enzyme, in one patient
+**fourfold**.
+
+From that they proposed a **"triamcinolone induction test"**: a way to
+distinguish a regulatory gene disorder from a structural gene defect at the
+bedside, decades before either gene could be sequenced.
+
+**Trial or study status, as the corpus gives it:** no trial. Two companion case
+reports from one group in 1966, together covering **at most two patients**, and
+possibly the same patient twice. Uncontrolled, open-label, with no dose stated
+in either record.
+
+## Claims
+
+**C1.** Liver glucose-6-phosphatase activity is markedly subnormal in GSD III
+patients who have complete absence of amylo-1,6-glucosidase, and this is a
+frequent rather than exceptional finding.
+- Subtype scope: unspecified
+- Supported by: [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) — "low
+  levels of liver glucose-6-phosphatase activity have **frequently** been
+  found", with exceedingly low values **repeatedly demonstrated** in its own
+  patient; [Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) —
+  markedly subnormal in two cases. Converging with three earlier records that
+  observed the combined picture without explaining it:
+  [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen),
+  [Perkoff 1962](Perkoff-1962-Glucagon-Effects-Three-Forms-Of-GSD),
+  [Maki 1965](Maki-1965-Limit-Dextrinosis-Lowered-G6Pase)
+- Contradicted or complicated by: none ingested
+- Evidence: C — multiple independent records agree the combination occurs, and
+  "repeatedly demonstrated" in one patient removes assay artefact. But
+  **"frequently" is unquantified**, no record gives an enzyme value, and the
+  two 1966 records may share a patient.
+
+**C2.** Triamcinolone administration induces liver glucose-6-phosphatase
+activity in these patients — fourfold in the one patient where a magnitude is
+reported.
+- Subtype scope: unspecified
+- Supported by: [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) —
+  **fourfold increase**, in a patient described as amylo-1,6-glucosidase type
+  A; [Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) —
+  induction obtained in two cases, magnitude not stated
+- Contradicted or complicated by: none ingested
+- Evidence: C — a specific, quantified before-and-after result against
+  repeatedly measured baselines, which is more than most records in this batch
+  offer. Held back from B by: **at most two patients**, no control or placebo
+  period, **no dose or duration in either record**, and probable overlap
+  between the two reports.
+
+**C3.** The inducibility means the low glucose-6-phosphatase is a **regulatory**
+disorder of enzyme biosynthesis, not a second structural gene defect.
+- Subtype scope: unspecified
+- Supported by: [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone);
+  [Steinitz 1966](Steinitz-1966-G6Pase-Induction-By-Triamcinolone)
+- Contradicted or complicated by: none ingested
+- Evidence: C — **this is an inference, not a measurement**, and both records
+  say "suggests". Inducibility argues against a structural defect in the
+  induced enzyme; it does not by itself establish a regulatory gene disorder,
+  and no regulatory element was identified. The argument's premise — that
+  structural mutations are not inducible — is asserted, not tested.
+
+**C4.** A triamcinolone induction test can distinguish a regulatory gene
+disorder affecting enzyme synthesis from a structural gene defect.
+- Subtype scope: unspecified
+- Supported by: [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) — the
+  authors propose it explicitly as a diagnostic tool "in similar situations"
+- Contradicted or complicated by: none ingested
+- Evidence: D — **a proposal, never validated.** No dose, no protocol, no
+  threshold for a positive result, no second disease tested, and no ingested
+  record uses the test afterwards.
+
+## Evidence by subtype
+
+**IIIa, IIIb, IIIc, IIId:** nothing ingested. One of the two records describes
+its patient as **"amylo-1,6-glucosidase type A"**, which is the corpus's
+second use of an A/B designation for this disease after
+[Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter). **Neither is
+established to correspond to IIIa or IIIb**, and no claim here is treated as
+subtype-specific. See
+[Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis).
+
+## Open questions and disputes
+
+- **No dose, anywhere.** Neither record states the triamcinolone dose, route or
+  duration, so the finding cannot be reproduced and the proposed test cannot be
+  performed from the corpus.
+- **How many patients, really?** Between them the two records describe one case
+  and two cases, by the same authors in the same year. The honest total is **at
+  most two**.
+- **An internal tension in the fuller record.**
+  [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) reports **low**
+  insulin-like activity in the patient's plasma, and in the same passage notes
+  that in rats insulin **suppresses** this enzyme. Low insulin activity would
+  predict higher, not lower, glucose-6-phosphatase. **The record does not
+  address this**, and nor does this wiki.
+- **The rat evidence is borrowed.** Steroid induction and insulin suppression of
+  glucose-6-phosphatase are cited from rat work, not shown here in humans
+  except by the induction result itself.
+- **Nothing on clinical effect.** Neither record says whether the patients were
+  any better for having had a steroid, or whether the induced enzyme improved
+  glucose homeostasis. **Enzyme induction is not a clinical outcome**, and this
+  page does not treat it as one.
+- Whether the induction test was ever taken up. No later ingested record uses
+  it.
+
+## Related
+
+- [GSD III](GSD-III)
+- [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme)
+- [Glycogenosis classification](Glycogenosis-Classification) — the combined
+  type III and type I enzyme picture, and the 1961 locus suggestion this bears
+  on
+- [AGL gene](AGL-Gene) — structural versus regulatory defects
+- [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — the
+  "type A" designation
+- [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
+- [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin),
+  [Glucagon as treatment](Glucagon-As-Treatment),
+  [Triiodothyronine](Triiodothyronine) — the agents given with therapeutic
+  intent, as against this one
+- [GSD I](GSD-I)
+- [Theme — Treatment and Management](Theme-Treatment-And-Management)

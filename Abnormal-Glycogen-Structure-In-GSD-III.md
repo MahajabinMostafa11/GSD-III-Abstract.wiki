@@ -6,7 +6,7 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, subtype/unspecified]
 evidence: C
 lifecycle: seed
-sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)"]
+sources: ["PMID:13627929", "Degradation of glycogen in tissues from generalized glycogen storage disease", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Glucagon tolerance test in glycogen storage disease (The Journal of Pediatrics 60(4):545-549, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "PMID:14237418", "Generalized glycogenosis: Report of a case with deficiency of alpha glucosidase (The Journal of Pediatrics 65(2):243-251, 1964)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)"]
 updated: 2026-11-09
 ---
 
@@ -117,7 +117,20 @@ enzyme is deficient: phosphorylase removes the 1,4-linked units and the
   rather than demonstrated by it, and **the sentence is truncated** just after
   this point.
 
-**C7.** Massive muscle glycogen accumulation can occur with **structurally
+**C7.** Glycogen chain structure can be probed from a blood sample: β-amylase
+degradation of erythrocyte glycogen demonstrated abnormally short **and** long
+chain structure in glycogen storage disease.
+- Subtype scope: unspecified, spanning limit dextrinosis and hepatic
+  phosphorylase defect
+- Supported by: [Wallis 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood)
+  — summarizing Sidbury et al's erythrocyte glycogen series
+- Contradicted or complicated by: none ingested
+- Evidence: D — reported secondhand in another paper's introduction, with no
+  method or values, and **which abnormality belongs to which disease is not
+  stated**. Both directions — short and long — are reported, which is itself
+  notable: the structural abnormality is not simply "shorter outer chains".
+
+**C8.** Massive muscle glycogen accumulation can occur with **structurally
 normal** glycogen, so storage does not imply a structural abnormality.
 - Subtype scope: other-disease — the patient's debranching enzyme was normal
 - Supported by: [Andersen 1962](Andersen-1962-Muscle-Glycogenosis-Unusual-Features)
@@ -156,5 +169,6 @@ subtype.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis)
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III)
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses)
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
 - [GSD V (McArdle disease)](GSD-V-McArdle-Disease)
 - [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms)

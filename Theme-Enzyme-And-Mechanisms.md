@@ -28,6 +28,10 @@ Amylo-1,6-glucosidase and 4-alpha-glucanotransferase activities; limit dextrin a
 - [Provocation tests in the glycogenoses](Provocation-Tests-In-Glycogenoses) — Functional tests — glucagon, epinephrine and related challenges — used in the corpus to probe glycogenolysis and to distinguish the glycogen storage diseases.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — The 1961 dispute over whether limit dextrinosis (type III) should be divided into subgroups, and on what enzymatic grounds.
 
+### Treatments
+
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — Triamcinolone used to induce liver glucose-6-phosphatase in GSD III patients, as a mechanistic test of whether the low activity is regulatory or structural, and proposed as a diagnostic tool.
+
 ### Source summaries
 
 - [Di Sant'Agnese 1959 — Diseases of glycogen storage, with special reference to the cardiac type](Di-SantAgnese-1959-Cardiac-Type-Glycogenosis) — Narrative review distinguishing the cardiac type of generalized glycogenosis from the other glycogen storage diseases, with a myocardial glycogen threshold and secondhand type III cardiac data.
@@ -43,6 +47,9 @@ Amylo-1,6-glucosidase and 4-alpha-glucanotransferase activities; limit dextrin a
 - [Kahana, Telem, Steinitz & Solomon 1964 — Generalized glycogenosis with acid maltase deficiency](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase) — A case of generalized glycogenosis diagnosed during life, with acid maltase absent in liver, heart and muscle and debrancher enzyme, glucose-6-phosphatase, phosphorylase and glycogen structure all normal.
 - [Illingworth 1965 — Enzymatic defects as causes of hypoglycemia](Illingworth-1965-Enzymatic-Defects-Hypoglycemia) — Symposium review of enzymatic hypoglycemia, which places type I hypoglycemia with glucose-6-phosphatase deficiency, calls the hypoglycemia of other glycogenoses intermittent, and attributes fasting hypoglycemia in very young children with limit dextrinosis to gluconeogenesis that cannot keep pace.
 - [Limbeck & Kelley 1965 — \"Double barrel\" glucagon test: correlation with enzyme assays in limit dextrinosis](Limbeck-1965-Double-Barrel-Glucagon-Test) — In a patient with enzyme-confirmed type III disease the double barrel glucagon test gave results inconsistent with those previously reported and failed to establish the diagnosis; the authors conclude the test alone should not be relied on.
+- [Moses, Levin, Chayoth & Steinitz 1966 — Enzyme induction in a case of glycogen storage disease](Moses-1966-Enzyme-Induction-Triamcinolone) — In a patient with amylo-1,6-glucosidase type A and exceedingly low liver glucose-6-phosphatase, triamcinolone produced a fourfold rise in glucose-6-phosphatase, arguing the low activity was a regulatory rather than a structural gene defect.
+- [Steinitz, Moses, Chayoth & Levin 1966 — Glucose-6-phosphatase induction by triamcinolone in human liver](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — Markedly subnormal liver glucose-6-phosphatase in two cases of type III disease, inducible by triamcinolone, which the authors read as a regulatory rather than a structural defect.
+- [Wallis, Sidbury & Harris 1966 — Hepatic phosphorylase defect: studies on peripheral blood](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood) — Introduction to a peripheral blood study of hepatic phosphorylase defect, which records high erythrocyte glycogen in limit dextrinosis with demonstrably abnormal chain structure, and a postulated sex-linked dominant inheritance for the phosphorylase defect.
 
 ## See also
 

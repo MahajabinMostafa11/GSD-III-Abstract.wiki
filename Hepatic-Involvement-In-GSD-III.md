@@ -211,6 +211,8 @@ applied.
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement)
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses)
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — liver
+  glucose-6-phosphatase, gluconeogenic control, and its induction
 - [Galactosemia](Galactosemia) · [Hereditary fructose intolerance](Hereditary-Fructose-Intolerance) — the other enzyme defects cited as causes of hypoglycemia
 - [GSD I](GSD-I) — the other hepatic glycogenosis, and the main differential
 - [Theme — Hepatic Manifestations](Theme-Hepatic)

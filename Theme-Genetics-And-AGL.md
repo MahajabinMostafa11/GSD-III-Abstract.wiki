@@ -27,6 +27,10 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis) — Detecting a glycogenosis before it is clinically manifest: cord blood, placenta, and the tissues proposed for presymptomatic and prenatal testing.
 - [Subdivision of limit dextrinosis](Subdivision-Of-Limit-Dextrinosis) — The 1961 dispute over whether limit dextrinosis (type III) should be divided into subgroups, and on what enzymatic grounds.
 
+### Treatments
+
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — Triamcinolone used to induce liver glucose-6-phosphatase in GSD III patients, as a mechanistic test of whether the low activity is regulatory or structural, and proposed as a diagnostic tool.
+
 ### Entities
 
 - [AGL gene](AGL-Gene) — The gene encoding the glycogen debranching enzyme; biallelic loss-of-function causes GSD III.
@@ -41,6 +45,9 @@ The AGL gene and its transcripts; reported variants and the notations used for t
 - [Hers 1964 — Glycogen storage disease (book chapter)](Hers-1964-Glycogen-Storage-Disease-Chapter) — A 44-page review chapter whose surviving fragment distinguishes limit dextrinosis A from limit dextrinosis B; the record's main abstract field holds a modern molecular paper's text.
 - [Van Creveld & Huijing 1964 — Differential diagnosis in two adults with a long history of glycogenosis](VanCreveld-1964-Differential-Diagnosis-Two-Adults) — Two patients first described in 1928 and 1932, reinvestigated with white and red blood cell enzyme determinations and reclassified from type I to type III debranching enzyme deficiency.
 - [Dincsoy, Dincsoy, Kessler, Jackson & Sidbury 1965 — Generalized glycogenosis with endocardial fibroelastosis](Dincsoy-1965-Generalized-Glycogenosis-Endocardial-Fibroelastosis) — Lysosomal alpha-glucosidase absent in two type II patients, cord and placental enzyme measurement proposed for presymptomatic detection, and endocardial fibroelastosis argued to be a secondary and under-recognized phenomenon.
+- [Moses, Levin, Chayoth & Steinitz 1966 — Enzyme induction in a case of glycogen storage disease](Moses-1966-Enzyme-Induction-Triamcinolone) — In a patient with amylo-1,6-glucosidase type A and exceedingly low liver glucose-6-phosphatase, triamcinolone produced a fourfold rise in glucose-6-phosphatase, arguing the low activity was a regulatory rather than a structural gene defect.
+- [Steinitz, Moses, Chayoth & Levin 1966 — Glucose-6-phosphatase induction by triamcinolone in human liver](Steinitz-1966-G6Pase-Induction-By-Triamcinolone) — Markedly subnormal liver glucose-6-phosphatase in two cases of type III disease, inducible by triamcinolone, which the authors read as a regulatory rather than a structural defect.
+- [Wallis, Sidbury & Harris 1966 — Hepatic phosphorylase defect: studies on peripheral blood](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood) — Introduction to a peripheral blood study of hepatic phosphorylase defect, which records high erythrocyte glycogen in limit dextrinosis with demonstrably abnormal chain structure, and a postulated sex-linked dominant inheritance for the phosphorylase defect.
 
 ## See also
 

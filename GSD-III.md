@@ -89,9 +89,11 @@ identity anchor and the hub of hubs. Current entry points:
 - [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Synthetic androgen (Halotestin)](Synthetic-Androgen-Halotestin),
   [Glucagon as treatment](Glucagon-As-Treatment) and
-  [Triiodothyronine](Triiodothyronine) — the three drugs on record so far: one
-  reported to help two patients, one to fail in four, and one whose outcome the
-  corpus does not report
+  [Triiodothyronine](Triiodothyronine) — the three drugs given with therapeutic
+  intent so far: one reported to help two patients, one to fail in four, and
+  one whose outcome the corpus does not report
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction) — a drug
+  given not to treat but to test a mechanism
 
 ## See also
 

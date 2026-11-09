@@ -6,7 +6,7 @@ up: "[[Theme-Other-Systems]]"
 tags: [theme/other-systems, theme/hepatic, subtype/unspecified]
 evidence: D
 lifecycle: seed
-sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929"]
+sources: ["Liver glycogen disease: Report of a case of hyperuricemia, renal calculi and no demonstrable enzyme defect (The American Journal of Medicine 36(3):443-449, 1964)", "PMID:13627929", "The hyperlipidemia in glycogen storage disease (The Journal of Laboratory and Clinical Medicine 68(5):769-779, 1966)"]
 updated: 2026-11-09
 ontology_id: HP:0003077
 ontology_label: Hyperlipidemia
@@ -57,6 +57,16 @@ pointing toward the combustion of large amounts of fat.
   oxidation**, not about blood lipid concentrations. It does not belong with C1
   and is not combined with it.
 
+**C3.** Cholesterol, triglycerides and total and individual phospholipids were
+measured in plasma and in lipoprotein fractions across eight cases of glycogen
+storage disease.
+- Subtype scope: unspecified — **the types of the eight cases are not stated**
+- Supported by: [Jakovcic 1966](Jakovcic-1966-Hyperlipidemia-In-GSD)
+- Contradicted or complicated by: none ingested
+- Evidence: D — **the record is truncated before any result.** This claim
+  records what was measured, in how many patients, and nothing about what was
+  found. It is the largest lipid study in the corpus and contributes no value.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. Nor is there evidence for GSD III
@@ -73,6 +83,10 @@ as a whole; neither record on this page concerns a confirmed GSD III patient.
   toward type I, which if it held would make it a discriminator rather than a
   shared feature. One patient is not enough to settle that, and that patient
   turned out not to have type I.
+- **The one real study is unreadable.** C3 measured a full lipid panel across
+  plasma and lipoprotein fractions in eight patients, and the record stops
+  mid-sentence before the results. Whether those eight included type III
+  patients is also unstated.
 - Several later records in this batch are titled for hyperlipidemia, serum
   lipoproteins and triglyceride clearing in glycogen storage disease, and belong
   on this page when ingested.

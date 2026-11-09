@@ -6,7 +6,7 @@ up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, theme/mechanisms, subtype/unspecified, status/contested]
 evidence: D
 lifecycle: contested
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease (Advances in Metabolic Disorders 1:1-44, 1964)", "A CASE OF LIMIT DEXTRINOSIS (Biochemical Journal 79(3):P18, 1961)"]
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Glycogen storage disease (Advances in Metabolic Disorders 1:1-44, 1964)", "A CASE OF LIMIT DEXTRINOSIS (Biochemical Journal 79(3):P18, 1961)", "10.1542/peds.38.1.111"]
 updated: 2026-11-09
 ---
 
@@ -82,6 +82,18 @@ by a concentration that is elevated in A and nearly normal in B.
   tissue, units and values behind the distinction are all unavailable. A Tier 3
   book chapter, sole source, with a spliced fragment as its only usable text.
 
+**C4.** The A/B designation was in working use beyond the chapter that
+introduced it: a 1966 case report describes its patient as
+"amylo-1,6-glucosidase **type A**".
+- Subtype scope: unspecified — **not established to be IIIa**
+- Supported by: [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone)
+- Contradicted or complicated by: none ingested. It neither confirms nor
+  explains C3: the record uses the label without defining it.
+- Evidence: D — a label applied to one patient, with **no criterion given for
+  applying it**. Its value is that it shows the A/B scheme was in clinical use,
+  by a different group, two years after
+  [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter).
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The modern subtypes do not
@@ -102,10 +114,15 @@ anywhere in this wiki.
   classificatory conclusion is the author's argument rather than a result.
 - Whether any later-ingested evidence bears on a trans-α-glucosylase at all.
 - **What the A/B distinction was actually measuring.** This is the single most
-  answerable open question on the page: the record states that a concentration
-  differed between the two forms and then truncates before naming it. Any later
-  record that names an analyte separating two forms of limit dextrinosis
+  answerable open question on the page: the 1964 record states that a
+  concentration differed between the two forms and then truncates before naming
+  it, and the 1966 record applies the label without stating any criterion. Any
+  later record that names an analyte separating two forms of limit dextrinosis
   belongs here.
+- **Whether the "type A" of 1966 is the "limit dextrinosis A" of 1964.** The
+  two records come from different groups and neither cites a definition. The
+  wiki treats them as the same vocabulary and **not** as established to be the
+  same category.
 - **Whether the 1964 A/B division and the modern IIIa/IIIb subtypes are the
   same distinction.** The corpus as ingested does not say, and this wiki does
   not assume it.
@@ -117,6 +134,8 @@ anywhere in this wiki.
 - [Glycogenosis classification](Glycogenosis-Classification)
 - [Manners & Wright 1961](Manners-1961-Case-Of-Limit-Dextrinosis) — unresolved identification
 - [Hers 1964](Hers-1964-Glycogen-Storage-Disease-Chapter) — the A/B division
+- [Moses 1966](Moses-1966-Enzyme-Induction-Triamcinolone) — "type A" in clinical use
+- [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
 - [GSD I](GSD-I) — "von Gierke's disease" in the 1964 chapter's wording
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)

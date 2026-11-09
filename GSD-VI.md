@@ -38,9 +38,19 @@ claims live on the pages of the papers that made them.
   glucose-6-phosphatase might have a mild type I. Both offered as
   possibilities.
 
+- [Wallis 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood) —
+  a peripheral blood study of **hepatic phosphorylase defect**. Its
+  introduction records that very low leukocyte phosphorylase activity was found
+  in five such patients in 1961, that in two families the healthy mother shared
+  it while father and male siblings did not, and that **sex-linked dominant**
+  inheritance was postulated. That inheritance claim belongs to this disease,
+  not to GSD III.
+
 ## See also
 
 - [GSD III](GSD-III) · [GSD I](GSD-I)
 - [Glycogenosis classification](Glycogenosis-Classification)
+- [Leukocyte and blood cell enzyme assay](Leukocyte-And-Blood-Cell-Enzyme-Assay)
+- [Heterozygote detection in GSD III](Heterozygote-Detection-In-GSD-III)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers) ·
   [Theme — Hepatic Manifestations](Theme-Hepatic)

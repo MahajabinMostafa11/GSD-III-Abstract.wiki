@@ -6,7 +6,7 @@ up: "[[Theme-Diagnosis-And-Biomarkers]]"
 tags: [theme/diagnosis, theme/genetics, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)"]
+sources: ["Leukocyte debranching enzyme in glycogen storage disease (The Journal of Clinical Investigation 42(5):656-660, 1963)", "Diagnosis of generalized glycogen storage disease (Pompe's disease) (The Journal of Pediatrics 63(5):984-987, 1963)", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "Hepatic phosphorylase defect: studies on peripheral blood (American Journal of Diseases of Children 111(3):278-282, 1966)"]
 updated: 2026-11-09
 ---
 
@@ -109,6 +109,41 @@ content — are also candidate blood-based tests.
 - Evidence: D — "presumably" is the source's word in the first record, and the
   second is truncated before its results
 
+**C7.** The reason the field turned to blood is that healthy relatives cannot
+be biopsied: genetic studies of glycogen storage disease were "hampered by the
+obvious difficulty of obtaining tissue from apparently healthy relatives for
+enzyme assays".
+- Subtype scope: not applicable — a statement about method
+- Supported by: [Wallis 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood)
+- Contradicted or complicated by: none ingested
+- Evidence: C — a clear statement of rationale by investigators in the field,
+  which is the kind of claim a paper's introduction can carry
+
+**C8.** Raised erythrocyte glycogen is **not specific** to type III: high
+concentrations occur both in limit dextrinosis **and** in hepatic phosphorylase
+defect.
+- Subtype scope: unspecified, and spanning two diseases
+- Supported by: [Wallis 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood)
+  — summarizing Sidbury et al's series of "many cases"
+- Contradicted or complicated by: **this qualifies C5 and C6**, and the
+  "twice normal" finding in
+  [Eberlein 1962](Eberlein-1962-Heterogeneous-GSD-Siblings-Androgen): a raised
+  blood glycogen is an indication of *a* glycogenosis, not of debranching
+  enzyme deficiency in particular.
+- Evidence: D — reported secondhand in another paper's introduction, with "many
+  cases" unquantified and no values. **Recorded prominently because it is a
+  limitation the other records do not state.**
+
+**C9.** Glycogen **structure**, not only its quantity, can be probed from a
+blood sample: β-amylase degradation of erythrocyte glycogen demonstrated
+abnormally short **and** long chain structure.
+- Subtype scope: unspecified, spanning limit dextrinosis and hepatic
+  phosphorylase defect
+- Supported by: [Wallis 1966](Wallis-1966-Hepatic-Phosphorylase-Defect-Peripheral-Blood)
+- Contradicted or complicated by: none ingested
+- Evidence: D — secondhand, no method, no values, and which abnormality belongs
+  to which disease is not stated
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -134,6 +169,10 @@ tissue.
   named as an indicator by two independent groups — Eberlein's "twice normal"
   in relatives and Van Creveld's "high glycogen content of the blood" — and
   neither anchors it to a measured normal.
+- **And it is not specific.** C8 reports the same elevation in hepatic
+  phosphorylase defect, which means a raised blood glycogen cannot by itself
+  point to the debranching enzyme. This is the most important qualification on
+  the page and it comes from a single secondhand sentence.
 - **What normal is.** "Extremely low" and "twice normal" are the only
   quantitative statements in the corpus, and neither is anchored to a stated
   normal value.
@@ -158,6 +197,7 @@ tissue.
   search for an accessible tissue, pushed earlier in life
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
 - [Glycogenosis classification](Glycogenosis-Classification)
-- [GSD II (Pompe disease)](GSD-II-Pompe-Disease)
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
+- [GSD II (Pompe disease)](GSD-II-Pompe-Disease) · [GSD VI](GSD-VI)
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
