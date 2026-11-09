@@ -130,6 +130,7 @@ from a global hepatic failure.
   at birth, is consistent with that review's general statement about the
   glycogenoses as a class.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
+- Later papers in this wiki: [Babiker, Karrar, Hawass & Patel 1987](Babiker-1987-Ultrasound-Childhood-Liver-Disease).
 
 ## Ontology terms
 
