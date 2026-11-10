@@ -141,7 +141,7 @@ debranching-activity assay in cultured amniotic fluid cells.
   — an earlier description of a related qualitative hydrolysis-based
   assay extended to amniotic fluid cells and chorionic villi.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Yang, Stewart, Ding & Chen 1991](Yang-1991-Mild-Adult-Case-Complete-Debrancher-Absence).
+- Later papers in this wiki: [Yang, Stewart, Ding & Chen 1991](Yang-1991-Mild-Adult-Case-Complete-Debrancher-Absence); [Yang, Ding, Enghild, Bao & Chen 1992](Yang-1992-Molecular-Cloning-Human-Muscle-Debrancher-cDNA).
 
 ## Ontology terms
 

@@ -117,7 +117,7 @@ record does not identify what that factor is.
 - [Myopathy in GSD III](Myopathy-In-GSD-III) — elevated CK and
   late-onset myopathy as a presenting feature in an adult.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Yang, Ding, Enghild, Bao & Chen 1992](Yang-1992-Molecular-Cloning-Human-Muscle-Debrancher-cDNA).
 
 ## Ontology terms
 

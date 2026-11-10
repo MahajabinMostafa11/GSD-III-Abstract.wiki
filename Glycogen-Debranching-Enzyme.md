@@ -202,6 +202,25 @@ retardation).
 - Evidence: C — one patient, but a clear, well-documented dissociation
   between protein status and clinical course.
 
+**C12.** The full-length human muscle debrancher cDNA has been cloned
+and sequenced: a 4545-bp coding region plus a 2371-bp 3'-UTR, encoding
+a calculated 172,614-Da protein that matches the purified protein's
+measured size (Mr 165,000 ± 500) and resolves the 160 vs. 164 kDa
+discrepancy noted under C8/C9; 88% amino-acid identity with porcine
+debrancher; mRNA is ~7 kb in human muscle, lymphoblastoid cells, and
+porcine muscle. Of 4 deficient patients tested, 2 had reduced
+debrancher mRNA and 2 had no detectable mRNA abnormality.
+- Subtype scope: unspecified
+- Supported by: [Yang, Ding, Enghild, Bao & Chen 1992](Yang-1992-Molecular-Cloning-Human-Muscle-Debrancher-cDNA)
+  — completes the same Duke group's 1989 partial cloning report
+  ([Ding, Harris, Yang & Chen 1989](Ding-1989-Cloning-cDNA-Human-Muscle-Glycogen-Debrancher))
+- Contradicted or complicated by: the 2-of-4 patients with normal mRNA
+  despite confirmed deficiency extends the protein-level dissociation
+  already noted under C11 to the mRNA level
+- Evidence: B — a direct molecular cloning and sequencing result with
+  interspecies and patient-level confirmation, though only 4 patients
+  were examined by RNA blot and no mutation data is given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above treat type III
