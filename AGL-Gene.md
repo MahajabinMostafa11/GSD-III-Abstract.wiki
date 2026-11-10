@@ -42,6 +42,7 @@ molecularly. The first molecular variants were ingested from 1996 records:
 | IVS G(+1)→T (donor splice site, upstream exon not numbered; causes exon skipping, truncated protein) | unspecified | 1 patient (paternal allele); first splice site mutation identified in this gene | [Okubo, Aoyama & Murase 1996](Okubo-1996-Donor-Splice-Site-Mutation-GDE) |
 | Aberrant 5.8-kb EcoRI fragment (maternal allele in the same patient; underlying sequence change not characterized) | unspecified | 1 patient | [Okubo, Aoyama & Murase 1996](Okubo-1996-Donor-Splice-Site-Mutation-GDE) |
 | 4529insA (3'-coding region; frameshift causing Y1510X nonsense at codon 1510) | IIIa (severe phenotype; fatal at age 4) | homozygous in 1 patient; absent from 20 controls and 18 other GSD-III patients (14 IIIa, 4 IIIb) | [Shen, Bao & Chen 1997](Shen-1997-4529insA-Severe-Phenotype-IIIa) |
+| 4455delT (3'-coding region; changes 17 carboxy-terminal amino acids, truncates the last 30 of 1532 aa) | IIIa (North African Jewish founder population) | homozygous in a North African Jewish population (disease prevalence 1:5400, carrier 1:35); absent from 18 patients of other ethnic origins | [Parvari, Moses, Shen, Hershkovitz, Lerner & Chen 1997](Parvari-1997-4455delT-Founder-Mutation-North-African-Jewish) |
 
 ## Inheritance and locus
 

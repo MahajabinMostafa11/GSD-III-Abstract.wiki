@@ -90,6 +90,14 @@ generalized glycogenosis with acid maltase deficiency.
   both hypoglycemia and myopathy (apparently all type IIIa); begins
   RFLP linkage analysis to characterize the causative AGL mutations
   in this population.
+- [Parvari, Moses, Shen, Hershkovitz, Lerner & Chen 1997](Parvari-1997-4455delT-Founder-Mutation-North-African-Jewish)
+  — the mutation this population's RFLP linkage analysis was working
+  toward: a single homozygous founder mutation, **4455delT**,
+  truncating the AGL protein's last 30 amino acids, found in this
+  North African Jewish GSD-IIIa population and absent from 18
+  patients of other ethnic origins. By the same senior investigator
+  (Moses) and overlapping co-authors (Parvari, Hershkovitz, Chen) as
+  the 1995 record above.
 
 ## The dispute this cohort is part of
 

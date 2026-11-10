@@ -148,7 +148,7 @@ causative mutations in this population.
   [Moses et al. 1986](Moses-1986-Neuromuscular-Involvement-GSD-III)
   — the same senior investigator's (Moses) earlier corpus records.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Parvari, Moses, Shen, Hershkovitz, Lerner & Chen 1997](Parvari-1997-4455delT-Founder-Mutation-North-African-Jewish) (the mutation-identification result this record's RFLP linkage analysis was working toward).
 
 ## Ontology terms
 
