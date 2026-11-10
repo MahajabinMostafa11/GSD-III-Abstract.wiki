@@ -121,7 +121,7 @@ not the most direct route in every case.
   — the same two investigators' (Labrune, Odièvre) other corpus
   record.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Labrune, Trioche, Duvaltier, Chevalier & Odièvre 1997](Labrune-1997-Hepatocellular-Adenomas-43-Patients) (same investigators, Labrune and Odièvre).
 
 ## Ontology terms
 

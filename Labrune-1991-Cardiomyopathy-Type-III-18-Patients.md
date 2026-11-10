@@ -119,7 +119,7 @@ independent of peripheral myopathy status.
   [Smit, Fernandes, Leonard, Matthews, Moses, Odièvre & Ullrich 1990](Smit-1990-Long-Term-Outcome-Glycogen-Storage-Diseases)
   — the same investigator's (Odièvre) other corpus records.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
-- Later papers in this wiki: [Labrune, Jehenson, Syrota & Odièvre 1992](Labrune-1992-In-Vivo-13C-NMR-Glycogen-Content); [Carvalho, Matthews, Leonard & Deanfield 1993](Carvalho-1993-Cardiomyopathy-GSD-III-Age-Progression).
+- Later papers in this wiki: [Labrune, Jehenson, Syrota & Odièvre 1992](Labrune-1992-In-Vivo-13C-NMR-Glycogen-Content); [Carvalho, Matthews, Leonard & Deanfield 1993](Carvalho-1993-Cardiomyopathy-GSD-III-Age-Progression); [Labrune, Trioche, Duvaltier, Chevalier & Odièvre 1997](Labrune-1997-Hepatocellular-Adenomas-43-Patients).
 
 ## Ontology terms
 

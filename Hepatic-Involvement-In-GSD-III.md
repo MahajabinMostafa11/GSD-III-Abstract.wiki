@@ -507,6 +507,22 @@ only the liver, not the systemic enzyme deficiency.
   milestone but no comparison group or long-term follow-up beyond 1
   year.
 
+**C39.** In a 43-patient series (GSD I and III), 25% of type III
+patients had hepatic adenomas at the time of study — occurring
+exclusively in males, with no affected females, unlike type I's 2:1
+male:female ratio; no malignant transformation occurred during
+follow-up, though serum protein levels were significantly higher in
+adenoma patients, and the authors recommend yearly alpha-fetoprotein
+plus ultrasound surveillance, with CT when an adenoma enlarges.
+- Subtype scope: unspecified
+- Supported by: [Labrune, Trioche, Duvaltier, Chevalier & Odièvre 1997](Labrune-1997-Hepatocellular-Adenomas-43-Patients)
+- Contradicted or complicated by: none ingested; by far the largest
+  and most systematic ingested adenoma series, substantially
+  extending C35's single-tumor-case finding
+- Evidence: B — a well-powered (43-patient), systematically
+  surveilled cohort, though the exact type III adenoma count is not
+  given directly, only the 25% rate.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
