@@ -523,6 +523,19 @@ near-normal, the one finding inconsistent with the diagnosis.
   rather than a reported enzyme assay, with an internally
   acknowledged diagnostic inconsistency.
 
+**C34.** In 9 type III patients (ages 3-45) with muscle weakness
+since childhood, 5 became progressive in adult life and 6 had
+cardiac involvement; 8 were subtyped IIIa and 1 IIId, none IIIb,
+consistent with C30's finding that muscle-tissue debrancher
+deficiency (IIIa/IIId) drives myopathy while IIIb is spared.
+- Subtype scope: mixed-reported — 8 iiia, 1 iiid
+- Supported by: [Fukuda, Sugie, Ito, Tsurui, Sugie & Igarashi 1996](Fukuda-1996-Nine-Cases-Debrancher-Deficiency-Muscle-Weakness)
+- Contradicted or complicated by: none ingested; consistent with and
+  extends C30
+- Evidence: B — a well-characterized, enzymatically subtyped series,
+  though entirely IIIb-free, so it cannot independently test whether
+  IIIb patients are spared.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted
