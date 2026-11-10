@@ -93,7 +93,7 @@ not that the patient himself had GSD III.
   III, V, and VII, the likely mechanistic link to this record's title.
 - [GSD III](GSD-III) ·
   [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Hisatome et al. 1991](Hisatome-1991-Hypoxanthine-Release-Gout-HGPRTase) (same research group, same purine-metabolism topic).
 
 ## Ontology terms
 
