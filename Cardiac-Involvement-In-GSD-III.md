@@ -244,6 +244,23 @@ myocardial fibrosis and cardiac failure.
 - Evidence: D — metadata-only (title alone); no severity grade,
   imaging finding, treatment, or outcome is recoverable.
 
+**C17.** Muscle debranching enzyme (or transferase) activity predicts
+cardiomyopathy: in 13 subtyped patients, the 3 with normal muscle
+enzyme activity (type IIIb) had no cardiomyopathy, while 6 of the 10
+with abnormal muscle enzyme activity (7 IIIa, 3 IIId) had progressive
+cardiomyopathy.
+- Subtype scope: mixed-reported — iiia, iiib, iiid
+- Supported by: [Coleman, Winter, Wolf, Gilchrist & Chen 1992](Wolf-1992-Correlation-Biochemical-Defects-Myopathy-Cardiomyopathy)
+- Contradicted or complicated by: none ingested; refines
+  [Myopathy in GSD III](Myopathy-In-GSD-III)'s C29, where an
+  unstratified 18-patient cohort found no relationship between
+  peripheral myopathy and cardiomyopathy — once stratified by muscle
+  enzyme subtype, the two track together
+- Evidence: A — a multi-center, subtype-stratified cohort (0/3 IIIb
+  affected vs. 6/10 IIIa+IIId affected), though small per-subtype
+  groups and not every IIIa/IIId patient developed cardiomyopathy
+  (unlike the complete separation seen for myopathy).
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above

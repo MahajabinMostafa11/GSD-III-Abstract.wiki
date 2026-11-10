@@ -132,7 +132,7 @@ liver disease.
 - [Ding, de Barsy, Brown, Coleman & Chen 1990](Ding-1990-Immunoblot-Subtypes-GSD-III)
   — the same investigators' (Coleman, Chen) other corpus record.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Coleman, Winter, Wolf, Gilchrist & Chen 1992](Wolf-1992-Correlation-Biochemical-Defects-Myopathy-Cardiomyopathy) (same year, likely overlapping cohort).
 
 ## Ontology terms
 

@@ -452,9 +452,30 @@ despite cardiomyopathy being present (by echocardiography, in 5 of 16
 children) independent of peripheral muscle status.
 - Subtype scope: unspecified
 - Supported by: [Labrune, Huguet & Odièvre 1991](Labrune-1991-Cardiomyopathy-Type-III-18-Patients)
-- Contradicted or complicated by: none ingested
+- Contradicted or complicated by: **complicated by C30**
+  ([Coleman, Winter, Wolf, Gilchrist & Chen 1992](Wolf-1992-Correlation-Biochemical-Defects-Myopathy-Cardiomyopathy)):
+  once patients are stratified by muscle debranching enzyme subtype,
+  myopathy and cardiomyopathy track together (both absent in IIIb,
+  both occurring in most IIIa/IIId patients) — this record's
+  unstratified 18-patient cohort may have mixed subtypes together,
+  obscuring the correlation C30 finds
 - Evidence: B — a dedicated 18-patient series, though the method for
   assessing "relationship" between the two is not detailed.
+
+**C30.** Muscle debranching enzyme (or transferase) activity predicts
+myopathy: in 13 subtyped patients, the 3 with normal muscle enzyme
+activity (type IIIb, despite liver deficiency) had no myopathy at
+all, while all 10 with abnormal muscle enzyme activity (7 IIIa, 3
+IIId) had progressive myopathy.
+- Subtype scope: mixed-reported — iiia, iiib, iiid
+- Supported by: [Coleman, Winter, Wolf, Gilchrist & Chen 1992](Wolf-1992-Correlation-Biochemical-Defects-Myopathy-Cardiomyopathy)
+  — three referral centers, immunoblot-subtyped
+- Contradicted or complicated by: none ingested; resolves much of
+  this page's long-standing uncertainty about which type III patients
+  develop myopathy
+- Evidence: A — a multi-center, subtype-stratified cohort with a
+  clean, complete separation (0/3 IIIb affected vs. 10/10 IIIa+IIId
+  affected), though small per-subtype groups.
 
 ## Evidence by subtype
 
