@@ -3,7 +3,7 @@ type: source-summary
 title: "Azael Meza, Ayub, Cantú & Flores 1991 — Diet therapy in severe clinical expression of debrancher deficiency"
 description: "An 11-year-old boy with severe type III (seizures, hypoglycemia, hepatomegaly, liver fibrosis, hepatic glycogen at 15 g/100 g tissue, liver debrancher deficiency with normal leukocyte activity) worsened on a high-carbohydrate diet and was switched to a low-carbohydrate, high-protein diet to increase gluconeogenic precursors."
 up: "[[Theme-Hepatic]]"
-tags: [theme/hepatic, theme/treatment, theme/diagnosis, evidence/case-report, population/pediatric, subtype/unspecified]
+tags: [theme/hepatic, theme/treatment, theme/diagnosis, evidence/case-report, population/pediatric, subtype/unspecified, status/possible-duplicate]
 evidence: D
 lifecycle: active
 sources: ["PMID:1844114"]
@@ -15,6 +15,7 @@ study_design: case-report
 subject: human
 subtype_scope: unspecified
 extends: "[[Dietary-Management]]"
+related: "[[Cantu-1991-Debrancher-Deficiency-Scholar-Record]]"
 pmid: "1844114"
 ---
 
@@ -110,10 +111,19 @@ approach.
   patients): the tension may reflect this patient's unusually severe
   presentation, a different balance of gluconeogenic capacity, or
   simply case-specific management, none of which either record states.
+- **Possible duplicate**: a severely garbled Google Scholar record,
+  [[Cantu-1991-Debrancher-Deficiency-Scholar-Record]], shares this
+  record's journal, volume, and start page (22:285), and its garbled
+  title fragment contains "Cantú," one of this record's authors — a
+  likely duplicate scrape of the same article, not merged, per this
+  project's no-merge rule.
 - No GSD III subtype is distinguished.
 
 ## Connections
 
+- [Garbled Scholar duplicate](Cantu-1991-Debrancher-Deficiency-Scholar-Record)
+  — likely the same article, scraped with severely garbled title and
+  author metadata.
 - [Dietary management](Dietary-Management) — a severe case where a
   high-carbohydrate diet is reported to worsen, not help, the clinical
   picture, in apparent tension with this corpus's cornstarch-benefit
