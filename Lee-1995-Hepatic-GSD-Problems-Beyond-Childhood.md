@@ -143,7 +143,7 @@ not only metabolic monitoring.
   [Lee, Burch & Leonard 1995](Lee-1995-Creatine-Kinase-Cardiomyopathy-Correspondence)
   — the same investigators' other corpus records, plausibly overlapping cohort.
 - [GSD III](GSD-III) · [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
-- Later papers in this wiki: [Lee, Deanfield, Burch, Baig, McKenna & Leonard 1997](Lee-1997-Functional-Significance-LVH-Type-III-HCM) (same investigators, a direct comparative follow-up on this record's LVH finding).
+- Later papers in this wiki: [Lee, Deanfield, Burch, Baig, McKenna & Leonard 1997](Lee-1997-Functional-Significance-LVH-Type-III-HCM) (same investigators, a direct comparative follow-up on this record's LVH finding); [Bodamer, Mayatepek & Leonard 1997](Bodamer-1997-Leucine-Glucose-Kinetics-Type-IIIa) (same investigator, Leonard).
 
 ## Ontology terms
 
