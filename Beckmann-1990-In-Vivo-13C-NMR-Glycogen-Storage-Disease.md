@@ -117,7 +117,7 @@ record.
 - [Myopathy in GSD III](Myopathy-In-GSD-III) — in vivo confirmation of
   elevated muscle (calf) glycogen in a living type IIIA patient.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Labrune, Jehenson, Syrota & Odièvre 1992](Labrune-1992-In-Vivo-13C-NMR-Glycogen-Content).
 
 ## Ontology terms
 
