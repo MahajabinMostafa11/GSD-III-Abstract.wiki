@@ -221,6 +221,22 @@ debrancher mRNA and 2 had no detectable mRNA abnormality.
   interspecies and patient-level confirmation, though only 4 patients
   were examined by RNA blot and no mutation data is given.
 
+**C13.** Recombinant human debrancher enzyme (GDE), expressed in a
+baculovirus/insect-cell system, is catalytically and antigenically
+active, with 70% secreted into the medium; a parallel recombinant
+acid alpha-glucosidase (GAA, the GSD II enzyme) was also active but
+could not be taken up by GSD II patient fibroblasts via
+mannose-6-phosphate receptor-mediated endocytosis, reflecting
+post-translational processing differences between insect and
+mammalian cells.
+- Subtype scope: unspecified
+- Supported by: [Wu, Van Hove, Huang & Chen 1996](Wu-1996-Recombinant-GDE-GAA-Insect-Cells)
+- Contradicted or complicated by: none ingested; the failed-uptake
+  finding is demonstrated for GAA, not independently tested for GDE
+- Evidence: B — a clear in vitro expression and uptake study, though
+  no GDE-specific uptake experiment or quantitative activity values
+  are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above treat type III
