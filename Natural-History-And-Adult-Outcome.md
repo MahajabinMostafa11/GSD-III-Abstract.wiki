@@ -289,6 +289,20 @@ well.
 - Evidence: C — a narrative review of the authors' own cohort, with
   no denominator given for the GSD VI/IX females specifically.
 
+**C21.** A GSD-IIIa child with recurrent hypoglycemia, seizures,
+severe cardiomegaly, and hepatomegaly died at 4 years of age; genetic
+analysis found a homozygous 4529insA (Y1510X) mutation in the GDE
+gene, absent from 20 controls and 18 other type III patients,
+suggesting this specific genotype is associated with a severe,
+fatal GSD-IIIa phenotype — the first ingested record of a death in
+type III.
+- Subtype scope: iiia
+- Supported by: [Shen, Bao & Chen 1997](Shen-1997-4529insA-Severe-Phenotype-IIIa)
+- Contradicted or complicated by: none ingested
+- Evidence: D — a single case; the genotype-severity association
+  rests on one observation, with no other homozygous 4529insA case
+  reported.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -309,10 +323,15 @@ apply to any of them.
 - **Historical outcome data carries its labels loosely.** C6 is a documented
   three-decade misclassification. Any natural history assembled from
   mid-century reports inherits that uncertainty.
-- **Nothing on mortality in GSD III.** No deaths, survival curves or causes of
-  death appear in the ingested records for type III. One review states that
-  some glycogenosis types "have been uniformly fatal despite all therapeutic
-  attempts" and **does not say which**
+- **Mortality in GSD III: one case now ingested.** C21 reports the
+  first and so far only ingested death in type III — a GSD-IIIa
+  child, homozygous for the 4529insA mutation, who died at age 4 with
+  recurrent hypoglycemia, seizures, severe cardiomegaly, and
+  hepatomegaly. No survival curve or population mortality rate exists
+  in the corpus; this is a single severe-phenotype case, not a
+  natural-history baseline. One review separately states that some
+  glycogenosis types "have been uniformly fatal despite all
+  therapeutic attempts" and **does not say which**
   ([Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases)).
 - **Improvement with age is the corpus's most repeated natural-history claim
   and its least evidenced.** C7 asserts it for the group, C2 observes it in one

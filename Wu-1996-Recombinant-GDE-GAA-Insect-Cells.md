@@ -149,7 +149,7 @@ replacement or structural work using this expression platform.
   [Bao, Dawson & Chen 1996](Bao-1996-AGL-Gene-Structure-Promoters)
   — the same investigator's (Chen) other corpus records.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Shen, Bao & Chen 1997](Shen-1997-4529insA-Severe-Phenotype-IIIa) (same investigator, Chen).
 
 ## Ontology terms
 

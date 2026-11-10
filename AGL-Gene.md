@@ -41,6 +41,7 @@ molecularly. The first molecular variants were ingested from 1996 records:
 | W680X | second allele in 1 of the 3 index IIIb patients | not given | [Shen et al. 1996](Shen-1996-Exon-3-Mutations-GDE-Gene) |
 | IVS G(+1)→T (donor splice site, upstream exon not numbered; causes exon skipping, truncated protein) | unspecified | 1 patient (paternal allele); first splice site mutation identified in this gene | [Okubo, Aoyama & Murase 1996](Okubo-1996-Donor-Splice-Site-Mutation-GDE) |
 | Aberrant 5.8-kb EcoRI fragment (maternal allele in the same patient; underlying sequence change not characterized) | unspecified | 1 patient | [Okubo, Aoyama & Murase 1996](Okubo-1996-Donor-Splice-Site-Mutation-GDE) |
+| 4529insA (3'-coding region; frameshift causing Y1510X nonsense at codon 1510) | IIIa (severe phenotype; fatal at age 4) | homozygous in 1 patient; absent from 20 controls and 18 other GSD-III patients (14 IIIa, 4 IIIb) | [Shen, Bao & Chen 1997](Shen-1997-4529insA-Severe-Phenotype-IIIa) |
 
 ## Inheritance and locus
 
