@@ -454,6 +454,18 @@ dentition.
 - Evidence: D — a bare comparative statement, no cohort, frequency
   figures, or supporting data recoverable from the truncated abstract.
 
+**C35.** In a 70-patient hepatic GSD cohort, 25% (6/24) of type III
+patients had marked hepatic parenchymal changes on ultrasound,
+compared to 41% of GSD I and 11% of GSD VI/IX, uncorrelated with
+triglycerides, cholesterol, or height SDS; one of the cohort's 7
+adult hepatic-tumor patients had type III (the other 6 had GSD I).
+- Subtype scope: unspecified
+- Supported by: [Lee, Mather, Owens, Leonard & Dicks-Mireaux 1994](Lee-1994-Hepatic-Ultrasound-Findings-GSD)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a well-powered (24-patient) multi-type comparison,
+  though only one type III tumor case limits conclusions about
+  tumor-risk prediction specific to type III.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
