@@ -190,6 +190,25 @@ while promoter region 2 (the muscle-specific isoforms) was active
 AGL expression that the gene's single-locus, single-protein biology
 otherwise left unexplained.
 
+**The liver and muscle cDNAs, sequenced and compared directly.**
+[Bao, Yang, Dawson & Chen 1997](Bao-1997-Liver-AGL-cDNA-Tissue-Specific-Isoforms)
+isolated and sequenced the predominant **liver** AGL cDNA (named
+**isoform 1**: 400 bp 5'UTR, 4596 bp coding region, 2371 bp 3'UTR)
+and compared it against the **previously published muscle cDNA**
+(named here **isoform 5**, i.e. the cDNA cloned in
+[Yang, Ding, Enghild, Bao & Chen 1992](Yang-1992-Molecular-Cloning-Human-Muscle-Debrancher-cDNA)).
+The two sequences are **identical for most of their length**,
+diverging **completely** only at the **5' end** — starting at the
+transcription start point and extending **82 nucleotides past the
+translation initiation codon.** Six total isoform mRNAs were
+identified; **liver, kidney, and lymphoblastoid cells** express
+predominantly isoform 1, while **muscle and heart** express isoform
+1 **plus** the muscle-specific isoforms (2, 3, 4). This confirms, at
+the nucleotide level, the alternative-first-exon/dual-promoter model
+above, while adding a detail the 1996 gene-structure paper did not
+give: the originally cloned muscle cDNA is specifically isoform 5,
+not one of isoforms 2–4.
+
 **An open question this raises.** Because this record places
 translation initiation — shared coding sequence — within exon 3
 itself, downstream of the alternative first exons (1 and 2), a

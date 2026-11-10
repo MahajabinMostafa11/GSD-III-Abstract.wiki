@@ -145,7 +145,7 @@ produces functionally tissue-differentiated debrancher protein.
   [Yang, Ding, Enghild, Bao & Chen 1992](Yang-1992-Molecular-Cloning-Human-Muscle-Debrancher-cDNA)
   — the same investigator's (Chen) other corpus records.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Wu, Van Hove, Huang & Chen 1996](Wu-1996-Recombinant-GDE-GAA-Insect-Cells) (same investigator, Chen); [Shen, Bao & Chen 1997](Shen-1997-4529insA-Severe-Phenotype-IIIa); [Shen, Liu, Bao & Chen 1997](Shen-1997-Polymorphic-Markers-Linkage-Analysis).
+- Later papers in this wiki: [Wu, Van Hove, Huang & Chen 1996](Wu-1996-Recombinant-GDE-GAA-Insect-Cells) (same investigator, Chen); [Shen, Bao & Chen 1997](Shen-1997-4529insA-Severe-Phenotype-IIIa); [Shen, Liu, Bao & Chen 1997](Shen-1997-Polymorphic-Markers-Linkage-Analysis); [Bao, Yang, Dawson & Chen 1997](Bao-1997-Liver-AGL-cDNA-Tissue-Specific-Isoforms).
 
 ## Ontology terms
 
