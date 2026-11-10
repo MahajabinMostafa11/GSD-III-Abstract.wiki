@@ -154,7 +154,7 @@ the same authors).
   [Wu, Van Hove, Huang & Chen 1996](Wu-1996-Recombinant-GDE-GAA-Insect-Cells)
   — the same investigator's (Chen) other corpus records.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Shen, Liu, Bao & Chen 1997](Shen-1997-Polymorphic-Markers-Linkage-Analysis) (same two authors, Shen and Bao).
 
 ## Ontology terms
 

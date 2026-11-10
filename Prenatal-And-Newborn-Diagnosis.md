@@ -169,6 +169,21 @@ protein) from 15 first-trimester chorion samples.
 - Evidence: C — a methods paper with a real reference value, but no
   affected-fetus case is tested in this report.
 
+**C11.** Three polymorphic markers in the GDE gene support
+linkage-based prenatal diagnosis, not requiring the family's
+specific disease-causing mutation to be known — a molecular
+alternative to C6–C10's enzyme-activity and immunoblot methods,
+demonstrated in two GSD-III families.
+- Subtype scope: unspecified
+- Supported by: [Shen, Liu, Bao & Chen 1997](Shen-1997-Polymorphic-Markers-Linkage-Analysis)
+- Contradicted or complicated by: none ingested; a molecular
+  complement to the enzyme-activity and immunoblot approaches of
+  C6–C10
+- Evidence: B — methodologically clear marker characterization,
+  though the clinical linkage demonstration is shown in only two
+  families, not yet applied to an actual at-risk pregnancy in this
+  record.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. For GSD III as a whole, the

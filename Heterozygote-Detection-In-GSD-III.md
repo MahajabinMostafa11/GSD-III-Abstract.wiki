@@ -263,6 +263,21 @@ heterozygote state — a fourth, protein-based carrier-detection route.
 - Evidence: C — only 2 parent pairs, categorical ("intermediate") rather
   than a quantitative cutoff.
 
+**C16.** Three polymorphic markers in the GDE gene (two highly
+informative, heterozygosity 0.50 and 0.46) support a fifth,
+linkage-based carrier-detection route that does not require the
+family's specific disease-causing mutation to be known, demonstrated
+in two GSD-III families.
+- Subtype scope: unspecified
+- Supported by: [Shen, Liu, Bao & Chen 1997](Shen-1997-Polymorphic-Markers-Linkage-Analysis)
+- Contradicted or complicated by: none ingested; a fifth independent
+  carrier-detection route after C12's fibroblast method, C13's
+  urinary tetrasaccharide method, C14's erythrocyte assay, and C15's
+  immunoblot method
+- Evidence: B — methodologically clear marker characterization,
+  though the clinical linkage demonstration is shown in only two
+  families.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested.

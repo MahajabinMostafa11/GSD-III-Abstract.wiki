@@ -151,7 +151,7 @@ blood-based diagnostic distinction between IIIb and IIIa.
   a 31-patient IIIa count matching C23's cohort exactly, suggesting
   overlap.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Bao, Dawson & Chen 1996](Bao-1996-AGL-Gene-Structure-Promoters) (same investigators; see that record's Limitations for an unresolved tension with this record's exon 3/IIIb finding); [Okubo, Aoyama & Murase 1996](Okubo-1996-Donor-Splice-Site-Mutation-GDE) (a contemporaneous debrancher mutation study, though its skipped exon is not numbered and so cannot be directly compared); [Wu, Van Hove, Huang & Chen 1996](Wu-1996-Recombinant-GDE-GAA-Insect-Cells); [Shen, Bao & Chen 1997](Shen-1997-4529insA-Severe-Phenotype-IIIa) (same two authors; see that record's Citation note on an apparent 'first mutation' priority tension between the two papers).
+- Later papers in this wiki: [Bao, Dawson & Chen 1996](Bao-1996-AGL-Gene-Structure-Promoters) (same investigators; see that record's Limitations for an unresolved tension with this record's exon 3/IIIb finding); [Okubo, Aoyama & Murase 1996](Okubo-1996-Donor-Splice-Site-Mutation-GDE) (a contemporaneous debrancher mutation study, though its skipped exon is not numbered and so cannot be directly compared); [Wu, Van Hove, Huang & Chen 1996](Wu-1996-Recombinant-GDE-GAA-Insect-Cells); [Shen, Bao & Chen 1997](Shen-1997-4529insA-Severe-Phenotype-IIIa) (same two authors; see that record's Citation note on an apparent 'first mutation' priority tension between the two papers); [Shen, Liu, Bao & Chen 1997](Shen-1997-Polymorphic-Markers-Linkage-Analysis).
 
 ## Ontology terms
 
