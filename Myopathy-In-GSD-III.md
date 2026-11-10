@@ -477,6 +477,23 @@ IIId) had progressive myopathy.
   clean, complete separation (0/3 IIIb affected vs. 10/10 IIIa+IIId
   affected), though small per-subtype groups.
 
+**C31.** Type III muscle involvement falls into (at least) 4
+clinically distinguishable subgroups by the relative timing of muscle
+versus liver symptom onset: childhood onset of both; adult-onset
+muscle symptoms with childhood-onset liver symptoms; adult-onset
+muscle weakness long after childhood liver symptoms resolved; and
+adult muscular symptoms alone with no liver history at all.
+Prognosis differs by subgroup, but none is better than GSD I's.
+- Subtype scope: mixed-reported — a clinical-timing classification,
+  not mapped onto IIIa/IIIb/IIId
+- Supported by: [Momoi, Sano, Yamanaka, Sasaki & Mikawa 1992](Momoi-1992-Phenotypic-Variability-Prognosis-Muscle-Involvement)
+  — 19 Japanese patients, enzymatically proven
+- Contradicted or complicated by: none ingested; a complementary
+  classification to C30's biochemical (IIIa/IIIb/IIId) grouping, not
+  reconciled with it in either record
+- Evidence: B — 19 enzymatically confirmed patients, but no per-group
+  counts or specific prognostic outcome data are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted

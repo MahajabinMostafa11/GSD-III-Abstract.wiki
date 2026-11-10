@@ -139,7 +139,7 @@ with normal muscle enzyme activity (IIIb) protecting against both.
   — the same investigators' companion 1992 long-term serum-enzyme
   study, likely an overlapping cohort.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Momoi, Sano, Yamanaka, Sasaki & Mikawa 1992](Momoi-1992-Phenotypic-Variability-Prognosis-Muscle-Involvement) (same year, complementary clinical-timing classification).
 
 ## Ontology terms
 
