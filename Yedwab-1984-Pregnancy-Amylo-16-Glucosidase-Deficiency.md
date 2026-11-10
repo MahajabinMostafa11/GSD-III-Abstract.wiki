@@ -119,6 +119,7 @@ by cesarean section.
 - [Dietary management](Dietary-Management) — dietary carbohydrate
   administration as part of this pregnancy's management.
 - [GSD III](GSD-III) · [Theme — Other Systems](Theme-Other-Systems)
+- Later papers in this wiki: [Mendoza, Fisher, Duckett, McKiernan, Preece, Green, McKiernan, Constantine & Elias 1998](Mendoza-1998-Successful-Pregnancy-Cornstarch-Type-III) (a second pregnancy record, this one successful).
 
 ## Ontology terms
 

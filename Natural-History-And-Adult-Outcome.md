@@ -303,6 +303,19 @@ type III.
   rests on one observation, with no other homozygous 4529insA case
   reported.
 
+**C22.** A pregnancy in a type III patient was successfully managed
+with cornstarch dietary supplements, contrasting with C15's pregnancy
+(managed with insulin and dietary carbohydrate), which was
+complicated by fetal distress and growth retardation.
+- Subtype scope: unspecified
+- Supported by: [Mendoza, Fisher, Duckett, McKiernan, Preece, Green, McKiernan, Constantine & Elias 1998](Mendoza-1998-Successful-Pregnancy-Cornstarch-Type-III)
+- Contradicted or complicated by: none ingested; a second corpus
+  pregnancy record, with a more favorable outcome than C15, though
+  no abstract survives to confirm whether dietary approach explains
+  the difference
+- Evidence: D — metadata-only (title and MeSH only), one patient; no
+  outcome measure or gestational detail is recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
