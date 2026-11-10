@@ -404,6 +404,20 @@ suggesting the fibrotic process does not always progress.
 - Evidence: B — a well-powered, multi-decade cohort, though no
   individual patient values are given.
 
+**C31.** A malnourished type III infant's fasting-hypoglycemia urinary
+organic acid profile mimicked a fatty-acid oxidation disorder
+(resembling long-chain L-3-hydroxyacyl-CoA dehydrogenase deficiency by
+one marker, medium-chain acyl-CoA dehydrogenase deficiency by another);
+the authors attribute this to secondary enzyme impairment from
+malnutrition, infancy, and/or the glycogen storage disease itself,
+not a true second diagnosis.
+- Subtype scope: unspecified
+- Supported by: [Bergoffen, Kaplan, Hale, Bennett & Berry 1993](Bergoffen-1993-Urinary-3-Hydroxydecanedioic-Acid-Malnourished-Infant)
+- Contradicted or complicated by: none ingested
+- Evidence: D — one patient; the secondary-impairment explanation is
+  the authors' suspicion, not confirmed by direct fatty-acid-oxidation
+  enzyme assay.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
