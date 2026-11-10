@@ -246,6 +246,15 @@ elsewhere in the shared coding/splicing machinery produces a
 liver-only, rather than liver-and-muscle, loss of function. Neither
 record, nor this one, answers it.
 
+**A published comment exists, content unrecovered.**
+[Chen 1999](Chen-1999-Comment-Intron-32-Splice-Mutation-IIIb), a
+single-author Comment/Letter sharing Okubo et al. 1998's exact title
+in the same journal, is almost certainly Chen, Y T's (co-author of
+the 1996 exon-3/IIIb paper) published reply to that finding. No
+abstract survives, so whether it defends, qualifies, or accepts the
+"IIIb without exon 3" result is not known; its existence alone is
+recorded here.
+
 ## See also
 
 - [GSD III](GSD-III) — the disease

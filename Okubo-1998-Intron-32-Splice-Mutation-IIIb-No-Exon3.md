@@ -143,7 +143,7 @@ a single exon.
   — the same investigators' (Okubo, Aoyama, Murase) earlier splice-
   site mutation study, in an unsubtyped patient.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Hashimoto, Watanabe, Yokoyama, Tsutsumi, Dohi, Matsuda, Okubo, Nakamura & Tsurumaru 1998](Hashimoto-1998-Gastric-Varix-Rupture-Liver-Cirrhosis-Type-III) (same investigators, Okubo, Hashimoto, and Nakamura; same Toranomon Hospital group).
+- Later papers in this wiki: [Hashimoto, Watanabe, Yokoyama, Tsutsumi, Dohi, Matsuda, Okubo, Nakamura & Tsurumaru 1998](Hashimoto-1998-Gastric-Varix-Rupture-Liver-Cirrhosis-Type-III) (same investigators, Okubo, Hashimoto, and Nakamura; same Toranomon Hospital group); [Chen 1999](Chen-1999-Comment-Intron-32-Splice-Mutation-IIIb) (a Comment/Letter sharing this record's exact title, almost certainly Chen's published reply).
 
 ## Ontology terms
 
