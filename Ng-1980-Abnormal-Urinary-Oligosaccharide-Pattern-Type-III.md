@@ -95,7 +95,7 @@ Not stated (no abstract published).
 - [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III)
 - [GSD III](GSD-III) · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
-- Later papers in this wiki: [Lundblad, Zopf, Sjöblad, Chester, Tager, Loonen & Hager 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes).
+- Later papers in this wiki: [Lundblad, Zopf, Sjöblad, Chester, Tager, Loonen & Hager 1983](Lundblad-1983-Urinary-Tetrasaccharide-Heterozygotes); [Galvin-Parton & Hommes 1996](Galvin-Parton-1996-Abnormal-Oligosaccharide-Pattern) (similarly titled, metadata-only).
 
 ## Ontology terms
 
