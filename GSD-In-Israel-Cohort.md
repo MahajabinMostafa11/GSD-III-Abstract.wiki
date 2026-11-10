@@ -81,6 +81,15 @@ generalized glycogenosis with acid maltase deficiency.
   muscle involvement in the large majority of patients, substantially
   complicating the 1968 thirty-case "no muscular involvement" letter above.
   Patient overlap with the earlier series is not stated.
+- [Mishori-Dery, Bashan, Moses, Hershkovitz, Bao, Chen & Parvari 1995](MishoriDery-1995-RFLP-Linkage-Analysis-GSD-III-Families)
+  — also **not part of the defining 1966–1968 run**, but by the same
+  senior investigator (Moses, S), now with Duke-affiliated
+  molecular-genetics collaborators (Bao, Chen). Reports GSD III
+  prevalence among North-African Jews as unusually high (1:5400), and
+  that all North-African patients at the authors' institution have
+  both hypoglycemia and myopathy (apparently all type IIIa); begins
+  RFLP linkage analysis to characterize the causative AGL mutations
+  in this population.
 
 ## The dispute this cohort is part of
 

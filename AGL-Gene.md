@@ -130,6 +130,22 @@ broadly consistent with, though from a different cohort than,
 [Ding et al. 1990](Ding-1990-Immunoblot-Subtypes-GSD-III)'s 31
 IIIA/4 IIIB of 41 patients (≈10%).
 
+**How one gene makes two tissue-specific proteins, answered.**
+[Mishori-Dery, Bashan, Moses, Hershkovitz, Bao, Chen & Parvari 1995](MishoriDery-1995-RFLP-Linkage-Analysis-GSD-III-Families),
+reviewing the molecular literature, states that the **liver and
+muscle isoforms are generated from the single debrancher gene by
+differential RNA transcription, using an alternative first exon** —
+resolving the apparent tension between "one monomeric gene product"
+and "tissue-specific enzyme behavior" this page's earlier material
+left open. The same review gives the gene's full structure: **35
+exons, spanning at least 78 kb of DNA**, and cites subtype
+percentages of **78% IIIa, 15% IIIb, 7% IIId** (attributed to Hers et
+al. 1989, not itself ingested). It then reports a new epidemiological
+finding: GSD III prevalence among **North-African Jews is unusually
+high (1:5400)**, with all such patients at the authors' institution
+apparently of the **IIIa** subtype (both hypoglycemia and myopathy) —
+see [GSD in Israel (cohort)](GSD-In-Israel-Cohort).
+
 ## See also
 
 - [GSD III](GSD-III) — the disease

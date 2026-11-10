@@ -126,7 +126,7 @@ and muscle genes.
   IIIB of 41 patients ≈ 10%, broadly consistent with this record's
   "approximately 15%" IIIb figure, though from a different cohort).
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Mishori-Dery, Bashan, Moses, Hershkovitz, Bao, Chen & Parvari 1995](MishoriDery-1995-RFLP-Linkage-Analysis-GSD-III-Families).
 
 ## Ontology terms
 

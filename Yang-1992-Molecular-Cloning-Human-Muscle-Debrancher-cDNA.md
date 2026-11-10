@@ -143,7 +143,7 @@ molecular basis of type III glycogen storage disease.
   [Yang, Stewart, Ding & Chen 1991](Yang-1991-Mild-Adult-Case-Complete-Debrancher-Absence)
   — the same Duke group's other corpus records.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Yang-Feng, Zheng, Yu, Yang, Chen & Kao 1992](YangFeng-1992-Assignment-Human-Glycogen-Debrancher-Gene-Chromosome) (same year, uses this record's cDNA clones to localize the gene).
+- Later papers in this wiki: [Yang-Feng, Zheng, Yu, Yang, Chen & Kao 1992](YangFeng-1992-Assignment-Human-Glycogen-Debrancher-Gene-Chromosome) (same year, uses this record's cDNA clones to localize the gene); [Mishori-Dery, Bashan, Moses, Hershkovitz, Bao, Chen & Parvari 1995](MishoriDery-1995-RFLP-Linkage-Analysis-GSD-III-Families).
 
 ## Ontology terms
 
