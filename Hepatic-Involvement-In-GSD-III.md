@@ -432,6 +432,19 @@ note this association is not frequently reported in adult type III.
 - Evidence: D — one patient; the exclusion of other causes of
   cirrhosis is asserted but not detailed.
 
+**C33.** A child with type III (hepatomegaly, hypertransaminasemia,
+muscular involvement) showed previously undescribed dentofacial
+features: deficient craniofacial development, a narrow upper jaw
+causing posterior cross-bite, and taurodontism of the primary
+dentition.
+- Subtype scope: unspecified
+- Supported by: [Baccetti, Pierleoni, Filippi, Donati, Tollaro & Zammarchi 1994](Baccetti-1994-Dental-Craniofacial-Findings-Type-III)
+- Contradicted or complicated by: none ingested; a second corpus
+  report of facial/craniofacial dysmorphism in type III, alongside
+  C29's "doll-like facies" finding
+- Evidence: D — one patient, no quantitative cephalometric data or
+  proposed mechanism recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is

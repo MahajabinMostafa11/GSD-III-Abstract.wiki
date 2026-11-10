@@ -119,7 +119,7 @@ a separate discussion or conclusions paragraph.
 - [Cardiac involvement in GSD III](Cardiac-Involvement-In-GSD-III) —
   one type III patient with cardiovascular alterations.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Baccetti, Pierleoni, Filippi, Donati, Tollaro & Zammarchi 1994](Baccetti-1994-Dental-Craniofacial-Findings-Type-III) (a second corpus report of facial dysmorphism in type III).
 
 ## Ontology terms
 
