@@ -242,6 +242,24 @@ always progress.
   though no individual patient values are given and "may not always
   progress" is explicitly a qualified, not absolute, conclusion.
 
+**C18.** In a multi-center series of 9 adult type III patients, 67%
+(6/9) had elevated creatine kinase, and 4 of these had both myopathy
+and cardiomyopathy; whether these complications can be prevented is
+unknown. Despite this, most adult patients with type III (and GSD I)
+had 12 or more years of education and were in school or employed.
+- Subtype scope: unspecified
+- Supported by: [Talente, Coleman, Alter, Baker, Brown, Cannon, Chen, Crigler, Ferreira, Haworth, Herman, Issenman, Keating, Linde, Roe, Senior & Wolfsdorf 1994](Talente-1994-Glycogen-Storage-Disease-Adults)
+  — one of the most highly cited records in this corpus (185
+  citations)
+- Contradicted or complicated by: none ingested; consistent with
+  C16's finding that complete protein-level null status does not
+  predict clinical severity, since prevention of myopathy/
+  cardiomyopathy remains an open question even for well-characterized
+  adults
+- Evidence: B — a multi-center cohort, though only 9 type III
+  patients and no individual CK or myopathy/cardiomyopathy severity
+  data.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
