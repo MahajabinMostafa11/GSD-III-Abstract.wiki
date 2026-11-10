@@ -127,7 +127,7 @@ patients.
 - [Smit, Fernandes, Leonard, Matthews, Moses, Odièvre & Ullrich 1990](Smit-1990-Long-Term-Outcome-Glycogen-Storage-Diseases)
   — the same investigators' (Matthews, Leonard) other corpus record.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
-- Later papers in this wiki: [Lee, Mather, Owens, Leonard & Dicks-Mireaux 1994](Lee-1994-Hepatic-Ultrasound-Findings-GSD).
+- Later papers in this wiki: [Lee, Mather, Owens, Leonard & Dicks-Mireaux 1994](Lee-1994-Hepatic-Ultrasound-Findings-GSD); [Lee, Dalton, Shah, Hindmarsh & Leonard 1995](Lee-1995-Glomerular-Tubular-Function-GSD).
 
 ## Ontology terms
 

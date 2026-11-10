@@ -117,6 +117,19 @@ hepatic glycogenosis group (8 type III, 1 type VI).
 - Evidence: C — 8 type III patients against a single type VI
   comparator, no individual values.
 
+**C8.** Renal function (glomerular and tubular) is normal in type
+III, in clear contrast to GSD-I's significant hyperfiltration,
+tubular proteinuria, and hypercalciuria, in a 77-patient hepatic GSD
+cohort (25 with type III).
+- Subtype scope: unspecified
+- Supported by: [Lee, Dalton, Shah, Hindmarsh & Leonard 1995](Lee-1995-Glomerular-Tubular-Function-GSD)
+- Contradicted or complicated by: none ingested; the authors
+  attribute GSD-I's renal pathology to its specific proximal-tubular
+  glucose-6-phosphatase deficiency, a mechanism not applicable to
+  type III
+- Evidence: B — a well-powered (25-patient) negative finding, though
+  no type-III-specific numeric values are given beyond "normal."
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C4's single, undescribed
