@@ -344,6 +344,20 @@ muscle-biopsy) subtype diagnosis.
 - Evidence: A — a well-powered, multi-method molecular study with a
   clean negative control comparison across subtypes.
 
+**C26.** A type III diagnosis can be complicated by a comorbid or
+confounding condition: a 10-month-old boy's type III diagnosis was
+complicated by apparent gluten-sensitive enteropathy (celiac
+disease), unlike four other type III patients followed by the same
+group who had neither gliadin antibodies nor fatty stools.
+- Subtype scope: unspecified
+- Supported by: [Artan, van Diggelen & Huijmans 1998](Artan-1998-Gluten-Sensitive-Enteropathy-Diagnosis-Confound)
+- Contradicted or complicated by: none ingested; a further caution
+  against treating a clinical picture as equivalent to a confirmed
+  enzyme diagnosis, in the spirit of C6
+- Evidence: D — one index case, with the record's own abstract
+  corrupted/truncated; outcome of the gluten-free diet trial is not
+  recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** C23 now gives a protein-level subtype
