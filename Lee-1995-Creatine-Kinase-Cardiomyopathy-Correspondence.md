@@ -108,7 +108,7 @@ assay is the indexed method (Creatine Kinase/\*blood).
   [Lee, Dalton, Shah, Hindmarsh & Leonard 1995](Lee-1995-Glomerular-Tubular-Function-GSD)
   — the same investigator's (Leonard) other corpus records.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
-- Later papers in this wiki: [Lee & Leonard 1995](Lee-1995-Hepatic-GSD-Problems-Beyond-Childhood) (same investigators, review-level mention).
+- Later papers in this wiki: [Lee & Leonard 1995](Lee-1995-Hepatic-GSD-Problems-Beyond-Childhood) (same investigators, review-level mention); [Lee, Deanfield, Burch, Baig, McKenna & Leonard 1997](Lee-1997-Functional-Significance-LVH-Type-III-HCM).
 
 ## Ontology terms
 

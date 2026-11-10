@@ -123,7 +123,7 @@ the much smaller observed tumor rate (1 of 24) there.
   [Carvalho, Matthews, Leonard & Deanfield 1993](Carvalho-1993-Cardiomyopathy-GSD-III-Age-Progression)
   — the same investigator's (Leonard) other corpus records.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: [Lee, Dalton, Shah, Hindmarsh & Leonard 1995](Lee-1995-Glomerular-Tubular-Function-GSD) (possibly the same first author, Lee, P J); [Lee, Burch & Leonard 1995](Lee-1995-Creatine-Kinase-Cardiomyopathy-Correspondence); [Lee & Leonard 1995](Lee-1995-Hepatic-GSD-Problems-Beyond-Childhood).
+- Later papers in this wiki: [Lee, Dalton, Shah, Hindmarsh & Leonard 1995](Lee-1995-Glomerular-Tubular-Function-GSD) (possibly the same first author, Lee, P J); [Lee, Burch & Leonard 1995](Lee-1995-Creatine-Kinase-Cardiomyopathy-Correspondence); [Lee & Leonard 1995](Lee-1995-Hepatic-GSD-Problems-Beyond-Childhood); [Lee, Deanfield, Burch, Baig, McKenna & Leonard 1997](Lee-1997-Functional-Significance-LVH-Type-III-HCM).
 
 ## Ontology terms
 

@@ -302,6 +302,21 @@ finding, consistent with C18's age-related wall-thickness pattern.
 - Evidence: C — a narrative review of the authors' own cohort, with
   no individual values, ages, or echocardiographic criteria given.
 
+**C21.** In 5 type III patients with left ventricular hypertrophy,
+compared to 10 matched primary hypertrophic cardiomyopathy patients,
+blood pressure response to exercise, thallium scintigraphy, and
+24-hour ECG monitoring were all normal — the structural hypertrophy
+in type III does not carry primary HCM's functional risk, so HCM
+risk-stratification should not be applied without establishing the
+underlying etiology.
+- Subtype scope: unspecified
+- Supported by: [Lee, Deanfield, Burch, Baig, McKenna & Leonard 1997](Lee-1997-Functional-Significance-LVH-Type-III-HCM)
+- Contradicted or complicated by: none ingested; extends C18 and
+  C20's "common but rarely symptomatic" characterization with a
+  formal comparative risk assessment
+- Evidence: B — a well-matched, multi-modality case-control
+  comparison, though with a small (5-patient) type III group.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
