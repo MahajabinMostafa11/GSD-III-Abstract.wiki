@@ -107,7 +107,7 @@ abnormalities in long-term GSD care.
   consequence (shortened erythrocyte survival, ischemic risk)
   ([*extends*](Edge-Types#extends)).
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Keddad, Thérond, Motta, Baussan & Legrand 1996](Keddad-1996-Erythrocyte-Membrane-Fluidity-Fatty-Acid) (same investigators; the mechanistic explanation for this record's deformability finding).
 
 ## Ontology terms
 

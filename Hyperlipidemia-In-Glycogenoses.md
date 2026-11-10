@@ -202,6 +202,21 @@ authors suggest may contribute to shortened erythrocyte survival.
   the type III sub-group's size and individual results are not broken
   out from the combined 23-patient cohort.
 
+**C14.** In 25 GSD patients (GSD I and type III) versus 15 controls,
+erythrocyte membrane fluidity was significantly reduced (P<0.001),
+explained by a relative increase in saturated and decrease in
+polyunsaturated fatty acids (lower PUFA/SFA ratio), independent of
+oxidative processes — a likely mechanistic explanation for C13's
+reduced erythrocyte deformability.
+- Subtype scope: unspecified
+- Supported by: [Keddad, Thérond, Motta, Baussan & Legrand 1996](Keddad-1996-Erythrocyte-Membrane-Fluidity-Fatty-Acid)
+- Contradicted or complicated by: none ingested; extends C13, from
+  the same investigators in a likely overlapping but not identical
+  cohort (25 vs. 23 patients)
+- Evidence: B — a well-powered case-control comparison with a
+  specific biophysical method, though the type III sub-group's size
+  and individual results are not broken out.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. **Type III as a whole:** C9
