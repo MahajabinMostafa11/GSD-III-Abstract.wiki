@@ -217,6 +217,22 @@ reduced erythrocyte deformability.
   specific biophysical method, though the type III sub-group's size
   and individual results are not broken out.
 
+**C15.** In 11 type III patients versus matched controls, plasma
+lipid/lipoprotein profiles were similar, cardiac troponin I was
+undetectable in all subjects, and brachial artery flow-mediated
+dilatation was not impaired (if anything, slightly greater) in
+patients; the authors conclude type III patients are unlikely to be
+at increased risk of premature atherosclerosis.
+- Subtype scope: unspecified
+- Supported by: [Hershkovitz, Donald, Mullen, Lee & Leonard 1999](Hershkovitz-1999-Blood-Lipids-Endothelial-Function)
+- Contradicted or complicated by: a reassuring macrovascular
+  counterpoint to C13 and C14's erythrocyte-level findings and their
+  implied ischemic risk; the two sets of findings assess different
+  levels of analysis and are not necessarily in direct conflict, but
+  the clinical risk implication differs sharply
+- Evidence: B — a well-designed case-control comparison with a
+  direct functional endpoint, though a small (11-patient) cohort.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. **Type III as a whole:** C9

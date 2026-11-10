@@ -88,7 +88,7 @@ measurement protocol is not recoverable.
   though no abstract survives to confirm specific findings
   ([*related*](Edge-Types#related)).
 - [GSD III](GSD-III) · [Theme — Treatment and Management](Theme-Treatment-And-Management)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Hershkovitz, Donald, Mullen, Lee & Leonard 1999](Hershkovitz-1999-Blood-Lipids-Endothelial-Function) (same investigator, Leonard).
 
 ## Ontology terms
 
