@@ -105,7 +105,7 @@ record's conclusions concern type III.
 
 - [GSD III](GSD-III) — included here only because the corpus assigns
   this record to type III; no actual type III content exists.
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Spriggs, Marles, Lacson, McRae, Bowman, Sachdeva, Monson, Dilling & Greenberg 1999](Spriggs-1999-PFK1-Deficiency-Cognitive-Development) (a second, similarly-mismatched phosphofructokinase-deficiency record).
 
 ## Ontology terms
 
