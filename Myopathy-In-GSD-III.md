@@ -494,6 +494,18 @@ Prognosis differs by subgroup, but none is better than GSD I's.
 - Evidence: B — 19 enzymatically confirmed patients, but no per-group
   counts or specific prognostic outcome data are given.
 
+**C32.** A hypotonic infant had complete, co-occurring deficiencies
+of both acid maltase (GSD II) and debrancher enzyme (type III); the
+clinical course followed the more severe, invariably fatal GSD II
+phenotype rather than debrancher deficiency's usually slowly
+progressive course.
+- Subtype scope: unspecified
+- Supported by: [Tsao, Boesel & Wright 1994](Tsao-1994-Hypotonic-Infant-Acid-Maltase-Debrancher-Deficiency)
+- Contradicted or complicated by: none ingested
+- Evidence: D — one patient; whether the two deficiencies share a
+  common genetic cause is not resolved despite "Chromosome
+  Aberrations" being indexed.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted
