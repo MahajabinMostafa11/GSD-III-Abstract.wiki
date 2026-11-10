@@ -260,6 +260,22 @@ had 12 or more years of education and were in school or employed.
   patients and no individual CK or myopathy/cardiomyopathy severity
   data.
 
+**C19.** Polycystic ovarian appearance occurs in females with type
+III at any age over 4.8 years, even before puberty; in type III (at
+any age) and in adult GSD-Ia, this is associated with hyperinsulinism
+(elevated basal and 2-hour post-glucose plasma insulin versus
+controls), but pre-pubertal GSD-Ia children show the ovarian finding
+without hyperinsulinism.
+- Subtype scope: unspecified
+- Supported by: [Lee, Patel, Hindmarsh, Mowat & Leonard 1995](Lee-1995-Polycystic-Ovaries-Hepatic-GSD)
+- Contradicted or complicated by: none ingested; the authors
+  themselves note the hyperinsulinism-PCO link does not hold
+  universally (absent in pre-pubertal GSD-Ia), so causality is not
+  established
+- Evidence: B — a well-powered (14-patient type III) comparative
+  cohort, though no individual hormone values are given and
+  causality is explicitly not claimed.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page

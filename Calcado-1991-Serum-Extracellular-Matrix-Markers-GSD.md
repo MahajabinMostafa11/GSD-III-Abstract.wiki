@@ -124,7 +124,7 @@ assumed to directly substitute for biopsy.
   studied, with liver immunostaining as a partial but imperfect
   correlate ([*extends*](Edge-Types#extends)).
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Lee, Patel, Hindmarsh, Mowat & Leonard 1995](Lee-1995-Polycystic-Ovaries-Hepatic-GSD) (likely shared investigator, Mowat).
 
 ## Ontology terms
 

@@ -243,4 +243,4 @@ mixed-disease patients.
 - [Theme — Hepatic Manifestations](Theme-Hepatic)
 
 - [Hematologic findings in GSD III](Hematologic-Findings-In-GSD-III)
-- Further papers (passing mentions, no distinct claim): [Greene 1982](Greene-1982-Glycogen-Storage-Disease-Review), [Porter, Putnam, Benichou & Starzl 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia).
+- Further papers (passing mentions, no distinct claim): [Lee, Patel, Hindmarsh, Mowat & Leonard 1995](Lee-1995-Polycystic-Ovaries-Hepatic-GSD), [Greene 1982](Greene-1982-Glycogen-Storage-Disease-Review), [Porter, Putnam, Benichou & Starzl 1977](Porter-1977-Portacaval-Shunt-GSD-Hyperlipidaemia).
