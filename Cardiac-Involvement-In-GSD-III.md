@@ -278,6 +278,18 @@ confirm progression within individual patients.
   though cross-sectional (not longitudinal) and missing ECG data for
   3 of the 23.
 
+**C19.** An adult man with type III has been reported with
+ventricular tachycardia, apparently recurrent, assessed by
+echocardiography and electrocardiography — a distinct arrhythmic
+presentation beyond the structural/hypertrophic findings in C14–C18,
+though no mechanism, severity, or outcome is recoverable from the
+title-only record.
+- Subtype scope: unspecified
+- Supported by: [Tada, Kurita, Ohe, Shimomura, Ishihara, Yamada & Osawa 1995](Tada-1995-Ventricular-Tachycardia-Type-III)
+- Contradicted or complicated by: none ingested
+- Evidence: D — single case, metadata-only (title only, no abstract
+  text recoverable).
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
