@@ -363,6 +363,22 @@ type III cohort.
 - Evidence: B — a very large cohort, but no individual glycogen
   content or enzyme activity values are given.
 
+**C28.** Serum hyaluronic acid (HA) and laminin, novel non-invasive
+markers of hepatic matrix turnover, are elevated more often in type
+III than in type I or type IX: HA increased in 58% of type III
+samples versus 20% (type I) and 0% (type IX); laminin in 25/43 (type
+III) versus 16/29 (type I) and 3/19 (type IX). HA correlates with
+serum lactate and urate; laminin with AST and GGT. Liver immunostaining
+of laminin and PIIINP does not always match these serum values.
+- Subtype scope: unspecified
+- Supported by: [Calçado, Trivedi, Portmann & Mowat 1991](Calcado-1991-Serum-Extracellular-Matrix-Markers-GSD)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a modest per-type sample (7 type III patients, 43
+  samples), with a clear comparator design across three GSD types,
+  but the authors' mechanistic interpretation is explicitly
+  speculative and immunostaining does not always agree with serum
+  levels.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
