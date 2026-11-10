@@ -317,6 +317,18 @@ underlying etiology.
 - Evidence: B — a well-matched, multi-modality case-control
   comparison, though with a small (5-patient) type III group.
 
+**C22.** An adult woman with type III has been reported with a
+specific heart muscle disease clinically resembling the dilated
+phase of hypertrophic cardiomyopathy, assessed by echocardiography
+and thallium radionuclide imaging — a distinct cardiac phenotype
+description beyond the structural LVH findings in C14-C21.
+- Subtype scope: unspecified
+- Supported by: [Akazawa, Kuroda, Kim, Mito, Kojo & Shimada 1997](Akazawa-1997-Specific-Heart-Muscle-Disease-Type-III)
+- Contradicted or complicated by: none ingested
+- Evidence: D — single case, metadata-only (the record's abstract
+  field is corrupted with unrelated content; only title and MeSH are
+  reliably usable).
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
