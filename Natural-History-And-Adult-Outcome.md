@@ -315,6 +315,7 @@ complicated by fetal distress and growth retardation.
   the difference
 - Evidence: D — metadata-only (title and MeSH only), one patient; no
   outcome measure or gestational detail is recoverable.
+- Later papers in this wiki: [Lee 1999](Lee-1999-Comment-Successful-Pregnancy-Cornstarch) (a Comment/Letter sharing this record's exact title, almost certainly a follow-up by co-author Lee, P J; content not recoverable).
 
 ## Evidence by subtype
 

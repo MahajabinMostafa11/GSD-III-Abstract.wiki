@@ -104,7 +104,7 @@ gestational timing, or delivery detail is recoverable.
   supplementation specifically in a pregnancy context
   ([*related*](Edge-Types#related)).
 - [GSD III](GSD-III) · [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Lee 1999](Lee-1999-Comment-Successful-Pregnancy-Cornstarch) (a Comment/Letter sharing this record's exact title, almost certainly a follow-up by co-author Lee, P J).
 
 ## Ontology terms
 
