@@ -330,6 +330,16 @@ high-protein approach.
   targets, but no primary trial data, patient counts, or outcome
   values of its own.
 
+**C21.** A female infant with type III developed symptomatic
+hyperinsulinism as an adverse effect of diet therapy, causing
+hypoglycemia; the hyperinsulinism was reversed by dietary
+manipulation.
+- Subtype scope: unspecified
+- Supported by: [Lee, Ferguson & Alexander 1997](Lee-1997-Hyperinsulinism-Dietary-Manipulation)
+- Contradicted or complicated by: none ingested
+- Evidence: D — single case, metadata-only (title and MeSH only, no
+  abstract text or specific regimen/values recoverable).
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated

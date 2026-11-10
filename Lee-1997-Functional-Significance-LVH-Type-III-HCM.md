@@ -130,7 +130,7 @@ glycogenosis patient.
   — the same investigators' (Lee, Leonard, Burch) other corpus
   records.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
-- Later papers in this wiki: [Bodamer, Mayatepek & Leonard 1997](Bodamer-1997-Leucine-Glucose-Kinetics-Type-IIIa) (same investigator, Leonard).
+- Later papers in this wiki: [Bodamer, Mayatepek & Leonard 1997](Bodamer-1997-Leucine-Glucose-Kinetics-Type-IIIa) (same investigator, Leonard); [Lee, Ferguson & Alexander 1997](Lee-1997-Hyperinsulinism-Dietary-Manipulation) (same investigator, Lee).
 
 ## Ontology terms
 
