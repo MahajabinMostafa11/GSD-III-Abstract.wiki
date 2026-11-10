@@ -214,6 +214,20 @@ with delivery by cesarean section.
 - Evidence: D — metadata-only, one patient; no treatment protocol or
   neonatal outcome is recoverable.
 
+**C16.** A mild adult clinical course can coexist with complete
+protein-level null status: a 54-year-old woman with only childhood
+hepatomegaly, no hypoglycemia/seizures/growth retardation, and muscle
+weakness not apparent until her sixth decade, had debrancher enzyme
+activity undetectable and debrancher protein completely absent by
+immunoblot.
+- Subtype scope: unspecified
+- Supported by: [Yang, Stewart, Ding & Chen 1991](Yang-1991-Mild-Adult-Case-Complete-Debrancher-Absence)
+- Contradicted or complicated by: none ingested; the authors
+  themselves note the mild phenotype could not be explained by
+  residual enzyme activity or protein, an unresolved dissociation
+- Evidence: C — one patient, but a direct, well-documented protein-
+  level and clinical correlation (or rather, lack of one).
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page

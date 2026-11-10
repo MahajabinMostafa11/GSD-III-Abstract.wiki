@@ -186,6 +186,22 @@ duration.
   an explicit contrast with GSD II skin findings, though no
   quantitative glycogen values are given.
 
+**C11.** Complete protein-level null status (undetectable enzyme
+activity, complete absence of debrancher protein by immunoblot) does
+not predict clinical severity: a 54-year-old woman with this protein
+profile had only a mild, late-presenting clinical course (myopathy
+not apparent until her sixth decade, no hypoglycemia/seizures/growth
+retardation).
+- Subtype scope: unspecified
+- Supported by: [Yang, Stewart, Ding & Chen 1991](Yang-1991-Mild-Adult-Case-Complete-Debrancher-Absence)
+- Contradicted or complicated by: complicates C8/C9's null-allele
+  findings by showing that the same protein-level outcome (complete
+  absence) does not track clinical severity; the authors explicitly
+  state the mild phenotype could not be explained by residual enzyme
+  or protein
+- Evidence: C — one patient, but a clear, well-documented dissociation
+  between protein status and clinical course.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above treat type III
