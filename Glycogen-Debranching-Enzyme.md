@@ -166,6 +166,26 @@ in 41 patients overall.
   "greatly reduced") rather than quantitative CRM values, and 3
   patients left unclassified by muscle status.
 
+**C10.** Glycogen deposition in type III is not restricted to
+skeletal muscle and liver: electron microscopy of skin from 4 patients
+(age 7 months to 40 years) shows massive, extralysosomal glycogen
+storage in eccrine sweat gland secretory cells and, less markedly, in
+erector pili smooth muscle, sparing fibroblasts and Schwann cells; the
+extent is similar across all patients regardless of age or disease
+duration.
+- Subtype scope: unspecified
+- Supported by: [Sancho, Navarro, Fernández, Domínguez, Ortega, Roig & Cervera 1990](Sancho-1990-Skin-Biopsy-Findings-Glycogenosis-III)
+- Contradicted or complicated by: none ingested; the skin Schwann
+  cells' lack of involvement here contrasts with
+  [Wolff et al. 1985](Wolff-1985-Peripheral-Nerve-Schwann-Cells-Type-III)'s
+  Schwann cell glycogen in intramuscular nerve, but the two records
+  examine different tissue sites, so this is not treated as a direct
+  contradiction
+- Evidence: B — 4 patients, consistent across the whole age range, with
+  a clear negative control (fibroblasts, Schwann cells unaffected) and
+  an explicit contrast with GSD II skin findings, though no
+  quantitative glycogen values are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The records above treat type III
