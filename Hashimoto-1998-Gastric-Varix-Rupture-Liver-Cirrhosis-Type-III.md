@@ -118,7 +118,7 @@ progression.
   — the same Toranomon Hospital group's molecular genetics records,
   sharing authors (Okubo, Hashimoto, Nakamura).
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Okubo, Kanda, Horinishi, Takahashi, Okuda, Chihara & Murase 1999](Okubo-1999-G1448R-Missense-Mutation-IIIa) (same investigator, Okubo; same Toranomon Hospital group).
 
 ## Ontology terms
 

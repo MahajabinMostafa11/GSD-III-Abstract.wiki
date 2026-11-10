@@ -47,6 +47,8 @@ molecularly. The first molecular variants were ingested from 1996 records:
 | 3904insA (exon 30; adenine insertion into an 8-adenine stretch, frameshift at codon 1304) | IIIa (Ashkenazi Jewish patient) | 1 patient | [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) |
 | 4214insA (exon 32; adenine insertion into an 8-adenine stretch, frameshift at codon 1408 of 1532) | IIIa (Ashkenazi Jewish patient, same as 3904insA) | 1 patient | [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) |
 | Novel donor splice site mutations (specific position/notation not recoverable; title-only record) | IIIa | count not given | [Hadjigeorgiou, Comi, Bordoni, Shen, Chen, Salani, Toscano, Fortunato, Lucchiari, Bresolin, Rodolico, Piscaglia, Franceschina, Papadimitriou & Scarlato 1999](Hadjigeorgiou-1999-Novel-Donor-Splice-Site-Mutations-IIIa) |
+| G1448R (4742G>C, exon 33; first missense mutation reported for type III; at a putative glycogen-binding site) | IIIa (consanguineous Japanese family) | homozygous in 1 patient; absent from normal controls | [Okubo, Kanda, Horinishi, Takahashi, Okuda, Chihara & Murase 1999](Okubo-1999-G1448R-Missense-Mutation-IIIa) |
+| G1115R (3737G>A, exon 26; benign polymorphism, not disease-causing) | not disease-causing | homozygous in the same patient above and in healthy controls | [Okubo, Kanda, Horinishi, Takahashi, Okuda, Chihara & Murase 1999](Okubo-1999-G1448R-Missense-Mutation-IIIa) |
 
 ## Inheritance and locus
 
