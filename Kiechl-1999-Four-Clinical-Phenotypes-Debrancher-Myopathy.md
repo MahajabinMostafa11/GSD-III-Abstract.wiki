@@ -131,7 +131,7 @@ and awareness of this heterogeneity should improve diagnosis.
   — the corpus's other four-phenotype classification, using
   different criteria.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Kiechl, Willeit, Vogel, Kohlendorfer & Poewe 1999](Kiechl-1999-Reversible-Respiratory-Myopathy-High-Protein-Diet) (the detailed case report of this record's "subacute respiratory-muscle myopathy" phenotype).
 
 ## Ontology terms
 

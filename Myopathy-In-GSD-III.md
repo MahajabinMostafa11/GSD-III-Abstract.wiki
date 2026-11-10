@@ -569,6 +569,23 @@ debrancher activity on biopsy.
   large (79-case) literature review, though the primary series
   itself is small (4 patients) with no per-phenotype counts given.
 
+**C37.** A 47-year-old woman developed subacute severe
+respiratory-muscle myopathy after 3 weeks of strict fasting,
+diagnosed as debrancher deficiency by muscle biopsy; subacute
+respiratory failure required prolonged mechanical ventilation, but a
+high-protein diet allowed successful ventilator weaning and good
+recovery — the detailed case likely underlying C36's "subacute
+respiratory-muscle myopathy" phenotype, and the first reported
+adult-onset case presenting this way and responding to high-protein
+diet.
+- Subtype scope: unspecified
+- Supported by: [Kiechl, Willeit, Vogel, Kohlendorfer & Poewe 1999](Kiechl-1999-Reversible-Respiratory-Myopathy-High-Protein-Diet)
+- Contradicted or complicated by: none ingested; almost certainly
+  one of C36's 4 Tyrol patients, and a second, differently-scoped
+  "first reported reversal" claim alongside C8's (Burr 1982)
+  pediatric exercise/growth myopathy reversal
+- Evidence: D — one patient, no enzyme activity values given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted
