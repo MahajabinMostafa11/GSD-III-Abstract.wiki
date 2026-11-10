@@ -267,6 +267,15 @@ absent in normal volunteers' head spectra.
   excess is a direct in vivo measurement, but the head resonances'
   chemical identity and significance are not established.
 
+**C18.** Erythrocyte glycogen structure was abnormal in 75% of type
+III patients, versus normal structure in a type VI comparator, in a
+9-patient pediatric hepatic glycogenosis group.
+- Subtype scope: unspecified
+- Supported by: [Castro de Kolster, Rolo, Arias, Guerreiro, Carvajal, Castro & Kolster 1992](CastroDeKolster-1992-Hepatic-Glycogenosis-Pediatric-Group)
+- Contradicted or complicated by: none ingested
+- Evidence: C — 8 type III patients, but the specific structural
+  abnormality is not described beyond "abnormal."
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record above distinguishes a

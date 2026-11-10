@@ -379,6 +379,18 @@ of laminin and PIIINP does not always match these serum values.
   speculative and immunostaining does not always agree with serum
   levels.
 
+**C29.** In a 9-patient pediatric hepatic glycogenosis group (8 type
+III, 1 type VI), type III's clinical features included hepatomegaly,
+doll-like facies, and short height; metabolic acidosis and
+hyperuricemia occurred only in type III, not in the type VI
+comparator; and 75% of type III patients had a positive glucagon
+response.
+- Subtype scope: unspecified — major age group 1-2 years (62.5%)
+- Supported by: [Castro de Kolster, Rolo, Arias, Guerreiro, Carvajal, Castro & Kolster 1992](CastroDeKolster-1992-Hepatic-Glycogenosis-Pediatric-Group)
+- Contradicted or complicated by: none ingested
+- Evidence: C — 8 type III patients, small denominators behind the
+  percentages, no individual values.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is

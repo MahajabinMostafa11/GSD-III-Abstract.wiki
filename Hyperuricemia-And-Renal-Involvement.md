@@ -106,6 +106,17 @@ universal within type III.
   positive and one explicit negative type III case; no numeric values
   are given specifically for either type III patient.
 
+**C7.** Hyperuricemia and metabolic acidosis occurred only in type III
+patients, not in a type VI comparator, within a 9-patient pediatric
+hepatic glycogenosis group (8 type III, 1 type VI).
+- Subtype scope: unspecified
+- Supported by: [Castro de Kolster, Rolo, Arias, Guerreiro, Carvajal, Castro & Kolster 1992](CastroDeKolster-1992-Hepatic-Glycogenosis-Pediatric-Group)
+- Contradicted or complicated by: none ingested; consistent with C6's
+  myogenic hyperuricemia mechanism, though this record does not
+  itself describe exercise testing
+- Evidence: C — 8 type III patients against a single type VI
+  comparator, no individual values.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C4's single, undescribed
