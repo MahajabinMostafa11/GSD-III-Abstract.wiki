@@ -190,6 +190,18 @@ patients had hyperlipidemia persisting alongside retarded growth.
 - Evidence: B — a substantial multi-center cohort, but no per-type
   patient count or numeric lipid values are given.
 
+**C13.** In 23 GSD patients (a GSD-Ia/Ib group and a type III group)
+versus 18 controls, hyperlipidemia (predominantly hypertriglyceridemia)
+co-occurred with decreased erythrocyte deformability — more rigid
+erythrocyte subpopulations and longer mean transit time — which the
+authors suggest may contribute to shortened erythrocyte survival.
+- Subtype scope: unspecified
+- Supported by: [Keddad, Razavian, Baussan, Abella, Chalas, Levenson, Simon, Moatti & Legrand 1996](Keddad-1996-Decreased-Erythrocyte-Deformability)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a reasonably powered case-control comparison, though
+  the type III sub-group's size and individual results are not broken
+  out from the combined 23-patient cohort.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. **Type III as a whole:** C9
