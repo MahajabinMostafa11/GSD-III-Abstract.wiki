@@ -319,6 +319,16 @@ IIID); 3 patients' muscle status was unknown.
   generalize to the population at large, but methodologically direct
   (protein-level) subtyping, not a clinical estimate.
 
+**C24.** In a 20-year, 242-patient French liver-glycogenosis survey,
+type III was the largest single diagnostic group (84 patients),
+ahead of type I (73), type IX (61), and type VI (24).
+- Subtype scope: unspecified
+- Supported by: [Maire, Baussan, Moatti, Mathieu & Lemonnier 1991](Maire-1991-Biochemical-Diagnosis-Hepatic-GSD-French-Experience)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a large single-institution series; whether this
+  distribution reflects true population prevalence or referral/
+  ascertainment patterns at this center is not addressed.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** C23 now gives a protein-level subtype

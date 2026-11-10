@@ -312,6 +312,22 @@ deficiency while leukocytes had normal activity.
 - Evidence: C — one patient, no assay method or activity value given
   for the leukocyte result.
 
+**C21.** Peripheral blood cells (erythrocytes, leukocytes, and
+fibroblasts) can diagnose type III without requiring liver biopsy, in
+a 20-year, 84-patient French diagnostic series: 37 cases were
+confirmed via erythrocytes and 18 also via leukocytes and/or
+fibroblasts, alongside 78 confirmed via liver biopsy (overlap between
+groups not specified).
+- Subtype scope: unspecified
+- Supported by: [Maire, Baussan, Moatti, Mathieu & Lemonnier 1991](Maire-1991-Biochemical-Diagnosis-Hepatic-GSD-French-Experience)
+  — by far this corpus's largest type III diagnostic cohort
+- Contradicted or complicated by: none ingested; consistent with this
+  page's earlier blood-cell-based diagnostic claims (C10, C14), now
+  at a much larger scale
+- Evidence: B — 84 patients, a large and well-documented cohort, but
+  no individual enzyme activity values and the liver-biopsy/
+  erythrocyte overlap is unspecified.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page

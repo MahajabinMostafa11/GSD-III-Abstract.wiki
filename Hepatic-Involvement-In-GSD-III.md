@@ -353,6 +353,16 @@ fasting hypoglycemia (33 mg/dL) and normal fasting lactate.
 - Evidence: D — one patient; no individual timepoint-by-timepoint
   values are given beyond the ranges quoted.
 
+**C27.** Liver biopsy, measuring debranching enzyme activity and
+glycogen content, confirmed type III in 78 of 84 cases in a 20-year
+French diagnostic series, the corpus's largest liver-biopsy-confirmed
+type III cohort.
+- Subtype scope: unspecified
+- Supported by: [Maire, Baussan, Moatti, Mathieu & Lemonnier 1991](Maire-1991-Biochemical-Diagnosis-Hepatic-GSD-French-Experience)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a very large cohort, but no individual glycogen
+  content or enzyme activity values are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is

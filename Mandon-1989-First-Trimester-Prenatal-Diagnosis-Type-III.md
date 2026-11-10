@@ -121,7 +121,7 @@ values are the indexed methods.
   also reporting a first-trimester type III diagnosis; possible but
   unconfirmed overlap.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Shin, Rieth, Tausenfreund & Endres 1989](Tausenfreund-1989-First-Trimester-Diagnosis-Type-II-III).
+- Later papers in this wiki: [Shin, Rieth, Tausenfreund & Endres 1989](Tausenfreund-1989-First-Trimester-Diagnosis-Type-II-III); [Maire, Baussan, Moatti, Mathieu & Lemonnier 1991](Maire-1991-Biochemical-Diagnosis-Hepatic-GSD-French-Experience).
 
 ## Ontology terms
 

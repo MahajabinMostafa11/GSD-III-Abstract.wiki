@@ -119,7 +119,7 @@ the first time.
   different (non-comparative-rate) cultured-cell method.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [AGL gene](AGL-Gene)
   · [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Mandon, Maire & Mathieu 1989](Mandon-1989-First-Trimester-Prenatal-Diagnosis-Type-III).
+- Later papers in this wiki: [Mandon, Maire & Mathieu 1989](Mandon-1989-First-Trimester-Prenatal-Diagnosis-Type-III); [Maire, Baussan, Moatti, Mathieu & Lemonnier 1991](Maire-1991-Biochemical-Diagnosis-Hepatic-GSD-French-Experience).
 
 ## Ontology terms
 
