@@ -476,6 +476,20 @@ lesion, plausibly the same case already reported in C35's cohort.
   no individual case detail and possible overlap with C35's cohort
   left unconfirmed.
 
+**C37.** A second adult (26-year-old woman) with type III presented
+with liver cirrhosis, this time co-occurring with hypertrophic
+cardiomyopathy; the authors hypothesize that some type III subtypes
+may cause cirrhosis — as in GSD type IV — through accumulation of
+structurally abnormal glycogen, given the debrancher's two
+independent catalytic sites.
+- Subtype scope: unspecified
+- Supported by: [Kobayashi, Nishinomiya, Fukamachi, Ohtaka, Yamamoto, Takagi, Tanaka, Takizawa, Imadachi & Fukase 1995](Kobayashi-1995-Cirrhosis-Hypertrophic-Cardiomyopathy)
+- Contradicted or complicated by: none ingested; a second case
+  consistent with C32's single cirrhosis case and in the same
+  apparent tension with C30's "may not always progress" finding
+- Evidence: D — one patient; the abnormal-glycogen-structure
+  hypothesis is proposed, not tested, in this record.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
@@ -559,6 +573,7 @@ applied.
 - [Dietary management](Dietary-Management) — Chibisov 1972's indexing of Diet
   Therapy, the corpus's first in a human type III record
 - [Fructose-1,6-bisphosphatase deficiency](Fructose-16-Bisphosphatase-Deficiency) — the sharpest differential in the corpus
+- [Abnormal glycogen structure in GSD III](Abnormal-Glycogen-Structure-In-GSD-III) — C37's hypothesis linking structurally abnormal glycogen to the cirrhosis seen in C32 and C37
 - [Hülsmann 1970](Hulsmann-1970-G6Pase-Deficiency-And-Hyperlipaemia) — hepatic
   fatty acid synthesis measured in type III livers, and found at control rates
 - [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation) — a glycogen

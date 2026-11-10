@@ -276,6 +276,21 @@ III patients, versus normal structure in a type VI comparator, in a
 - Evidence: C — 8 type III patients, but the specific structural
   abnormality is not described beyond "abnormal."
 
+**C19.** Hypothesis: some type III subtypes may cause liver cirrhosis
+— as seen in GSD type IV — through accumulation of structurally
+abnormal glycogen, reflecting which of the debrancher's two
+independent catalytic sites (oligo-1,4→1,4-glucantransferase,
+EC 2.4.1.25; amylo-1,6-glucosidase, EC 3.2.1.33) is affected, or
+tissue-specific differences in defective-enzyme expression.
+- Subtype scope: unspecified
+- Supported by: [Kobayashi, Nishinomiya, Fukamachi, Ohtaka, Yamamoto, Takagi, Tanaka, Takizawa, Imadachi & Fukase 1995](Kobayashi-1995-Cirrhosis-Hypertrophic-Cardiomyopathy)
+- Contradicted or complicated by: none ingested; proposed as an
+  explanation for the cirrhosis cases also reported in
+  [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)'s
+  C32 and C37
+- Evidence: D — a hypothesis offered from a single case, not tested
+  by glycogen-structure analysis in this record.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record above distinguishes a

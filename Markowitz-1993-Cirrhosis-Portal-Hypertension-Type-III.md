@@ -106,7 +106,7 @@ reported previously.
   — the companion long-term study whose qualified "may not always
   progress" conclusion this record's severe adult case complicates.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Kobayashi, Nishinomiya, Fukamachi, Ohtaka, Yamamoto, Takagi, Tanaka, Takizawa, Imadachi & Fukase 1995](Kobayashi-1995-Cirrhosis-Hypertrophic-Cardiomyopathy) (a second adult cirrhosis case, this time with co-occurring hypertrophic cardiomyopathy).
 
 ## Ontology terms
 

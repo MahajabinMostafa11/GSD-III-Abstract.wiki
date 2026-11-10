@@ -132,7 +132,7 @@ liver disease.
 - [Ding, de Barsy, Brown, Coleman & Chen 1990](Ding-1990-Immunoblot-Subtypes-GSD-III)
   — the same investigators' (Coleman, Chen) other corpus record.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: [Coleman, Winter, Wolf, Gilchrist & Chen 1992](Wolf-1992-Correlation-Biochemical-Defects-Myopathy-Cardiomyopathy) (same year, likely overlapping cohort); [Markowitz, Chen, Muenzer, Delbuono & Lucey 1993](Markowitz-1993-Cirrhosis-Portal-Hypertension-Type-III) (a severe adult case in apparent tension with this record's qualified conclusion).
+- Later papers in this wiki: [Coleman, Winter, Wolf, Gilchrist & Chen 1992](Wolf-1992-Correlation-Biochemical-Defects-Myopathy-Cardiomyopathy) (same year, likely overlapping cohort); [Markowitz, Chen, Muenzer, Delbuono & Lucey 1993](Markowitz-1993-Cirrhosis-Portal-Hypertension-Type-III) (a severe adult case in apparent tension with this record's qualified conclusion); [Kobayashi et al. 1995](Kobayashi-1995-Cirrhosis-Hypertrophic-Cardiomyopathy) (a second such case).
 
 ## Ontology terms
 
