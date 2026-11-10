@@ -43,6 +43,7 @@ molecularly. The first molecular variants were ingested from 1996 records:
 | Aberrant 5.8-kb EcoRI fragment (maternal allele in the same patient; underlying sequence change not characterized) | unspecified | 1 patient | [Okubo, Aoyama & Murase 1996](Okubo-1996-Donor-Splice-Site-Mutation-GDE) |
 | 4529insA (3'-coding region; frameshift causing Y1510X nonsense at codon 1510) | IIIa (severe phenotype; fatal at age 4) | homozygous in 1 patient; absent from 20 controls and 18 other GSD-III patients (14 IIIa, 4 IIIb) | [Shen, Bao & Chen 1997](Shen-1997-4529insA-Severe-Phenotype-IIIa) |
 | 4455delT (3'-coding region; changes 17 carboxy-terminal amino acids, truncates the last 30 of 1532 aa) | IIIa (North African Jewish founder population) | homozygous in a North African Jewish population (disease prevalence 1:5400, carrier 1:35); absent from 18 patients of other ethnic origins | [Parvari, Moses, Shen, Hershkovitz, Lerner & Chen 1997](Parvari-1997-4455delT-Founder-Mutation-North-African-Jewish) |
+| IVS32 A(-12)→G (intron 32 acceptor splice site; creates a new 3' splice site, inserts an 11-bp intron sequence between exons 32-33, truncates the protein by 112 aa) | IIIb (no exon 3 mutation found — contradicts the exon-3/IIIb hypothesis) | homozygous in 1 consanguineous (first-cousin parents) patient; mother heterozygous | [Okubo, Horinishi, Nakamura, Aoyama, Hashimoto, Endo & Murase 1998](Okubo-1998-Intron-32-Splice-Mutation-IIIb-No-Exon3) |
 
 ## Inheritance and locus
 
@@ -222,6 +223,26 @@ only loss, muscle activity retained — not with the liver-and-muscle
 loss (IIIa) this gene structure would seem to predict. Neither record
 resolves this; it is left here as an open question rather than
 resolved by either source.
+
+**IIIb without exon 3: the "exon 3 causes IIIb" claim is
+complicated.**
+[Okubo, Horinishi, Nakamura, Aoyama, Hashimoto, Endo & Murase 1998](Okubo-1998-Intron-32-Splice-Mutation-IIIb-No-Exon3)
+reports a **homozygous GSD-IIIb patient with no exon 3 mutation at
+all.** Instead, a **novel acceptor splice-site mutation in intron
+32** (IVS32 A(-12)→G) creates a new 3' splice site, inserts an
+**11-bp intron sequence** between exons 32 and 33, and **truncates
+the protein by 112 amino acids.** The patient's parents were first
+cousins, and the mother was heterozygous for the mutation. This
+shows the exon-3/IIIb association above is **not universal**: IIIb
+can also arise from mutations elsewhere in the gene, entirely outside
+exon 3. The molecular basis of GSD-IIIb is therefore genetically
+heterogeneous, and the open question above (how an exon-3 mutation
+could produce a liver-only phenotype despite exon 3's role in shared
+translation initiation) is sharpened rather than resolved: this
+intron-32 mutation raises exactly the same puzzle — how a mutation
+elsewhere in the shared coding/splicing machinery produces a
+liver-only, rather than liver-and-muscle, loss of function. Neither
+record, nor this one, answers it.
 
 ## See also
 
