@@ -151,7 +151,7 @@ blood-based diagnostic distinction between IIIb and IIIa.
   a 31-patient IIIa count matching C23's cohort exactly, suggesting
   overlap.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Bao, Dawson & Chen 1996](Bao-1996-AGL-Gene-Structure-Promoters) (same investigators; see that record's Limitations for an unresolved tension with this record's exon 3/IIIb finding).
 
 ## Ontology terms
 

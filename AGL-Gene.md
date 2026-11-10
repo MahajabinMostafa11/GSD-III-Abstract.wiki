@@ -163,6 +163,35 @@ subtypes are mutations in the same gene. It also has direct clinical
 consequence: IIIb can now be distinguished from IIIa by a **blood
 sample**, without a muscle biopsy.
 
+**The complete gene structure, and the two promoters that drive
+tissue-specific expression.**
+[Bao, Dawson & Chen 1996](Bao-1996-AGL-Gene-Structure-Promoters)
+isolated and sequenced the full human AGL gene: **85 kb**, **35
+exons**, encoding a **7.0-kb mRNA** with **6 isoforms**. The major
+isoform (1) starts with exon 1 and is widely expressed in both liver
+and muscle; muscle-specific isoforms (2, 3, 4) begin with exon 2;
+translation itself begins within **exon 3**, encoding AGL's first 27
+amino acids, with exons 4–35 encoding the remaining 1505. Reporter
+assays identified **two functionally distinct promoters**: promoter
+region 1 (isoform 1) was active in liver, muscle, *and* ovary cells,
+while promoter region 2 (the muscle-specific isoforms) was active
+**only in muscle** — the molecular explanation for tissue-specific
+AGL expression that the gene's single-locus, single-protein biology
+otherwise left unexplained.
+
+**An open question this raises.** Because this record places
+translation initiation — shared coding sequence — within exon 3
+itself, downstream of the alternative first exons (1 and 2), a
+frameshift or stop-codon mutation in exon 3 would be expected to
+truncate every isoform, in every tissue. Yet
+[Shen, Bao, Liu, Lee, Leonard & Chen 1996](Shen-1996-Exon-3-Mutations-GDE-Gene),
+from the same research group, reports that exon 3 mutations
+(17delAG, Q6X) are specifically associated with **GSD-IIIb** — liver-
+only loss, muscle activity retained — not with the liver-and-muscle
+loss (IIIa) this gene structure would seem to predict. Neither record
+resolves this; it is left here as an open question rather than
+resolved by either source.
+
 ## See also
 
 - [GSD III](GSD-III) — the disease
