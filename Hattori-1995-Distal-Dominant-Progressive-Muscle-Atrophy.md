@@ -142,7 +142,7 @@ exercise that does not fit the classic picture.
   ([Momoi, Sano, Yamanaka, Sasaki & Mikawa 1992](Momoi-1992-Phenotypic-Variability-Prognosis-Muscle-Involvement))
   ([*extends*](Edge-Types#extends)).
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Alaejos Fuentes, López-Alburquerque & De Portugal Álvarez 1997](AlaejosFuentes-1997-Central-Motor-Conduction-Type-III) (a further distal-dominant myopathy case, adding a negative central motor conduction finding).
 
 ## Ontology terms
 

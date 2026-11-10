@@ -536,6 +536,20 @@ deficiency (IIIa/IIId) drives myopathy while IIIb is spared.
   though entirely IIIb-free, so it cannot independently test whether
   IIIb patients are spared.
 
+**C35.** A 20-year-old man with type III had distal-dominant muscle
+weakness, worse in the distal leg muscles, with myopathic EMG
+features; nerve conduction and central motor conduction (after
+transcranial magnetic stimulation) were normal, suggesting the
+deficit is peripheral/muscular and does not involve central motor
+pathways.
+- Subtype scope: unspecified
+- Supported by: [Alaejos Fuentes, López-Alburquerque & De Portugal Álvarez 1997](AlaejosFuentes-1997-Central-Motor-Conduction-Type-III)
+- Contradicted or complicated by: none ingested; a further
+  distal-dominant case consistent with C33's phenotype, adding a
+  negative central motor conduction finding not tested there
+- Evidence: D — one patient, diagnosed by clinical/EMG pattern
+  without reported enzyme assay or subtype data.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted
