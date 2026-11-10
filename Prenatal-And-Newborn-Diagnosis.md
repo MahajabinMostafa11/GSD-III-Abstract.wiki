@@ -184,6 +184,18 @@ demonstrated in two GSD-III families.
   families, not yet applied to an actual at-risk pregnancy in this
   record.
 
+**C12.** C11's polymorphic markers were applied clinically in two
+GSD-III families with unknown mutations: a fetus was diagnosed as a
+carrier (confirmed postnatally), and a newborn in a second family
+was postnatally diagnosed as affected.
+- Subtype scope: unspecified
+- Supported by: [Shen, Liu, McConkie-Rosell & Chen 1998](Shen-1998-Prenatal-Diagnosis-Polymorphic-Markers)
+- Contradicted or complicated by: none ingested; the real clinical
+  application C11's marker characterization had not yet
+  demonstrated
+- Evidence: C — a real clinical application in two families, with
+  one prediction confirmed postnatally, though a small scale.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. For GSD III as a whole, the

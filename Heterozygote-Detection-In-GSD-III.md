@@ -277,6 +277,7 @@ in two GSD-III families.
 - Evidence: B — methodologically clear marker characterization,
   though the clinical linkage demonstration is shown in only two
   families.
+- Later papers in this wiki: [Shen, Liu, McConkie-Rosell & Chen 1998](Shen-1998-Prenatal-Diagnosis-Polymorphic-Markers) (the real clinical application of this linkage approach).
 
 ## Evidence by subtype
 

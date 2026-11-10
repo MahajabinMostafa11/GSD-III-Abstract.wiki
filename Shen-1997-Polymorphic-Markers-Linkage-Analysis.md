@@ -141,7 +141,7 @@ family's specific disease-causing mutation has not been identified.
   [Wu, Van Hove, Huang & Chen 1996](Wu-1996-Recombinant-GDE-GAA-Insect-Cells)
   — the same investigators' (Shen, Bao, Chen) other corpus records.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Bao, Yang, Dawson & Chen 1997](Bao-1997-Liver-AGL-cDNA-Tissue-Specific-Isoforms) (same investigators, Bao and Chen); [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) (same investigator, Shen).
+- Later papers in this wiki: [Bao, Yang, Dawson & Chen 1997](Bao-1997-Liver-AGL-cDNA-Tissue-Specific-Isoforms) (same investigators, Bao and Chen); [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) (same investigator, Shen); [Shen, Liu, McConkie-Rosell & Chen 1998](Shen-1998-Prenatal-Diagnosis-Polymorphic-Markers) (the real clinical application of this record's markers).
 
 ## Ontology terms
 
