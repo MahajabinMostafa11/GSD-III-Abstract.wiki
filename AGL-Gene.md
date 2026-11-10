@@ -46,6 +46,7 @@ molecularly. The first molecular variants were ingested from 1996 records:
 | IVS32 A(-12)→G (intron 32 acceptor splice site; creates a new 3' splice site, inserts an 11-bp intron sequence between exons 32-33, truncates the protein by 112 aa) | IIIb (no exon 3 mutation found — contradicts the exon-3/IIIb hypothesis) | homozygous in 1 consanguineous (first-cousin parents) patient; mother heterozygous | [Okubo, Horinishi, Nakamura, Aoyama, Hashimoto, Endo & Murase 1998](Okubo-1998-Intron-32-Splice-Mutation-IIIb-No-Exon3) |
 | 3904insA (exon 30; adenine insertion into an 8-adenine stretch, frameshift at codon 1304) | IIIa (Ashkenazi Jewish patient) | 1 patient | [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) |
 | 4214insA (exon 32; adenine insertion into an 8-adenine stretch, frameshift at codon 1408 of 1532) | IIIa (Ashkenazi Jewish patient, same as 3904insA) | 1 patient | [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) |
+| Novel donor splice site mutations (specific position/notation not recoverable; title-only record) | IIIa | count not given | [Hadjigeorgiou, Comi, Bordoni, Shen, Chen, Salani, Toscano, Fortunato, Lucchiari, Bresolin, Rodolico, Piscaglia, Franceschina, Papadimitriou & Scarlato 1999](Hadjigeorgiou-1999-Novel-Donor-Splice-Site-Mutations-IIIa) |
 
 ## Inheritance and locus
 
