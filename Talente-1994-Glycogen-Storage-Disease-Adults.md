@@ -135,7 +135,7 @@ outcomes.
   this corpus's subtype-outcome correlation findings
   ([*related*](Edge-Types#related)).
 - [GSD III](GSD-III) · [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Wolfsdorf, Holm & Weinstein 1999](Wolfsdorf-1999-Glycogen-Storage-Diseases-Review) (same investigator, Wolfsdorf; a review restating this record's open question about preventing complications by dietary therapy).
 
 ## Ontology terms
 

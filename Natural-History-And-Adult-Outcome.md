@@ -259,6 +259,7 @@ had 12 or more years of education and were in school or employed.
 - Evidence: B — a multi-center cohort, though only 9 type III
   patients and no individual CK or myopathy/cardiomyopathy severity
   data.
+- Later papers in this wiki: [Wolfsdorf, Holm & Weinstein 1999](Wolfsdorf-1999-Glycogen-Storage-Diseases-Review) (same investigator, Wolfsdorf; a review restating this claim's open question about preventing complications by dietary therapy).
 
 **C19.** Polycystic ovarian appearance occurs in females with type
 III at any age over 4.8 years, even before puberty; in type III (at
