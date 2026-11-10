@@ -490,6 +490,23 @@ independent catalytic sites.
 - Evidence: D — one patient; the abnormal-glycogen-structure
   hypothesis is proposed, not tested, in this record.
 
+**C38.** A third adult with type III, this time subtyped IIIb (no
+cardiomyopathy, myopathy, or neuropathy), developed end-stage
+cirrhosis and a small hepatocellular carcinoma, treated by what the
+authors believe is the first liver transplant for this indication,
+with the patient doing well at 1 year; debrancher activity remained
+absent in leukocytes after transplant, since the transplant corrects
+only the liver, not the systemic enzyme deficiency.
+- Subtype scope: iiib
+- Supported by: [Haagsma, Smit, Niezen-Koning, Gouw, Meerman & Slooff 1997](Haagsma-1997-Liver-Transplant-Cirrhosis-HCC-IIIb)
+- Contradicted or complicated by: none ingested; a third cirrhosis
+  case after C32 and C37, this one showing severe hepatic
+  complications (progressing to carcinoma) are not confined to the
+  muscle-involving subtypes
+- Evidence: D — one patient; a clinically significant treatment
+  milestone but no comparison group or long-term follow-up beyond 1
+  year.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
