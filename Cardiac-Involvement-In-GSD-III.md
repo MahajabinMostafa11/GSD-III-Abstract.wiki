@@ -234,6 +234,16 @@ relationship was found between peripheral myopathy and cardiomyopathy.
   echocardiographic prevalence figure and 3-year stability data, though
   no individual echocardiographic values are given.
 
+**C16.** An adult type III patient has been reported with marked
+myocardial fibrosis and cardiac failure.
+- Subtype scope: unspecified
+- Supported by: [Toyota, Kurokawa, Tanaka, Baba, Kobayashi, Nakaya & Kawanishi 1992](Toyota-1992-Myocardial-Fibrosis-Cardiac-Failure-Type-III)
+- Contradicted or complicated by: none ingested; a more severe outcome
+  than C12/C13/C15's subclinical echocardiographic findings, showing
+  the cardiac spectrum in type III can extend to overt heart failure
+- Evidence: D — metadata-only (title alone); no severity grade,
+  imaging finding, treatment, or outcome is recoverable.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
