@@ -138,7 +138,7 @@ as natural models for studying ovarian physiology.
 - [Calçado, Trivedi, Portmann & Mowat 1991](Calcado-1991-Serum-Extracellular-Matrix-Markers-GSD)
   — a likely shared investigator (Mowat).
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Lee & Leonard 1995](Lee-1995-Hepatic-GSD-Problems-Beyond-Childhood) (same investigators, review generalizing this finding to GSD VI/IX).
 
 ## Ontology terms
 

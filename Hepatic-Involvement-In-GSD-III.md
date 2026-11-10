@@ -466,6 +466,16 @@ adult hepatic-tumor patients had type III (the other 6 had GSD I).
   though only one type III tumor case limits conclusions about
   tumor-risk prediction specific to type III.
 
+**C36.** In a review of 12 type III patients, 1 had a focal hepatic
+lesion, plausibly the same case already reported in C35's cohort.
+- Subtype scope: unspecified
+- Supported by: [Lee & Leonard 1995](Lee-1995-Hepatic-GSD-Problems-Beyond-Childhood)
+- Contradicted or complicated by: none ingested; likely restates (not
+  independently confirms) C35's single type III hepatic-tumor case
+- Evidence: C — a narrative review of the authors' own cohort, with
+  no individual case detail and possible overlap with C35's cohort
+  left unconfirmed.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is

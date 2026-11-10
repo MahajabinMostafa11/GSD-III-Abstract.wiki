@@ -276,6 +276,19 @@ without hyperinsulinism.
   cohort, though no individual hormone values are given and
   causality is explicitly not claimed.
 
+**C20.** Improved cornstarch and nocturnal enteral feeding have
+extended survival into adulthood for hepatic GSD patients (I, III,
+VI, IX), but at a multisystem cost: in type III specifically, besides
+the cardiac and hepatic findings above, polycystic ovarian appearance
+was found in all females over age 5 across all four hepatic GSD
+types, generalizing C19's type III/GSD-Ia finding to GSD VI and IX as
+well.
+- Subtype scope: unspecified
+- Supported by: [Lee & Leonard 1995](Lee-1995-Hepatic-GSD-Problems-Beyond-Childhood)
+- Contradicted or complicated by: none ingested; extends C19
+- Evidence: C — a narrative review of the authors' own cohort, with
+  no denominator given for the GSD VI/IX females specifically.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page

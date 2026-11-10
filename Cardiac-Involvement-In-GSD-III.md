@@ -290,6 +290,18 @@ title-only record.
 - Evidence: D — single case, metadata-only (title only, no abstract
   text recoverable).
 
+**C20.** In a review of 12 type III patients, 6 had pronounced left
+ventricular hypertrophy, although cardiorespiratory function was
+normal in this group — a further largely-silent structural cardiac
+finding, consistent with C18's age-related wall-thickness pattern.
+- Subtype scope: unspecified
+- Supported by: [Lee & Leonard 1995](Lee-1995-Hepatic-GSD-Problems-Beyond-Childhood)
+- Contradicted or complicated by: none ingested; consistent with
+  C18's finding that cardiac involvement is common but rarely
+  symptomatic
+- Evidence: C — a narrative review of the authors' own cohort, with
+  no individual values, ages, or echocardiographic criteria given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
