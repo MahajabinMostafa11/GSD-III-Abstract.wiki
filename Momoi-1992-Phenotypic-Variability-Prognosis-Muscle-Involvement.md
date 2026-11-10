@@ -123,7 +123,7 @@ suggestion that type III carries a more favorable outlook.
   muscle involvement, not explicitly reconciled with this record's
   clinical-timing-based grouping.
 - [GSD III](GSD-III) · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Hattori, Nohara, Hirasawa, Mori, Imai & Mizuno 1995](Hattori-1995-Distal-Dominant-Progressive-Muscle-Atrophy) (a further phenotypic variant, distal-dominant with an atypical ischemic-exercise response).
 
 ## Ontology terms
 

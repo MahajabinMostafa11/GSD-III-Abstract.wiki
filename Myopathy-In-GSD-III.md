@@ -506,6 +506,23 @@ progressive course.
   common genetic cause is not resolved despite "Chromosome
   Aberrations" being indexed.
 
+**C33.** Type III can present as a distal-dominant myopathy with
+vacuolar pathology (rimmed and non-rimmed vacuoles, PAS-positive
+material) and sternocleidomastoid atrophy; in one such case, the
+ischemic forearm exercise test's lactate response was atypically
+near-normal, the one finding inconsistent with the diagnosis.
+- Subtype scope: unspecified
+- Supported by: [Hattori, Nohara, Hirasawa, Mori, Imai & Mizuno 1995](Hattori-1995-Distal-Dominant-Progressive-Muscle-Atrophy)
+- Contradicted or complicated by: the near-normal ischemic-exercise
+  lactate rise is inconsistent with the blunted response classically
+  expected in debrancher deficiency, noted as such by the clinicians
+  themselves; a complementary phenotypic variant to C31's clinical
+  subgrouping
+  ([Momoi, Sano, Yamanaka, Sasaki & Mikawa 1992](Momoi-1992-Phenotypic-Variability-Prognosis-Muscle-Involvement))
+- Evidence: D — one patient, diagnosed by clinical/biopsy pattern
+  rather than a reported enzyme assay, with an internally
+  acknowledged diagnostic inconsistency.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted
