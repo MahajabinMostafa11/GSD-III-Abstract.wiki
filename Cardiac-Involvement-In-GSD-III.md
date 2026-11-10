@@ -261,6 +261,23 @@ cardiomyopathy.
   groups and not every IIIa/IIId patient developed cardiomyopathy
   (unlike the complete separation seen for myopathy).
 
+**C18.** In 23 type III patients, cardiac involvement (abnormal ECG
+in 13/20, septal/posterior wall thickness above the 95% confidence
+limit in 11, occasionally resembling hypertrophic cardiomyopathy) was
+common but rarely symptomatic, and unrelated to CK level; older
+patients (>20 years) had more abnormal wall-thickness measurements
+than younger ones, suggesting progressive, largely silent myocardial
+involvement with age, though the cross-sectional design cannot
+confirm progression within individual patients.
+- Subtype scope: unspecified
+- Supported by: [Carvalho, Matthews, Leonard & Deanfield 1993](Carvalho-1993-Cardiomyopathy-GSD-III-Age-Progression)
+- Contradicted or complicated by: none ingested; consistent with
+  [Labrune, Huguet & Odièvre 1991](Labrune-1991-Cardiomyopathy-Type-III-18-Patients)'s
+  finding that serum muscle enzymes do not predict cardiomyopathy
+- Evidence: B — 23 patients with a clear age-stratified comparison,
+  though cross-sectional (not longitudinal) and missing ECG data for
+  3 of the 23.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above

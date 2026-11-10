@@ -123,7 +123,7 @@ the study's central result.
   [Ullrich, Schmidt & van Teeffelen-Heithoff 1988](Ullrich-1988-Long-Term-Uncooked-Cornstarch-PubMed-Record)
   — shared investigators (Moses, Odièvre, Ullrich) across this corpus.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: [Labrune, Huguet & Odièvre 1991](Labrune-1991-Cardiomyopathy-Type-III-18-Patients).
+- Later papers in this wiki: [Labrune, Huguet & Odièvre 1991](Labrune-1991-Cardiomyopathy-Type-III-18-Patients); [Carvalho, Matthews, Leonard & Deanfield 1993](Carvalho-1993-Cardiomyopathy-GSD-III-Age-Progression).
 
 ## Ontology terms
 
