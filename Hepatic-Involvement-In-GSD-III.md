@@ -537,6 +537,19 @@ patients.
 - Evidence: D — one patient, no time-course data on how long the
   cirrhosis had been present before the fatal hemorrhage.
 
+**C41.** A type III patient diagnosed at age 3 developed liver
+cirrhosis and a ruptured gastric varix at age 31, a 28-year
+progression documented with paired liver enzyme profiles at both
+ages; the authors note portal hypertension is a rare complication
+despite cirrhosis itself being reported in type III.
+- Subtype scope: unspecified
+- Supported by: [Hashimoto, Watanabe, Yokoyama, Tsutsumi, Dohi, Matsuda, Okubo, Nakamura & Tsurumaru 1998](Hashimoto-1998-Gastric-Varix-Rupture-Liver-Cirrhosis-Type-III)
+- Contradicted or complicated by: none ingested; a fifth cirrhosis
+  case after C32, C37, C38, and C40, with unusually detailed
+  28-year longitudinal documentation
+- Evidence: D — one patient; no enzyme values given in the
+  available abstract.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is

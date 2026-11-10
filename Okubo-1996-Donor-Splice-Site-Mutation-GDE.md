@@ -132,7 +132,7 @@ consistent with type III's autosomal recessive inheritance.
   skipped exon is not numbered and so cannot be directly compared to
   Shen et al.'s exon 3 findings ([*related*](Edge-Types#related)).
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Okubo, Horinishi, Nakamura, Aoyama, Hashimoto, Endo & Murase 1998](Okubo-1998-Intron-32-Splice-Mutation-IIIb-No-Exon3) (same investigator, Okubo; a second splice-site mutation in this gene).
+- Later papers in this wiki: [Okubo, Horinishi, Nakamura, Aoyama, Hashimoto, Endo & Murase 1998](Okubo-1998-Intron-32-Splice-Mutation-IIIb-No-Exon3) (same investigator, Okubo; a second splice-site mutation in this gene); [Hashimoto, Watanabe, Yokoyama, Tsutsumi, Dohi, Matsuda, Okubo, Nakamura & Tsurumaru 1998](Hashimoto-1998-Gastric-Varix-Rupture-Liver-Cirrhosis-Type-III) (same investigator, Okubo).
 
 ## Ontology terms
 
