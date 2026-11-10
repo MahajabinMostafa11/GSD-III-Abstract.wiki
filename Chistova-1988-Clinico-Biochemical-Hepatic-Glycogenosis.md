@@ -97,7 +97,7 @@ methods.
   Chibisov's earlier five-patient liver-biopsy series, the corpus's most
   detailed type III hepatic data.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Kazlas & Chibisov 1991](Kazlas-1991-Amylo-16-Glucosidase-Human-Chorion-Biopsy) (shared investigator, Chibisov).
 
 ## Ontology terms
 

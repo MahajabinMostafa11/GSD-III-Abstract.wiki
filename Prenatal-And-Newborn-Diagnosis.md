@@ -154,6 +154,21 @@ abortion.
   11 of 12 predictions (the twelfth lost to spontaneous abortion before
   it could be checked, not to a wrong prediction).
 
+**C10.** A second, independent chorionic-villus debranching-enzyme
+assay removes acid alpha-glucosidase interference (by sedimenting it
+with specific antiserum, rather than C4's chemical-interference fix),
+and establishes a normal reference value (39.77 ± 8.1 nmol/h per g
+protein) from 15 first-trimester chorion samples.
+- Subtype scope: unspecified
+- Supported by: [Kazlas & Chibisov 1991](Kazlas-1991-Amylo-16-Glucosidase-Human-Chorion-Biopsy)
+- Contradicted or complicated by: none ingested; independent of and
+  consistent with C4's
+  [van Diggelen, Janse & Smit 1985](VanDiggelen-1985-Debranching-Enzyme-Fibroblasts-Prenatal-Diagnosis)
+  chorionic-villus interference fix, using a different (antiserum-
+  based) method
+- Evidence: C — a methods paper with a real reference value, but no
+  affected-fetus case is tested in this report.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. For GSD III as a whole, the
