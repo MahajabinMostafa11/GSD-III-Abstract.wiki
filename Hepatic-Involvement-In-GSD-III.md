@@ -391,6 +391,19 @@ response.
 - Evidence: C — 8 type III patients, small denominators behind the
   percentages, no individual values.
 
+**C30.** In 13 debrancher-deficient patients followed long-term,
+periportal fibrosis and micronodular cirrhosis were present in
+childhood, but serum liver enzymes declined around puberty with
+decreasing liver size, and overt hepatic dysfunction was absent —
+suggesting the fibrotic process does not always progress.
+- Subtype scope: mixed-reported
+- Supported by: [Coleman, Winter, Wolf & Chen 1992](Coleman-1992-Long-Term-Serum-Enzyme-Activities-Clinical-Features)
+- Contradicted or complicated by: none ingested; consistent with
+  C25's finding (Smit et al. 1990) that liver size and hyperlipidemia
+  improve with age in type III
+- Evidence: B — a well-powered, multi-decade cohort, though no
+  individual patient values are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is

@@ -228,6 +228,20 @@ immunoblot.
 - Evidence: C — one patient, but a direct, well-documented protein-
   level and clinical correlation (or rather, lack of one).
 
+**C17.** In 13 debrancher-deficient patients followed long-term,
+serum liver enzymes (AST, ALT, LDH, alkaline phosphatase) were
+markedly elevated in infancy and childhood, then declined around
+puberty with decreasing liver size; despite childhood periportal
+fibrosis and micronodular cirrhosis, the enzyme decline and absence
+of overt hepatic dysfunction suggest the fibrotic process does not
+always progress.
+- Subtype scope: mixed-reported
+- Supported by: [Coleman, Winter, Wolf & Chen 1992](Coleman-1992-Long-Term-Serum-Enzyme-Activities-Clinical-Features)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a well-powered (13-patient), multi-decade cohort,
+  though no individual patient values are given and "may not always
+  progress" is explicitly a qualified, not absolute, conclusion.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page

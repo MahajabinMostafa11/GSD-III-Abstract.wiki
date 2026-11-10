@@ -158,7 +158,7 @@ common subtype, IIIA.
 - [Glycogenosis classification](Glycogenosis-Classification) — a
   41-patient subtype breakdown (31 IIIA, 4 IIIB, 3 IIID, 3 unknown).
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Yang, Ding, Brown & Chen 1990](Yang-1990-Definitive-Prenatal-Diagnosis-Type-III) — published the same year; order within 1990 not determinable from the records; [Yang, Stewart, Ding & Chen 1991](Yang-1991-Mild-Adult-Case-Complete-Debrancher-Absence); [De Barsy 1992](DeBarsy-1992-Clinical-Biochemical-Correlations-Metabolic-Myopathies); [Yang, Ding, Enghild, Bao & Chen 1992](Yang-1992-Molecular-Cloning-Human-Muscle-Debrancher-cDNA).
+- Later papers in this wiki: [Yang, Ding, Brown & Chen 1990](Yang-1990-Definitive-Prenatal-Diagnosis-Type-III) — published the same year; order within 1990 not determinable from the records; [Yang, Stewart, Ding & Chen 1991](Yang-1991-Mild-Adult-Case-Complete-Debrancher-Absence); [De Barsy 1992](DeBarsy-1992-Clinical-Biochemical-Correlations-Metabolic-Myopathies); [Yang, Ding, Enghild, Bao & Chen 1992](Yang-1992-Molecular-Cloning-Human-Muscle-Debrancher-cDNA); [Coleman, Winter, Wolf & Chen 1992](Coleman-1992-Long-Term-Serum-Enzyme-Activities-Clinical-Features).
 
 ## Ontology terms
 
