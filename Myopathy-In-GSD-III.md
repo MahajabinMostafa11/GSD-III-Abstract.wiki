@@ -550,6 +550,25 @@ pathways.
 - Evidence: D — one patient, diagnosed by clinical/EMG pattern
   without reported enzyme assay or subtype data.
 
+**C36.** A second, independent four-phenotype classification of
+debrancher myopathy, from a population-based series of 4 patients in
+Tyrol, Austria, substantiated by a review of 79 previously published
+cases: adult-onset distal myopathy, subacute respiratory-muscle
+myopathy, severe generalised myopathy, and minimal variant myopathy.
+Exercise intolerance was uncommon; liver dysfunction complicated 2
+cases and cardiomyopathy 1; all had elevated CK and decreased
+debrancher activity on biopsy.
+- Subtype scope: unspecified — a clinical-pattern classification,
+  not mapped onto IIIa/IIIb/IIId
+- Supported by: [Kiechl, Kohlendorfer, Thaler, Skladal, Jaksch, Obermaier-Kusser & Willeit 1999](Kiechl-1999-Four-Clinical-Phenotypes-Debrancher-Myopathy)
+- Contradicted or complicated by: none ingested; a second,
+  independent four-phenotype scheme alongside C31's timing-based
+  classification, using different criteria and not reconciled with
+  it
+- Evidence: B — a population-ascertained series substantiated by a
+  large (79-case) literature review, though the primary series
+  itself is small (4 patients) with no per-phenotype counts given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted
