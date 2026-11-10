@@ -340,6 +340,19 @@ manipulation.
 - Evidence: D — single case, metadata-only (title and MeSH only, no
   abstract text or specific regimen/values recoverable).
 
+**C22.** In 2 type I patients and 1 type III patient, fractionated
+nightly raw cornstarch (2 g/kg at 1 AM and 5 AM) maintained morning
+glycemia above 90 mg/dl and lactate below 2.4 mmol/l after 1 year of
+treatment; growth rate increased in 2 of the 3 cases, and
+hepatomegaly and hepatic adenoma size (where present) decreased.
+- Subtype scope: unspecified
+- Supported by: [Galiano Segovia, Moreno Villares, Medina Benitez, Manzanares López-Manzanares, Urruzuno Telleria & León Sanz 1998](GalianoSegovia-1998-Corn-Starch-Treatment-Type-I-III)
+- Contradicted or complicated by: none ingested; a concrete dosing
+  protocol and 1-year outcome, though with only 1 type III patient
+  and results not disaggregated by type
+- Evidence: C — real quantitative follow-up data, but a single type
+  III patient within a mixed-type cohort, and no control group.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated
