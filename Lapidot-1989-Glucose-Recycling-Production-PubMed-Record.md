@@ -128,7 +128,7 @@ related glucose-production defects.
   — the same paper's other corpus record, from Google Scholar.
 - [GSD I](GSD-I) · [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)
   · [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: [Lapidot 1990](Lapidot-1990-Inherited-Disorders-Carbohydrate-Metabolism-NMR).
+- Later papers in this wiki: [Lapidot 1990](Lapidot-1990-Inherited-Disorders-Carbohydrate-Metabolism-NMR); [Halliday & Bodamer 1997](Halliday-1997-Glucose-Turnover-Measurement-Review) (a general methods review citing this stable-isotope approach).
 
 ## Ontology terms
 
