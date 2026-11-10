@@ -100,7 +100,7 @@ cannot be determined from title and MeSH alone.
   page's C22 pregnancy case, though its substance remains unrecovered
   ([*extends*](Edge-Types#extends)).
 - [GSD III](GSD-III) · [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [McKiernan, Green, Elias & Fisher 1999](McKiernan-1999-Reply-Successful-Pregnancy-Cornstarch) (the original authors' reply to this comment, confirmed by the explicit "- Reply" title and sequential Web of Science IDs).
 
 ## Ontology terms
 
