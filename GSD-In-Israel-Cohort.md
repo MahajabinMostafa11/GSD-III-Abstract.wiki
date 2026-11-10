@@ -98,6 +98,12 @@ generalized glycogenosis with acid maltase deficiency.
   patients of other ethnic origins. By the same senior investigator
   (Moses) and overlapping co-authors (Parvari, Hershkovitz, Chen) as
   the 1995 record above.
+- [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi)
+  — a further molecular-genetics record from the same group, this
+  time in an **Ashkenazi** (not North African) Jewish GSD-IIIa
+  patient: two novel frameshift mutations (3904insA, 4214insA) near
+  the AGL gene's 3' end, supporting a carboxy-terminal glycogen-
+  binding domain.
 
 ## The dispute this cohort is part of
 

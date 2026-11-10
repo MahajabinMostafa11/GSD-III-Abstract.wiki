@@ -139,7 +139,7 @@ defined patient population.
   investigator (Moses) and overlapping co-authors (Parvari,
   Hershkovitz, Chen) ([*related*](Edge-Types#related)).
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) (same investigators, in an Ashkenazi rather than North African Jewish patient).
 
 ## Ontology terms
 
