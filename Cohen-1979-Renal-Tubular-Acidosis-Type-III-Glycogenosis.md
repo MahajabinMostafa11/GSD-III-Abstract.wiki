@@ -112,6 +112,10 @@ and its therapeutic implications are discussed.
 - [Benke 1978](Benke-1978-Uric-Acid-Metabolism-GSD-I-Therapy) — the
   corpus's other recent renal-adjacent finding, there for urate handling
   in a type III control patient.
+- [Chen 1991](Chen-1991-Type-I-GSD-Kidney-Involvement) — a GSD I renal
+  review whose only possible reference to this record's topic (renal
+  tubular acidosis in "Cori's disease") is an ambiguous, apparently
+  index-derived snippet fragment, not confirmed independent content.
 - [GSD III](GSD-III) · [Theme — Other Systems](Theme-Other-Systems)
 
 ## Ontology terms
