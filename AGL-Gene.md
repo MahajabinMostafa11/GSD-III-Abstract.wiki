@@ -28,9 +28,19 @@ Variants are recorded on this page exactly as their source paper writes them,
 with every notation that paper uses, and are never normalized from one
 notation into another unless a source does so.
 
-*No variants ingested yet.* The corpus for this wiki begins in 1959, decades
-before the gene was cloned; the earliest records describe the enzyme defect
-biochemically rather than molecularly.
+The corpus for this wiki begins in 1959, decades before the gene was cloned;
+the earliest records describe the enzyme defect biochemically rather than
+molecularly. The first molecular variants were ingested from 1996 records:
+
+| Variant (source's own notation) | Associated subtype | Allele frequency / recurrence | Source |
+|---|---|---|---|
+| 17delAG (exon 3, codon 6; truncated protein, 25X) | IIIb | 10 of 13 IIIb patients screened; absent from 31 IIIa, 2 IIId, 28 controls | [Shen et al. 1996](Shen-1996-Exon-3-Mutations-GDE-Gene) |
+| Q6X (exon 3, codon 6, C→T; stop codon) | IIIb | 3 of 13 IIIb patients screened (including 1 of the 2 remaining after 17delAG); absent from 31 IIIa, 2 IIId, 28 controls | [Shen et al. 1996](Shen-1996-Exon-3-Mutations-GDE-Gene) |
+| R864X | IIIa and IIIb (second allele in the 3 index IIIb patients) | 10.3% of Caucasian patients | [Shen et al. 1996](Shen-1996-Exon-3-Mutations-GDE-Gene) |
+| R1228X | IIIa and IIIb (second allele in the 3 index IIIb patients) | 5.2% of Caucasian patients | [Shen et al. 1996](Shen-1996-Exon-3-Mutations-GDE-Gene) |
+| W680X | second allele in 1 of the 3 index IIIb patients | not given | [Shen et al. 1996](Shen-1996-Exon-3-Mutations-GDE-Gene) |
+| IVS G(+1)→T (donor splice site, upstream exon not numbered; causes exon skipping, truncated protein) | unspecified | 1 patient (paternal allele); first splice site mutation identified in this gene | [Okubo, Aoyama & Murase 1996](Okubo-1996-Donor-Splice-Site-Mutation-GDE) |
+| Aberrant 5.8-kb EcoRI fragment (maternal allele in the same patient; underlying sequence change not characterized) | unspecified | 1 patient | [Okubo, Aoyama & Murase 1996](Okubo-1996-Donor-Splice-Site-Mutation-GDE) |
 
 ## Inheritance and locus
 
