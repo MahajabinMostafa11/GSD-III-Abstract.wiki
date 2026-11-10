@@ -144,7 +144,7 @@ disease's muscle phenotype.
   records.
 - [GSD III](GSD-III) · [Theme — Treatment and Management](Theme-Treatment-And-Management)
 
-- Later papers in this wiki: [Yudkoff, Nissim, Stanley, Baker & Segal 1984](Yudkoff-1984-Glucose-Infusions-Glycine-Kinetics-Nitrogen-Metabolism).
+- Later papers in this wiki: [Yudkoff, Nissim, Stanley, Baker & Segal 1984](Yudkoff-1984-Glucose-Infusions-Glycine-Kinetics-Nitrogen-Metabolism); [Goldberg & Slonim 1993](Goldberg-1993-Nutrition-Therapy-Hepatic-GSD).
 
 ## Ontology terms
 

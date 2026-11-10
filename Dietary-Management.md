@@ -306,6 +306,30 @@ to increase gluconeogenic precursors.
   is asserted rather than demonstrated by a controlled comparison, and
   no outcome values are given after the diet change.
 
+**C20.** Standard dietary therapy for type III is high-protein, not
+high-carbohydrate: frequent high-protein daytime feedings plus a
+high-protein night snack, energy distributed as 45% carbohydrate, 25%
+protein, 30% fat — contrasted explicitly with GSD I's high-
+carbohydrate regimen (65% carbohydrate, continuous overnight gastric
+feeding, cornstarch), because type III's gluconeogenesis is enhanced
+despite impaired glycogenolysis, while GSD I's gluconeogenesis cannot
+reach the blood as glucose. GSD IV, VI, and IX follow a similar
+high-protein approach.
+- Subtype scope: unspecified
+- Supported by: [Goldberg & Slonim 1993](Goldberg-1993-Nutrition-Therapy-Hepatic-GSD)
+  — the same investigator (Slonim) as C8's 1984 high-protein-reversal
+  report
+- Contradicted or complicated by: none ingested; this mechanistic
+  distinction (intact gluconeogenesis in III) helps explain, without
+  directly addressing, why C19's severe case worsened on a
+  high-carbohydrate diet while smaller cornstarch supplements
+  (C14/C16/C17) still helped other type III patients — this record's
+  recommended regimen is only 45% carbohydrate overall, far below a
+  diet dominated by high-carbohydrate intake
+- Evidence: C — a review synthesis with specific macronutrient
+  targets, but no primary trial data, patient counts, or outcome
+  values of its own.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated

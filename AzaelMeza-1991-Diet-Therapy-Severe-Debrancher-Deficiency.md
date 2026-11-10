@@ -138,7 +138,7 @@ approach.
   fibrosis, and a glucagon-unresponsive, paradoxical post-feeding
   lactate/glucose pattern.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Goldberg & Slonim 1993](Goldberg-1993-Nutrition-Therapy-Hepatic-GSD).
 
 ## Ontology terms
 
