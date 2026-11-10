@@ -445,6 +445,15 @@ dentition.
 - Evidence: D — one patient, no quantitative cephalometric data or
   proposed mechanism recoverable.
 
+**C34.** Hypoglycemia is less frequent in type III than in type I.
+- Subtype scope: unspecified
+- Supported by: [Kapoor, Kumar, Mathur, Gondal & Khalil 1994](Kapoor-1994-Glycogen-Storage-Disease-Type-III-Case)
+  — stated in a case report of predominantly hepatic type III,
+  otherwise severely truncated
+- Contradicted or complicated by: none ingested
+- Evidence: D — a bare comparative statement, no cohort, frequency
+  figures, or supporting data recoverable from the truncated abstract.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
