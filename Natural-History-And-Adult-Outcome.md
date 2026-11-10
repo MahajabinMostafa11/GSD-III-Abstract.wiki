@@ -323,15 +323,22 @@ apply to any of them.
 - **Historical outcome data carries its labels loosely.** C6 is a documented
   three-decade misclassification. Any natural history assembled from
   mid-century reports inherits that uncertainty.
-- **Mortality in GSD III: one case now ingested.** C21 reports the
-  first and so far only ingested death in type III — a GSD-IIIa
-  child, homozygous for the 4529insA mutation, who died at age 4 with
-  recurrent hypoglycemia, seizures, severe cardiomegaly, and
-  hepatomegaly. No survival curve or population mortality rate exists
-  in the corpus; this is a single severe-phenotype case, not a
-  natural-history baseline. One review separately states that some
-  glycogenosis types "have been uniformly fatal despite all
-  therapeutic attempts" and **does not say which**
+- **Mortality in GSD III: two cases now ingested, from different
+  causes.** C21 reports a GSD-IIIa child, homozygous for the
+  4529insA mutation, who died at age 4 of a severe, primarily
+  genetic phenotype (hypoglycemia, seizures, cardiomegaly,
+  hepatomegaly). [Hepatic involvement in GSD III](Hepatic-Involvement-In-GSD-III)'s
+  C40 reports a second death — a 45-year-old IIIa woman who died of
+  variceal hemorrhage from liver cirrhosis
+  ([Okuda, Kanda, Takahashi, Kawanami, Kinoshita, Fujita, Maeda, Jinnai, Matsushita, Sugio, Sugimoto & Chihara 1998](Okuda-1998-Fatal-Liver-Cirrhosis-Variceal-Hemorrhage-IIIa)),
+  a hepatic rather than primarily genetic/pediatric cause, despite
+  adult GSD-IIIa liver disease usually being considered
+  non-progressive. No survival
+  curve or population mortality rate exists in the corpus; these are
+  two individual severe-outcome cases, not a natural-history
+  baseline. One review separately states that some glycogenosis
+  types "have been uniformly fatal despite all therapeutic attempts"
+  and **does not say which**
   ([Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases)).
 - **Improvement with age is the corpus's most repeated natural-history claim
   and its least evidenced.** C7 asserts it for the group, C2 observes it in one

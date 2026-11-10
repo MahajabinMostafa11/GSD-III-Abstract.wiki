@@ -523,6 +523,20 @@ plus ultrasound surveillance, with CT when an adenoma enlarges.
   surveilled cohort, though the exact type III adenoma count is not
   given directly, only the 25% rate.
 
+**C40.** A 45-year-old woman with type IIIa died of variceal
+hemorrhage secondary to liver cirrhosis; postmortem showed increased
+glycogen in liver, heart, and skeletal muscle. Although most
+GSD-IIIa liver injury is considered non-progressive in adulthood,
+the authors state cirrhosis can be a cause of death in some
+patients.
+- Subtype scope: iiia
+- Supported by: [Okuda, Kanda, Takahashi, Kawanami, Kinoshita, Fujita, Maeda, Jinnai, Matsushita, Sugio, Sugimoto & Chihara 1998](Okuda-1998-Fatal-Liver-Cirrhosis-Variceal-Hemorrhage-IIIa)
+- Contradicted or complicated by: none ingested; a fourth cirrhosis
+  case after C32, C37, and C38, this one fatal, resolving the C30
+  "may not always progress" tension in the severe direction
+- Evidence: D — one patient, no time-course data on how long the
+  cirrhosis had been present before the fatal hemorrhage.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
