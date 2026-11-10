@@ -329,6 +329,21 @@ ahead of type I (73), type IX (61), and type VI (24).
   distribution reflects true population prevalence or referral/
   ascertainment patterns at this center is not addressed.
 
+**C25.** The IIIa/IIIb distinction, previously based on muscle
+biopsy, is confirmed at the molecular level: in 13 GSD-IIIb patients,
+one allele always carried an exon 3 mutation (17delAG or Q6X) absent
+from 31 GSD-IIIa, 2 GSD-IIId, and 28 control alleles tested; the
+second allele was shared with GSD-IIIa, confirming both subtypes are
+mutations in the same gene and enabling blood-based (rather than
+muscle-biopsy) subtype diagnosis.
+- Subtype scope: mixed-reported — iiia, iiib, iiid
+- Supported by: [Shen, Bao, Liu, Lee, Leonard & Chen 1996](Shen-1996-Exon-3-Mutations-GDE-Gene)
+- Contradicted or complicated by: none ingested; confirms, at the
+  molecular level and in a likely overlapping cohort, C23's
+  immunoblot-based subtyping
+- Evidence: A — a well-powered, multi-method molecular study with a
+  clean negative control comparison across subtypes.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** C23 now gives a protein-level subtype

@@ -146,6 +146,23 @@ high (1:5400)**, with all such patients at the authors' institution
 apparently of the **IIIa** subtype (both hypoglycemia and myopathy) —
 see [GSD in Israel (cohort)](GSD-In-Israel-Cohort).
 
+**The exon 3 mutations that cause IIIb, found.**
+[Shen, Bao, Liu, Lee, Leonard & Chen 1996](Shen-1996-Exon-3-Mutations-GDE-Gene)
+sequenced the GDE gene in 3 GSD-IIIb patients and found each a
+**compound heterozygote**: one allele always carried an **exon 3**
+mutation at **codon 6** (**17delAG**, found in 10 of 13 GSD-IIIb
+patients screened in total; **Q6X**, found in the other 2), while the
+second allele carried **R864X**, **R1228X**, or **W680X** — mutations
+also found in GSD-IIIa patients (at 10.3% and 5.2% frequency for
+R864X and R1228X, respectively, among Caucasians). Neither 17delAG
+nor Q6X occurred in 31 GSD-IIIa patients, 2 GSD-IIId patients, or 28
+unrelated controls. This gives the mutation-level mechanism behind
+Mishori-Dery 1995's alternative-first-exon model above: **IIIb
+specifically involves exon 3**, while IIIa does not, even though both
+subtypes are mutations in the same gene. It also has direct clinical
+consequence: IIIb can now be distinguished from IIIa by a **blood
+sample**, without a muscle biopsy.
+
 ## See also
 
 - [GSD III](GSD-III) — the disease
