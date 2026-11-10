@@ -255,6 +255,18 @@ and against a gluconeogenic mechanism for GSD I.
   methodologically independent of C14's infused-labeled-glucose
   approach; no patient counts per disease group are given.
 
+**C17.** In vivo natural-abundance ¹³C NMR of a type IIIA patient shows
+liver and calf glycogen 2–3 times normal, well-trained volunteers'
+levels; a first-of-its-kind ¹³C NMR spectrum of the human head in this
+same patient shows additional, unexplained resonances (71.0–85.0 ppm)
+absent in normal volunteers' head spectra.
+- Subtype scope: iiia
+- Supported by: [Beckmann, Seelig & Wick 1990](Beckmann-1990-In-Vivo-13C-NMR-Glycogen-Storage-Disease)
+- Contradicted or complicated by: none ingested
+- Evidence: C — one patient; the quantitative liver/calf glycogen
+  excess is a direct in vivo measurement, but the head resonances'
+  chemical identity and significance are not established.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record above distinguishes a
