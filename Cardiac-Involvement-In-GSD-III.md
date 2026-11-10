@@ -220,6 +220,20 @@ with age in the same patients.
   patient count or numeric incidence value is given for the
   cardiomyopathy finding itself, unlike C12/C13's specific percentages.
 
+**C15.** In 18 type III patients, clinical cardiac exam, ECG, and
+serum muscle enzymes were all uninformative for cardiomyopathy, but
+echocardiography found myocardiopathy in 5 of 16 children studied
+(about 31%), stable over at least 3 years of follow-up; no
+relationship was found between peripheral myopathy and cardiomyopathy.
+- Subtype scope: unspecified
+- Supported by: [Labrune, Huguet & Odièvre 1991](Labrune-1991-Cardiomyopathy-Type-III-18-Patients)
+- Contradicted or complicated by: none ingested; consistent with
+  C12/C13's echocardiography-detects-what-other-methods-miss finding,
+  now with an explicit null result for clinical exam, ECG, and enzymes
+- Evidence: B — a dedicated 18-patient series with a specific
+  echocardiographic prevalence figure and 3-year stability data, though
+  no individual echocardiographic values are given.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above

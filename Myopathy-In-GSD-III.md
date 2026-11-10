@@ -446,6 +446,16 @@ enzyme activity localizes to membrane-bound, glycogen-containing sacs.
 - Evidence: C — one patient, histochemical/qualitative findings only,
   no quantitative values.
 
+**C29.** Peripheral myopathy and cardiomyopathy are not related in
+type III: in 18 patients, no relationship was found between the two,
+despite cardiomyopathy being present (by echocardiography, in 5 of 16
+children) independent of peripheral muscle status.
+- Subtype scope: unspecified
+- Supported by: [Labrune, Huguet & Odièvre 1991](Labrune-1991-Cardiomyopathy-Type-III-18-Patients)
+- Contradicted or complicated by: none ingested
+- Evidence: B — a dedicated 18-patient series, though the method for
+  assessing "relationship" between the two is not detailed.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested, but the **sharpest gap noted
