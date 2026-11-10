@@ -550,6 +550,21 @@ despite cirrhosis itself being reported in type III.
 - Evidence: D — one patient; no enzyme values given in the
   available abstract.
 
+**C42.** A multicenter review found 3 type III patients had received
+liver transplants (for poor metabolic control, multiple liver
+adenomas, or progressive liver failure, pooled with 9 type I
+patients); metabolic abnormalities were corrected in all type I and
+type III recipients, but catch-up growth occurred in only 2 patients
+total, and the effect on renal disease remains unclear.
+- Subtype scope: unspecified
+- Supported by: [Matern, Starzl, Arnaout, Barnard, Bynon, Dhawan, Emond, Haagsma, Hug, Lachaux, Smit & Chen 1999](Matern-1999-Liver-Transplantation-GSD-I-III-IV)
+- Contradicted or complicated by: none ingested; confirms liver
+  transplantation as an established (not single-case) treatment,
+  extending C38's single case (by the same investigator, Haagsma)
+  to a small series
+- Evidence: B — a multicenter review, though the type III sub-group
+  is small (3 patients) and not individually detailed.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is

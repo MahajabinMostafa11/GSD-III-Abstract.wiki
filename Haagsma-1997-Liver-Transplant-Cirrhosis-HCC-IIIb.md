@@ -122,7 +122,7 @@ into adulthood is warranted for all type III patients.
   are not confined to the muscle-involving subtypes
   ([*extends*](Edge-Types#extends)).
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Matern, Starzl, Arnaout, Barnard, Bynon, Dhawan, Emond, Haagsma, Hug, Lachaux, Smit & Chen 1999](Matern-1999-Liver-Transplantation-GSD-I-III-IV) (same investigator, Haagsma; a multicenter review extending this case to a 3-patient type III series).
 
 ## Ontology terms
 
