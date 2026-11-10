@@ -299,6 +299,19 @@ reaction the assay is meant to measure.
   in leukocytes and cultured cells — consistent with, though not citing,
   this claim's mechanism.
 
+**C20.** A second, independent case confirms that leukocyte enzyme
+activity can read normal despite confirmed liver debranching enzyme
+deficiency: in one severe type III patient, enzyme assay showed liver
+deficiency while leukocytes had normal activity.
+- Subtype scope: unspecified
+- Supported by: [Azael Meza, Ayub, Cantú & Flores 1991](AzaelMeza-1991-Diet-Therapy-Severe-Debrancher-Deficiency)
+- Contradicted or complicated by: none ingested; consistent with and
+  independent of C19's [14C]glucose-incorporation false-normal finding,
+  though this record does not state which assay method was used on the
+  leukocytes, so whether the same mechanism applies is unconfirmed
+- Evidence: C — one patient, no assay method or activity value given
+  for the leukocyte result.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page

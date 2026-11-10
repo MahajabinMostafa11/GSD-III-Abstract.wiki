@@ -286,6 +286,26 @@ prone to hypoglycemia.
   (intact gluconeogenesis) is asserted rather than measured in this
   record.
 
+**C19.** In a severe case, a high-carbohydrate diet is reported to
+have induced a more severe clinical expression of type III (seizures,
+severe hypoglycemia, liver fibrosis, hepatic glycogen at 15 g/100 g
+tissue); a low-carbohydrate, high-protein diet was indicated instead,
+to increase gluconeogenic precursors.
+- Subtype scope: unspecified
+- Supported by: [Azael Meza, Ayub, Cantú & Flores 1991](AzaelMeza-1991-Diet-Therapy-Severe-Debrancher-Deficiency)
+- Contradicted or complicated by: in apparent tension with C14/C16/C17's
+  cornstarch (high complex-carbohydrate) benefit results
+  ([Greene 1987](Greene-1987-Cornstarch-Therapy-Type-III);
+  [Ullrich 1988](Ullrich-1988-Long-Term-Uncooked-Cornstarch-PubMed-Record);
+  [Gremse 1990](Gremse-1990-Cornstarch-Therapy-Initial-Treatment)),
+  though none of these records distinguish carbohydrate type (simple
+  vs. complex/uncooked starch) or report comparably severe baseline
+  disease, so the two sets of findings are not treated as a direct
+  contradiction
+- Evidence: D — one patient, the causal link between diet and severity
+  is asserted rather than demonstrated by a controlled comparison, and
+  no outcome values are given after the diet change.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested beyond C5's undifferentiated

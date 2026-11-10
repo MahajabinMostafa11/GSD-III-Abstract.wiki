@@ -340,6 +340,19 @@ also including GSD I, VI, and IX.
 - Evidence: B — a substantial multi-center cohort, but no per-type
   patient count or numeric values are given.
 
+**C26.** In a severe type III case, liver glycogen content reached 15
+g per 100 g of tissue, with liver fibrosis on biopsy, no glucose rise
+to glucagon (fasting or fed), and a paradoxical post-feeding pattern
+of hyperlactatemia (35-50 mg/dL) and hyperglycemia (129 mg/dL) despite
+fasting hypoglycemia (33 mg/dL) and normal fasting lactate.
+- Subtype scope: unspecified
+- Supported by: [Azael Meza, Ayub, Cantú & Flores 1991](AzaelMeza-1991-Diet-Therapy-Severe-Debrancher-Deficiency)
+- Contradicted or complicated by: none ingested; the glucagon
+  unresponsiveness is consistent with C4's earlier fasting-glucagon
+  finding, now extended to the fed state as well in this patient
+- Evidence: D — one patient; no individual timepoint-by-timepoint
+  values are given beyond the ranges quoted.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
