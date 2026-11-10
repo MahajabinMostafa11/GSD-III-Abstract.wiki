@@ -49,7 +49,11 @@ synonymous in every author's intent.
 The name "limit dextrinosis" is attributed by one record to **Illingworth and
 Cori** ([Kahana 1964](Kahana-1964-Generalized-Glycogenosis-Acid-Maltase)), and
 the disease's discovery and enzymatic definition to **Cori** by another
-([Hug 1963](Hug-1963-Coris-Disease-Case-Report)).
+([Hug 1963](Hug-1963-Coris-Disease-Case-Report)). A 1991 metadata-only
+biography of **Gerty Theresa Cori (1896–1957)**, the Nobel laureate
+biochemist for whom "Cori's disease" is named, is also in the corpus
+([Oehme 1991](Oehme-1991-Gerty-Theresa-Cori-Biography)), though it carries
+no recoverable historical or scientific detail beyond its own existence.
 | Type III glycogenosis | [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme) | 1963 |
 | Glycogen Debranching Enzyme System (MEDLINE indexing) | [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) | 1961 |
 
