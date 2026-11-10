@@ -418,6 +418,20 @@ not a true second diagnosis.
   the authors' suspicion, not confirmed by direct fatty-acid-oxidation
   enzyme assay.
 
+**C32.** An adult man with well-documented type IIIA presented with
+variceal hemorrhage secondary to hepatic cirrhosis and portal
+hypertension, with no other cause of cirrhosis found; the authors
+note this association is not frequently reported in adult type III.
+- Subtype scope: iiia
+- Supported by: [Markowitz, Chen, Muenzer, Delbuono & Lucey 1993](Markowitz-1993-Cirrhosis-Portal-Hypertension-Type-III)
+- Contradicted or complicated by: in apparent tension with C30
+  ([Coleman, Winter, Wolf & Chen 1992](Coleman-1992-Long-Term-Serum-Enzyme-Activities-Clinical-Features))'s
+  finding that childhood fibrosis "may not always progress" — here it
+  apparently did, suggesting the long-term fibrotic outcome is
+  variable rather than uniformly benign
+- Evidence: D — one patient; the exclusion of other causes of
+  cirrhosis is asserted but not detailed.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. The IIIa/IIIb distinction is
