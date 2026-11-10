@@ -281,3 +281,6 @@ recorded here.
   in the corpus
 - [GSD I](GSD-I) — the other locus in the proposed relationship above
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
+- [Elpeleg 1999](Elpeleg-1999-Molecular-Background-Glycogen-Metabolism-Review)
+  — a multi-disorder review citing this gene's tissue-specific
+  expression mechanism as a molecular genetics success story
