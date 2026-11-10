@@ -127,7 +127,7 @@ function by the same measures.
   [Lee, Mather, Owens, Leonard & Dicks-Mireaux 1994](Lee-1994-Hepatic-Ultrasound-Findings-GSD)
   — the same investigator's (Leonard) other corpus records.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: [Lee, Patel, Hindmarsh, Mowat & Leonard 1995](Lee-1995-Polycystic-Ovaries-Hepatic-GSD) (same year, overlapping investigators).
+- Later papers in this wiki: [Lee, Patel, Hindmarsh, Mowat & Leonard 1995](Lee-1995-Polycystic-Ovaries-Hepatic-GSD) (same year, overlapping investigators); [Lee, Burch & Leonard 1995](Lee-1995-Creatine-Kinase-Cardiomyopathy-Correspondence).
 
 ## Ontology terms
 
