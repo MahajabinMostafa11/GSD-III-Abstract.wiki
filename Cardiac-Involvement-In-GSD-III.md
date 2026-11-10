@@ -329,6 +329,15 @@ description beyond the structural LVH findings in C14-C21.
   field is corrupted with unrelated content; only title and MeSH are
   reliably usable).
 
+**C23.** An adult patient with type III has been reported with
+hypertrophic obstructive cardiomyopathy, a rare presentation whose
+correct diagnosis could only be made by endomyocardial biopsy.
+- Subtype scope: unspecified
+- Supported by: [Cuspidi, Sampieri, Pelizzoli, Pontiggia, Zanchetti, Nappo, Caputo & Matturri 1997](Cuspidi-1997-Obstructive-Hypertrophic-Cardiomyopathy-Type-III)
+- Contradicted or complicated by: none ingested
+- Evidence: D — single case, with no detail on why non-invasive
+  methods were insufficient.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. None of the records above
