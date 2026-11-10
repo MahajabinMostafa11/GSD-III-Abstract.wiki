@@ -212,3 +212,102 @@ Chronological record of wiki activity.
   missing, 0 doubled — unchanged, since no records were ingested.
 - The `batch-1` tag was moved to this fixed state; the pre-fix state is
   preserved under the `batch-1-original` tag.
+
+## [2026-11-10] batch | Batch 2 (1985–1999)
+- by: MahajabinMostafa11 via claude-code
+- model: claude-sonnet-5
+- records ingested: 156; pages created: 156 source-summary pages (one
+  per corpus record, confirmed 1:1 by `check-batch-coverage.py`); pages
+  updated: 46 pre-existing pages (`index_GSD-III-Abstract.md` counted
+  separately below) — 15 concept/treatment/entity/hub pages gained new
+  numbered claims, Variants-table rows, or substantive paragraphs
+  (`Abnormal-Glycogen-Structure-In-GSD-III`, `AGL-Gene`,
+  `Cardiac-Involvement-In-GSD-III`, `Cultured-Cell-Systems`,
+  `Dietary-Management`, `Glycogen-Debranching-Enzyme`,
+  `Glycogenosis-Classification`, `GSD-In-Israel-Cohort`,
+  `Hepatic-Involvement-In-GSD-III`, `Heterozygote-Detection-In-GSD-III`,
+  `Hyperlipidemia-In-Glycogenoses`, `Leukocyte-And-Blood-Cell-Enzyme-Assay`,
+  `Myopathy-In-GSD-III`, `Natural-History-And-Adult-Outcome`,
+  `Prenatal-And-Newborn-Diagnosis`); the remaining 31 modified files
+  were pre-existing pages (mostly batch-1 source-summary pages, plus a
+  handful of entity/theme pages such as `GSD-III`, `GSD-VI`,
+  `GSD-II-Pompe-Disease`) whose "Later papers in this wiki" or
+  Connections line gained a reciprocal back-link to a new batch-2 page
+- flags: `status/needs-review` 44, `status/needs-ontology` 0,
+  `status/truncated-abstract` 13, `status/metadata-only` 36,
+  `status/possible-duplicate` 5 (counted within this batch's 156 pages
+  only)
+- new claims: 105 numbered claims (`**C17.**`, `**C18.**`, ... continuing
+  each page's existing numbering) added across the 15 pages listed
+  above; claims extended: 0 in the sense of an existing claim's own
+  text being rewritten (confirmed by diff: zero `**Cn.**` lines were
+  deleted between the `batch-1` tag and this batch's completion — the
+  "claim IDs are never renumbered or reused" rule held throughout);
+  dozens of pre-existing claims instead gained a `Later papers in this
+  wiki` or `Contradicted or complicated by` cross-reference pointing to
+  a new claim, which is how this batch recorded claim relationships
+  without editing claim text in place
+- coverage: `check-batch-coverage.py` reports 156/156 with a page, 0
+  missing, 0 doubled. `check-page-structure.py` reports 0 failing
+  across all 325 source-summary pages. `wiki-reciprocity.py` reports 0
+  one-way links across 370 content pages — both checks were run and
+  brought back to 0/0 after every single record throughout the batch,
+  not only at the end.
+- `index_GSD-III-Abstract.md` rebuilt: all 156 new pages inserted into
+  their tagged theme section's Source-summaries subsection in
+  chronological order (263 total placements, since pages tagged with
+  more than one theme appear more than once, per the index's own
+  stated convention); the Flagged-pages section and the Counts section
+  were regenerated from current frontmatter across all 325
+  source-summary pages. `Home_GSD-III-Abstract.md`'s Categories section
+  was not changed, since no new concept/treatment/entity/hub page was
+  created during this batch (only claims were added to existing ones).
+- `/wiki-lint` run after completion: orphan-page scan found exactly one
+  orphan, `SCHEMA_GSD-III-Abstract_HISTORY` — a pre-existing changelog
+  page from before this batch, not a batch-2 artifact, left as-is;
+  dead-link scan of the rebuilt index found 0 broken links; naming
+  convention scan found 0 deviations across all 325 source-summary
+  pages; special-file integrity (Home, Home_GSD-III-Abstract, index,
+  log, SCHEMA, Edge-Types) confirmed present and well-formed.
+- notable cross-record findings surfaced during ingestion (not
+  resolved, recorded as open questions rather than silently
+  smoothed over):
+  - Two records share the exact title "A novel point mutation in an
+    acceptor splice site of intron 32 (IVS32 A-12-->G) but no exon 3
+    mutations in the glycogen debranching enzyme gene in a homozygous
+    patient with glycogen storage disease type IIIb" — the primary
+    report (Okubo et al. 1998) and a Comment/Letter by Chen, Y T
+    (1999), one of the two authors whose own 1996 paper's "exon 3
+    mutations specifically cause IIIb" hypothesis the 1998 record
+    contradicts. The comment's content is metadata-only (no abstract),
+    so whether Chen's reply accepted, qualified, or disputed the
+    contradiction is unknown and left unresolved on `AGL-Gene.md`.
+  - A second, separate priority tension: Shen, Bao & Chen 1997's
+    abstract states "this is the first identification of a disease
+    mutation in this gene", but the same corpus already holds an
+    earlier-published 1996 paper by two of the same three authors
+    reporting five other disease mutations in the same gene. Neither
+    record resolves the discrepancy; both are recorded as written,
+    with the tension noted on the 1997 page rather than silently
+    corrected.
+  - Several records' corpus "Diseases" field tags type III while the
+    record's own title and content are about a different disease
+    entirely: phosphorylase-b-kinase deficiency (Sahin et al. 1998,
+    Spriggs et al. 1999 — the second case of this exact mismatch
+    pattern in two batches), nemaline myopathy (Mori et al. 1996), and
+    (ambiguously, MeSH names type II while the title and corpus
+    Diseases field say type III) a 1998 cornstarch-pregnancy case
+    report. Each was tagged `status/needs-review` and given an honest
+    page stating the mismatch, per the project's established
+    off-topic-record convention; no change was made to the underlying
+    corpus or its indexing pipeline.
+  - Several records' Abstract column field contained scraped,
+    unrelated content rather than the paper's own text (an
+    LDL-apheresis reference list on Akazawa et al. 1997's record; an
+    author/affiliation header on Artan et al. 1998's record) — both
+    were still usable via a surviving title fragment or a separate
+    Google Scholar field, and are tagged `status/truncated-abstract`.
+- questions for the user: none requiring a decision — the open items
+  above are recorded as unresolved scientific/data-quality questions
+  on the relevant pages, not as choices the batch process itself
+  needed to make.
