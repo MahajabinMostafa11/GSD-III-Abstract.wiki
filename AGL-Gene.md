@@ -115,6 +115,21 @@ genetic claim about this gene, not because it is established:
   family co-occurrence, hedged in the source, with no mapping data; graded D
   on [Glycogenosis classification](Glycogenosis-Classification) (C7).
 
+**The molecular locus, settled.** [Yang-Feng, Zheng, Yu, Yang, Chen & Kao 1992](YangFeng-1992-Assignment-Human-Glycogen-Debrancher-Gene-Chromosome)
+used the newly cloned full-length human muscle debrancher cDNA
+([Yang, Ding, Enghild, Bao & Chen 1992](Yang-1992-Molecular-Cloning-Human-Muscle-Debrancher-cDNA))
+to localize the debrancher gene to **chromosome 1**, by somatic cell
+hybrid analysis, and regionally to **band 1p21**, by in situ
+hybridization — a single chromosomal site, consistent with the
+authors' hypothesis that **one gene** encodes **both** the liver and
+muscle debrancher protein (the enzyme is a monomer, identical across
+tissues). The same record states the majority of type III patients
+lack activity in both liver and muscle (type IIIa), while
+**approximately 15%** lack activity only in liver (type IIIb) —
+broadly consistent with, though from a different cohort than,
+[Ding et al. 1990](Ding-1990-Immunoblot-Subtypes-GSD-III)'s 31
+IIIA/4 IIIB of 41 patients (≈10%).
+
 ## See also
 
 - [GSD III](GSD-III) — the disease
