@@ -1,6 +1,6 @@
 ---
 type: source-summary
-title: "Kyle & Shampo 2000 — Gerty Cori--Nobel laureate in medicine or physiology"
+title: "Shampo & Kyle 2000 — Gerty Cori--Nobel laureate in medicine or physiology"
 description: "Metadata-only one-page historical article in Mayo Clinic Proceedings on Gerty Cori, the Nobel laureate for whom Cori's disease (type III) is named; indexed under philately; no abstract exists in any field."
 up: "[[GSD-III]]"
 tags: [theme/genetics, theme/epidemiology, evidence/review, subtype/unspecified, status/metadata-only]
@@ -19,7 +19,7 @@ doi: "10.4065/75.8.820"
 related: "[[Oehme-1991-Gerty-Theresa-Cori-Biography]]"
 ---
 
-# Kyle & Shampo 2000 — Gerty Cori, Nobel laureate
+# Shampo & Kyle 2000 — Gerty Cori, Nobel laureate
 
 **Only bibliographic information was available for this record.** No
 abstract exists in any field. By its title, publication types and MeSH
@@ -32,9 +32,10 @@ and "Philately".
 
 - **Authors:** Kyle, R A; Shampo, M A (order as given in the record's
   Authors field). The PubMed raw entry lists the full author names in the
-  reverse order, "Shampo, M A; Kyle, R A". The page is named for Kyle,
-  the first author in the Authors field; the discrepancy is recorded
-  here and not resolved.
+  reverse order, "Shampo, M A; Kyle, R A". The page is named for Shampo,
+  the first author in the PubMed entry (renamed from Kyle-2000 at the
+  user's direction on 2026-11-11); the Authors-field order is recorded
+  here as given.
 - **Title:** Gerty Cori--Nobel laureate in medicine or physiology.
 - **Journal:** Mayo Clinic Proceedings, 2000 Aug; 75(8): 820.
 - **DOI:** 10.4065/75.8.820 · **PubMed ID:** 10943236
