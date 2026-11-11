@@ -180,6 +180,15 @@ Rules:
 - A claim's grade reflects all its listed evidence together, not the strongest single paper.
 - When a new paper repeats an existing claim, add it to that claim's list instead of writing a new claim.
 
+## Page splitting
+
+A concept or treatment page that has more than 25 claims at the end of a batch is split, so that no page grows past what can be read cheaply. `scripts/claim-counts.py` lists the pages over the limit.
+
+1. Group the page's claims into 2–4 coherent sub-topics (for hepatic involvement, for example: hypoglycemia and ketosis; hepatomegaly and liver glycogen; fibrosis, cirrhosis and tumors).
+2. Create one page per sub-topic, same `type`, `up:` the original page, with the usual sections (Overview, Claims, Evidence by subtype, Open questions and disputes, Related). Move each claim there with its text, supporting and contradicting papers and grade unchanged, and keep its original ID. Sub-pages therefore have non-consecutive IDs; a new claim on a sub-page takes the next number after the highest ID on that sub-page.
+3. The original page keeps its name, becomes the overview and gets `hub: true`: its Overview, a `## Sub-topics` list linking each sub-page with one line, short summaries of Evidence by subtype and Open questions with links, and a `## Claims` section listing each moved claim as `C9 → [Sub-page](Sub-page)`.
+4. Do not edit the papers' pages: `scripts/update-backlinks.py` adds the sub-pages to their "Also cited on" lines. Rebuild the index, run the structure and reciprocity checks, and log the split.
+
 ## Evidence grading
 
 Required on claim-bearing pages and on each claim.
@@ -261,8 +270,8 @@ GitHub wiki redirect only — do not edit. The real home page is `Home_GSD-III-A
 - Every claim links to its source-summary page; every source-summary page links to the claims and pages it informs.
 - Bidirectional, checked by `scripts/wiki-reciprocity.py` (0 one-way links required at the end of each batch):
   - **Hub pages are exempt.** Theme hubs, disease entity pages (entity pages with a MONDO `ontology_id`), and the disease's own gene and enzyme pages carry `hub: true`. They do not list every page that links to them; the index, the theme hubs and the knowledge graph's materialized inverses cover those back-references.
-  - **Paper → concept or treatment.** The target lists the paper: in a claim it informs, or, for a passing mention, on a "Further papers" line in its Related section.
-  - **Later paper → earlier paper.** The earlier paper lists it on the "Later papers in this wiki" line of its Connections section.
+  - **Paper → concept or treatment.** The target lists the paper: in a claim it informs, or, for a passing mention, on a "Further papers" line in its Related section. That line is written by `scripts/update-backlinks.py`.
+  - **Later paper → earlier paper.** The earlier paper lists it on the "Later papers in this wiki" line of its Connections section. Both that line and the paper's "Also cited on" line (topic pages citing the paper that it does not already link to) are written by `scripts/update-backlinks.py`; agents never edit these lines.
   - **Any other pair.** The target links back in its Related or See also section.
 - Every content page has at least 2 inbound and 2 outbound links, including its theme hub.
 - Link concepts on first mention within a page.
@@ -297,7 +306,7 @@ The first bullet of every log entry is `- by: <human> via <agent>`, where `<huma
 ## Operations
 
 ### Ingest (batches)
-Run `/wiki-batch` (`.claude/skills/wiki-batch/SKILL.md`), following `CLAUDE.md`, "Batch ingestion". Coverage is checked with `scripts/check-batch-coverage.py`. Each record is ingested by the `wiki-paper` agent in a fresh context, one at a time: it writes the source-summary page and updates or creates the concept, treatment and entity pages it informs, adding the paper to existing claims or creating new claims. At the end of the batch: rebuild the index and hub page lists (`scripts/build-index.py`), lint, update the log, commit, tag `batch-N`.
+Run `/wiki-batch` (`.claude/skills/wiki-batch/SKILL.md`), following `CLAUDE.md`, "Batch ingestion". Coverage is checked with `scripts/check-batch-coverage.py`. Records are ingested by the `wiki-paper` agent in runs of 5 consecutive records, each run in a fresh context, one record after another: for each it writes the source-summary page and updates or creates the concept, treatment and entity pages it informs, adding the paper to existing claims or creating new claims. At the end of the batch: rebuild the index and hub page lists (`scripts/build-index.py`), lint, update the log, commit, tag `batch-N`.
 
 ### Ingest (single source)
 `/wiki-source`. In an interactive session, discuss key takeaways with the user first; the page still follows the source-summary structure above.
