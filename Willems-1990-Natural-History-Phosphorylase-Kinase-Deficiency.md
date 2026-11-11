@@ -7,7 +7,7 @@ tags: [theme/hepatic, subtype/other-disease, status/truncated-abstract, status/n
 evidence: D
 lifecycle: active
 sources: ["title:c6da3e10dc29"]
-updated: 2026-11-09
+updated: 2026-11-11
 record_key: "title:c6da3e10dc29"
 source: "The natural history of liver glycogenosis due to phosphorylase kinase deficiency: a longitudinal study of 41 patients (European Journal of Pediatrics 149(4):268-271, 1990)"
 ingestion_depth: abstract
@@ -113,8 +113,12 @@ conclusion is stated.
   exempt from requiring a back-link).
 - [GSD III](GSD-III) — named only as an unelaborated comparator for
   catch-up growth, in a sentence cut off before its content.
+- [Liver phosphorylase kinase deficiency](Liver-Phosphorylase-Kinase-Deficiency)
+  — the disease this cohort describes, under its own MONDO-bound page.
 - [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Burwinkel, Tanner & Kilimann 2000](Burwinkel-2000-PHKG2-Liver-Phosphorylase-Kinase-Cirrhosis)
+  — a letter on PHKG2-associated phosphorylase kinase deficiency with
+  cirrhosis in infancy.
 
 ## Ontology terms
 

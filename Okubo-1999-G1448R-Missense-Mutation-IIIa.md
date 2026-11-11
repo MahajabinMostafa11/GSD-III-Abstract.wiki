@@ -136,7 +136,8 @@ a novel sequence variant.
   [Hashimoto, Watanabe, Yokoyama, Tsutsumi, Dohi, Matsuda, Okubo, Nakamura & Tsurumaru 1998](Hashimoto-1998-Gastric-Varix-Rupture-Liver-Cirrhosis-Type-III)
   — the same Toranomon Hospital group's other corpus records.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — informs claim **C14** (carboxy-terminal glycogen-binding region and type IIIa).
+- Later papers in this wiki: [Okubo, Horinishi, Takeuchi, Suzuki, Sakura, Hasegawa, Igarashi, Goto, Tahara, Uchimoto, Omichi, Kanno, Hayasaka & Murase 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) (same group; a Japanese IIIa series that also lists G1115R as a polymorphism); [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) (Japanese IIIa mutations from a different group; its review places IIIa mutations in the C-terminal glycogen-binding region).
 
 ## Ontology terms
 

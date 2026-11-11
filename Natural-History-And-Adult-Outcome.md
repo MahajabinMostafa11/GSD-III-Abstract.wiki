@@ -6,8 +6,8 @@ up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/hepatic, population/adult, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811", "10.1002/ana.410050504", "PMID:288318", "10.1111/j.1651-2227.1979.tb18448.x", "PMID:294125", "10.1007/BF00441207", "PMID:6749505", "PMID:6300490", "10.1136/jcp.36.4.431", "PMID:6572629", "10.1136/adc.59.7.657", "PMID:6589977", "10.1111/j.1471-0528.1984.tb04790.x", "PMID:6372854"]
-updated: 2026-11-09
+sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811", "10.1002/ana.410050504", "PMID:288318", "10.1111/j.1651-2227.1979.tb18448.x", "PMID:294125", "10.1007/BF00441207", "PMID:6749505", "PMID:6300490", "10.1136/jcp.36.4.431", "PMID:6572629", "10.1136/adc.59.7.657", "PMID:6589977", "10.1111/j.1471-0528.1984.tb04790.x", "PMID:6372854", "10.1097/00004836-200007000-00020"]
+updated: 2026-11-11
 ---
 
 # Natural history and adult outcome
@@ -167,7 +167,9 @@ glucose homeostasis rather than an independent growth-hormone defect.
 **C12.** An adult type III patient has been reported with hepatocellular
 carcinoma and liver cirrhosis.
 - Subtype scope: unspecified
-- Supported by: [Shimizu 1982](Shimizu-1982-Adult-Type-III-Liver-Cancer-Cirrhosis)
+- Supported by: [Shimizu 1982](Shimizu-1982-Adult-Type-III-Liver-Cancer-Cirrhosis), [Siciliano, De Candia, Ballarin, Vecchio, Servidei, Annese, Landolfi & Rossi 2000](Siciliano-2000-HCC-Cirrhosis-Type-IIIa)
+  (a IIIa woman progressing fibrosis to cirrhosis to HCC in adult life,
+  with an abstract)
 - Contradicted or complicated by: none ingested
 - Evidence: D — metadata-only, one patient; whether this reflects a
   genuine type III complication or coincidence cannot be determined

@@ -138,7 +138,8 @@ method.
   — the same investigators' (Parvari, Shen, Chen) other corpus
   records.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) — informs claim **C14** (carboxy-terminal glycogen-binding region and type IIIa).
+- Later papers in this wiki: [Okubo, Horinishi, Takeuchi, Suzuki, Sakura, Hasegawa, Igarashi, Goto, Tahara, Uchimoto, Omichi, Kanno, Hayasaka & Murase 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) (Japanese IIIa series; also argues for the carboxy-terminal glycogen-binding domain); [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) (its review notes several IIIa mutations in the C-terminal region).
 
 ## Ontology terms
 

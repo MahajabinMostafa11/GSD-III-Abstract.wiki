@@ -7,7 +7,7 @@ tags: [theme/hepatic, evidence/case-report, population/adult, subtype/iiia]
 evidence: D
 lifecycle: active
 sources: ["10.2169/internalmedicine.37.1055", "PMID:9932641", "WOS:000078209000017"]
-updated: 2026-11-10
+updated: 2026-11-11
 record_key: pmid:9932641
 source: "https://doi.org/10.2169/internalmedicine.37.1055"
 ingestion_depth: abstract
@@ -110,7 +110,7 @@ considered stable.
   rather than a primarily genetic/pediatric cause
   ([*related*](Edge-Types#related)).
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Siciliano, De Candia, Ballarin, Vecchio, Servidei, Annese, Landolfi & Rossi 2000](Siciliano-2000-HCC-Cirrhosis-Type-IIIa) (another adult IIIa woman, cirrhosis progressing to HCC).
 
 ## Ontology terms
 

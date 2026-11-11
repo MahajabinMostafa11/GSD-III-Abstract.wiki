@@ -85,7 +85,7 @@ exists.
   records several records' use of "Cori's disease" / "Cori's type 3"
   for type III ([*related*](Edge-Types#related); this is a `hub: true`
   page, exempt from requiring a back-link).
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Kyle & Shampo 2000](Kyle-2000-Gerty-Cori-Nobel-Laureate).
 
 ## Ontology terms
 

@@ -7,7 +7,7 @@ tags: [theme/diagnosis, theme/muscle, evidence/review, subtype/unspecified]
 evidence: D
 lifecycle: active
 sources: ["PMID:6817693"]
-updated: 2026-11-09
+updated: 2026-11-11
 record_key: pmid:6817693
 source: "https://www.annclinlabsci.org/content/12/6/431.short"
 ingestion_depth: abstract
@@ -118,6 +118,8 @@ distinct from the other three neuromuscular glycogenoses.
   — the other neuromuscular glycogenoses this review surveys.
 - [Myopathy in GSD III](Myopathy-In-GSD-III)
 - [GSD III](GSD-III) · [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
+- Later papers in this wiki: [Amato 2000](Amato-2000-Acid-Maltase-Deficiency-Related-Myopathies) (also groups Forbes-Cori with
+  Andersen's disease, as static, fixed-weakness myopathies).
 
 ## Ontology terms
 

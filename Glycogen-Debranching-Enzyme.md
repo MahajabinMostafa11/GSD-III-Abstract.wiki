@@ -7,8 +7,8 @@ up: "[[Theme-Enzyme-And-Mechanisms]]"
 tags: [theme/mechanisms, theme/diagnosis]
 lifecycle: active
 evidence: C
-sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Degradation of glycogen in tissues from generalized glycogen storage disease", "PMID:14485050", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "10.1172/JCI104561", "PMID:5317552", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(67)80077-5", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/0006-291x(70)90576-0", "PMID:5270292"]
-updated: 2026-11-09
+sources: ["GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "Degradation of glycogen in tissues from generalized glycogen storage disease", "PMID:14485050", "Heterogeneous glycogen storage disease in siblings and favorable response to synthetic androgen administration (The American Journal of Medicine 33(1):20-26, 1962)", "Glycogen storage disease of the muscles: Report of a case with unusual features (Journal of Pediatrics 61(3):438-442, 1962)", "Action of amylo-1, 6-glucosidase on low molecular weight substrates and the assay of this enzyme in glycogen storage disease (PNAS 48(9):1619-1623, 1962)", "10.1172/JCI104561", "PMID:5317552", "10.1016/0003-9861(66)90221-9", "PMID:5221002", "10.1016/s0022-3476(67)80077-5", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1016/0006-291x(70)90576-0", "PMID:5270292", "PMID:10982190"]
+updated: 2026-11-11
 ---
 
 # Glycogen debranching enzyme
@@ -236,6 +236,49 @@ mammalian cells.
 - Evidence: B — a clear in vitro expression and uptake study, though
   no GDE-specific uptake experiment or quantitative activity values
   are given.
+
+**C14.** Mutations that truncate or alter the enzyme's carboxy-terminal
+region, where a putative glycogen-binding site lies, are found in GSD IIIa
+patients, and the authors infer that this domain's integrity is needed for
+enzyme function; the inference rests on mutation position, not on a
+functional assay.
+- Subtype scope: IIIa (all three records study IIIa patients only)
+- Supported by: [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi)
+  — two frameshifts (3904insA, 4214insA) in one Ashkenazi Jewish IIIa
+  patient, argued to show the importance of the carboxy-terminal 125 amino
+  acids; [Okubo, Kanda, Horinishi, Takahashi, Okuda, Chihara & Murase 1999](Okubo-1999-G1448R-Missense-Mutation-IIIa)
+  — homozygous missense G1448R at a putative glycogen-binding site in one
+  Japanese IIIa patient; [Okubo, Horinishi, Takeuchi, Suzuki, Sakura, Hasegawa, Igarashi, Goto, Tahara, Uchimoto, Omichi, Kanno, Hayasaka & Murase 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan)
+  — seven mutations in eight Japanese IIIa patients (seven families): one
+  (4735-4736insTAT) inserts a tyrosine at a putative glycogen-binding site,
+  and the rest are predicted to yield truncated proteins lacking the
+  carboxy-terminal glycogen-binding site; [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review)
+  — homozygous 4234delA (frameshift, stop at codon 1276) in one Japanese
+  IIIa patient, which the authors' literature review places among several
+  IIIa mutations in the C-terminal region containing putative glycogen
+  binding domains
+- Contradicted or complicated by: none ingested; note that most of the
+  mutations behind this claim are truncating, so they would remove much
+  more than the carboxy-terminal domain, and none of the three records
+  reports a functional test of the domain itself
+- Evidence: C — four small, mutation-position studies (eleven patients
+  in total, two populations), consistent with one another but without
+  direct functional evidence.
+
+**C15.** Skipping of exon 6, which encodes one of the enzyme's putative
+active sites, is reported to have a profoundly deleterious effect on
+debrancher activity.
+- Subtype scope: IIIa (one Japanese patient)
+- Supported by: [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review)
+  — a homozygous intron 5 acceptor-site A-to-C mutation (IVS5{4}-2A > C /
+  IVS54-2A > C, as written) caused exon 6 skipping, with a predicted
+  protein 68 amino acids shorter than normal; the authors call it the
+  first report of exon 6 skipping
+- Contradicted or complicated by: none ingested; the abstract does not say
+  whether the effect on activity was measured or inferred from the exon's
+  predicted role, and the active-site assignment is "putative"
+- Evidence: D — a single patient, an association between genotype and
+  deficiency, with no functional assay described in the abstract.
 
 ## Evidence by subtype
 

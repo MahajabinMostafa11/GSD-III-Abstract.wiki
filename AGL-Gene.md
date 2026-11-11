@@ -6,8 +6,8 @@ description: "The gene encoding the glycogen debranching enzyme; biallelic loss-
 up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, status/needs-ontology]
 lifecycle: seed
-sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1159/000152128", "PMID:5243393", "10.3109/00365517109080218", "PMID:5281102", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "10.1159/000152716", "PMID:1056894"]
-updated: 2026-11-09
+sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1159/000152128", "PMID:5243393", "10.3109/00365517109080218", "PMID:5281102", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "10.1159/000152716", "PMID:1056894", "PMID:10982190", "PMID:10947213"]
+updated: 2026-11-11
 ---
 
 # AGL gene
@@ -49,6 +49,17 @@ molecularly. The first molecular variants were ingested from 1996 records:
 | Novel donor splice site mutations (specific position/notation not recoverable; title-only record) | IIIa | count not given | [Hadjigeorgiou, Comi, Bordoni, Shen, Chen, Salani, Toscano, Fortunato, Lucchiari, Bresolin, Rodolico, Piscaglia, Franceschina, Papadimitriou & Scarlato 1999](Hadjigeorgiou-1999-Novel-Donor-Splice-Site-Mutations-IIIa) |
 | G1448R (4742G>C, exon 33; first missense mutation reported for type III; at a putative glycogen-binding site) | IIIa (consanguineous Japanese family) | homozygous in 1 patient; absent from normal controls | [Okubo, Kanda, Horinishi, Takahashi, Okuda, Chihara & Murase 1999](Okubo-1999-G1448R-Missense-Mutation-IIIa) |
 | G1115R (3737G>A, exon 26; benign polymorphism, not disease-causing) | not disease-causing | homozygous in the same patient above and in healthy controls | [Okubo, Kanda, Horinishi, Takahashi, Okuda, Chihara & Murase 1999](Okubo-1999-G1448R-Missense-Mutation-IIIa) |
+| IVS 14+1G-->T (splicing; "previously reported by us") | IIIa (Japanese) | among 8 patients / 7 families; per-patient genotype not given; on a different haplotype from L124X and 4216-4217delAG | [Okubo, Horinishi, Takeuchi et al. 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) |
+| L124X (nonsense; predicted truncation before the C-terminal glycogen-binding site) | IIIa (Japanese) | among 8 patients / 7 families; novel | [Okubo, Horinishi, Takeuchi et al. 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) |
+| IVS29-1G-->C (splice site; predicted truncation) | IIIa (Japanese) | among 8 patients / 7 families; novel | [Okubo, Horinishi, Takeuchi et al. 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) |
+| 587delC (1-bp deletion; predicted truncation) | IIIa (Japanese) | among 8 patients / 7 families; novel | [Okubo, Horinishi, Takeuchi et al. 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) |
+| 4216-4217delAG (2-bp deletion; predicted truncation) | IIIa (Japanese) | among 8 patients / 7 families; novel | [Okubo, Horinishi, Takeuchi et al. 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) |
+| 2072-2073insA (1-bp insertion; predicted truncation) | IIIa (Japanese) | among 8 patients / 7 families; novel | [Okubo, Horinishi, Takeuchi et al. 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) |
+| 4735-4736insTAT (3-bp insertion; inserts a tyrosine at a putative glycogen-binding site) | IIIa (Japanese) | among 8 patients / 7 families; novel | [Okubo, Horinishi, Takeuchi et al. 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) |
+| R387Q, G1115R, E1343 K (amino acid substitutions), L298L (silent), one 5'-noncoding change, eight intronic changes: 13 polymorphisms | not disease-causing (reported as novel polymorphisms) | used as haplotype markers; G1115R also judged a polymorphism by Okubo 1999 | [Okubo, Horinishi, Takeuchi et al. 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) |
+| IVS5{4}-2A > C (WoS abstract) / IVS54-2A > C (Abstract column); A-to-C at the intron 5 acceptor site; exon 6 skipping, predicted protein 68 aa shorter; exon 6 encodes a putative active site | IIIa (Japanese) | homozygous in 1 patient; novel | [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) |
+| 4234delA (frameshift; stop codon at amino acid 1276, 1276X; C-terminal region) | IIIa (Japanese) | homozygous in 1 patient; novel | [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) |
+| 5' splice junction mutation (position and notation not recoverable; title only, abstract truncated) | IIIa (Japanese; 38-year-old woman, muscle enzyme 1.3% of normal) | 1 patient; zygosity not given | [Uotani, Yamasaki, Takino, Kawasaki, Matsuo, Yamasaki, Jinno, Niikawa, Ito, Sugie, Yamaguchi & Eguchi 2000](Uotani-2000-5-Splice-Junction-Mutation-IIIa-Japanese) |
 
 ## Inheritance and locus
 
@@ -257,6 +268,18 @@ the 1996 exon-3/IIIb paper) published reply to that finding. No
 abstract survives, so whether it defends, qualifies, or accepts the
 "IIIb without exon 3" result is not known; its existence alone is
 recorded here.
+
+**Japan: many mutations, no single prevalent one.**
+[Okubo, Horinishi, Takeuchi, Suzuki, Sakura, Hasegawa, Igarashi, Goto, Tahara, Uchimoto, Omichi, Kanno, Hayasaka & Murase 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan)
+found **seven different mutations** in **eight Japanese IIIa patients
+from seven families**, six of them novel, and placed three (L124X,
+IVS14+1G-->T, 4216-4217delAG) on different haplotypes. The authors read
+this as molecular heterogeneity of GSD IIIa in Japan, in contrast to the
+prevalent mutations reported in North African Jewish and Caucasian
+patients, and as evidence for the importance of the carboxy-terminal
+domain (see [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme),
+C14). The series is small and the protein effects are predicted, not
+measured.
 
 ## See also
 

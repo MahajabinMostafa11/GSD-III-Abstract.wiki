@@ -139,7 +139,7 @@ defined patient population.
   investigator (Moses) and overlapping co-authors (Parvari,
   Hershkovitz, Chen) ([*related*](Edge-Types#related)).
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) (same investigators, in an Ashkenazi rather than North African Jewish patient).
+- Later papers in this wiki: [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) (same investigators, in an Ashkenazi rather than North African Jewish patient); [Okubo, Horinishi, Takeuchi, Suzuki, Sakura, Hasegawa, Igarashi, Goto, Tahara, Uchimoto, Omichi, Kanno, Hayasaka & Murase 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) (asks whether prevalent mutations such as this one occur in other ethnic groups; finds heterogeneous mutations in Japan).
 
 ## Ontology terms
 

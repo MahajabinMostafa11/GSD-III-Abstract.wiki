@@ -7,7 +7,7 @@ tags: [theme/muscle, evidence/review, system/muscle, subtype/unspecified, status
 evidence: D
 lifecycle: active
 sources: ["10.1007/BF00313831", "PMID:2934518"]
-updated: 2026-11-09
+updated: 2026-11-11
 record_key: pmid:2934518
 source: "https://doi.org/10.1007/BF00313831"
 ingestion_depth: abstract
@@ -111,7 +111,7 @@ conclusion, not a type-III-specific one.
   this review's exercise-intolerance category.
 - [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme) · [GSD III](GSD-III)
   · [Theme — Muscle and Neuromuscular](Theme-Muscle-And-Neuromuscular)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Amato 2000](Amato-2000-Acid-Maltase-Deficiency-Related-Myopathies).
 
 ## Ontology terms
 

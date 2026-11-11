@@ -7,7 +7,7 @@ tags: [theme/hepatic, evidence/case-report, population/adult, subtype/unspecifie
 evidence: D
 lifecycle: active
 sources: ["PMID:6300490"]
-updated: 2026-11-09
+updated: 2026-11-11
 record_key: pmid:6300490
 source: "https://pubmed.ncbi.nlm.nih.gov/6300490/"
 ingestion_depth: metadata-only
@@ -103,7 +103,7 @@ confirmation implied by the title and MeSH.
   without resolving, whether a similar risk exists in type III.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
 
-- Later papers in this wiki: [Fellows, Lowe, Ogilvie, Stevens, Toghill & Atkinson 1983](Fellows-1983-Type-III-Liver-Disease-Adults-Atypical-Histology).
+- Later papers in this wiki: [Fellows, Lowe, Ogilvie, Stevens, Toghill & Atkinson 1983](Fellows-1983-Type-III-Liver-Disease-Adults-Atypical-Histology), [Siciliano, De Candia, Ballarin, Vecchio, Servidei, Annese, Landolfi & Rossi 2000](Siciliano-2000-HCC-Cirrhosis-Type-IIIa).
 
 ## Ontology terms
 

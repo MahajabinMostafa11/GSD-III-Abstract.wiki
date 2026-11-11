@@ -90,7 +90,7 @@ RNA splicing assessment are the indexed methods.
   the mutational mechanisms producing type III
   ([*extends*](Edge-Types#extends)).
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Uotani, Yamasaki, Takino, Kawasaki, Matsuo, Yamasaki, Jinno, Niikawa, Ito, Sugie, Yamaguchi & Eguchi 2000](Uotani-2000-5-Splice-Junction-Mutation-IIIa-Japanese) (a further 5' (donor) splice junction mutation in a Japanese IIIa patient).
 
 ## Ontology terms
 

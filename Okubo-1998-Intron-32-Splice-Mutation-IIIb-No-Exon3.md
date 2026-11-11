@@ -143,7 +143,7 @@ a single exon.
   — the same investigators' (Okubo, Aoyama, Murase) earlier splice-
   site mutation study, in an unsubtyped patient.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Hashimoto, Watanabe, Yokoyama, Tsutsumi, Dohi, Matsuda, Okubo, Nakamura & Tsurumaru 1998](Hashimoto-1998-Gastric-Varix-Rupture-Liver-Cirrhosis-Type-III) (same investigators, Okubo, Hashimoto, and Nakamura; same Toranomon Hospital group); [Chen 1999](Chen-1999-Comment-Intron-32-Splice-Mutation-IIIb) (a Comment/Letter sharing this record's exact title, almost certainly Chen's published reply); [Okubo, Kanda, Horinishi, Takahashi, Okuda, Chihara & Murase 1999](Okubo-1999-G1448R-Missense-Mutation-IIIa) (same investigator, Okubo).
+- Later papers in this wiki: [Hashimoto, Watanabe, Yokoyama, Tsutsumi, Dohi, Matsuda, Okubo, Nakamura & Tsurumaru 1998](Hashimoto-1998-Gastric-Varix-Rupture-Liver-Cirrhosis-Type-III) (same investigators, Okubo, Hashimoto, and Nakamura; same Toranomon Hospital group); [Chen 1999](Chen-1999-Comment-Intron-32-Splice-Mutation-IIIb) (a Comment/Letter sharing this record's exact title, almost certainly Chen's published reply); [Okubo, Kanda, Horinishi, Takahashi, Okuda, Chihara & Murase 1999](Okubo-1999-G1448R-Missense-Mutation-IIIa) (same investigator, Okubo); [Okubo, Horinishi, Takeuchi, Suzuki, Sakura, Hasegawa, Igarashi, Goto, Tahara, Uchimoto, Omichi, Kanno, Hayasaka & Murase 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) (same group; Japanese IIIa mutation series); [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) (its review restates the exon 3/IIIb proposal without mentioning this record).
 
 ## Ontology terms
 

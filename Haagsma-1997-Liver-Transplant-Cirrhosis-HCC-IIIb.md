@@ -7,7 +7,7 @@ tags: [theme/hepatic, theme/treatment, evidence/case-report, population/adult, s
 evidence: D
 lifecycle: active
 sources: ["10.1002/hep.510250307", "PMID:9049194", "WOS:A1997WL83000007"]
-updated: 2026-11-10
+updated: 2026-11-11
 record_key: pmid:9049194
 source: "https://doi.org/10.1002/hep.510250307"
 ingestion_depth: abstract
@@ -122,7 +122,7 @@ into adulthood is warranted for all type III patients.
   are not confined to the muscle-involving subtypes
   ([*extends*](Edge-Types#extends)).
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: [Matern, Starzl, Arnaout, Barnard, Bynon, Dhawan, Emond, Haagsma, Hug, Lachaux, Smit & Chen 1999](Matern-1999-Liver-Transplantation-GSD-I-III-IV) (same investigator, Haagsma; a multicenter review extending this case to a 3-patient type III series).
+- Later papers in this wiki: [Matern, Starzl, Arnaout, Barnard, Bynon, Dhawan, Emond, Haagsma, Hug, Lachaux, Smit & Chen 1999](Matern-1999-Liver-Transplantation-GSD-I-III-IV) (same investigator, Haagsma; a multicenter review extending this case to a 3-patient type III series), [Siciliano, De Candia, Ballarin, Vecchio, Servidei, Annese, Landolfi & Rossi 2000](Siciliano-2000-HCC-Cirrhosis-Type-IIIa) (a IIIa cirrhosis-plus-HCC case).
 
 ## Ontology terms
 

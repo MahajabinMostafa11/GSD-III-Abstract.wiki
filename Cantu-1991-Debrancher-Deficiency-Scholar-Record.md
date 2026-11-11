@@ -1,6 +1,6 @@
 ---
 type: source-summary
-title: "[Garbled Google Scholar record, \"JM CANTU\"] — likely a duplicate scrape of Azael Meza, Ayub, Cantú & Flores 1991"
+title: "Garbled Google Scholar record (\"JM CANTU\"), likely a duplicate scrape of Azael Meza, Ayub, Cantú & Flores 1991"
 description: "A severely garbled Google Scholar record (title mis-scraped as an author's name, \"JM CANTU\"; authors field garbled) whose one-sentence abstract fragment, journal, volume, and page number closely match this corpus's Azael Meza et al. 1991 diet-therapy case report; treated as a likely duplicate scrape of the same article, not merged per this project's no-merge rule."
 up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, evidence/case-report, subtype/unspecified, status/metadata-only, status/truncated-abstract, status/possible-duplicate, status/needs-review]

@@ -54,6 +54,9 @@ biography of **Gerty Theresa Cori (1896–1957)**, the Nobel laureate
 biochemist for whom "Cori's disease" is named, is also in the corpus
 ([Oehme 1991](Oehme-1991-Gerty-Theresa-Cori-Biography)), though it carries
 no recoverable historical or scientific detail beyond its own existence.
+A 2000 metadata-only historical article on Gerty Cori as Nobel laureate
+([Kyle & Shampo 2000](Kyle-2000-Gerty-Cori-Nobel-Laureate)) is likewise in
+the corpus, with no recoverable content.
 | Type III glycogenosis | [Field 1963](Field-1963-Leukocyte-Debranching-Enzyme) | 1963 |
 | Glycogen Debranching Enzyme System (MEDLINE indexing) | [Pena 1961](Pena-1961-Limit-Dextrinosis-Functional-Enzymatic-Diagnosis) | 1961 |
 

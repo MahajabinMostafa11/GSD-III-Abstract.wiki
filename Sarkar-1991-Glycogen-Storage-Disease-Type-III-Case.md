@@ -7,7 +7,7 @@ tags: [theme/hepatic, evidence/case-report, population/pediatric, subtype/unspec
 evidence: D
 lifecycle: active
 sources: ["PMID:1802843"]
-updated: 2026-11-09
+updated: 2026-11-11
 record_key: pmid:1802843
 source: "https://www.cabidigitallibrary.org/doi/full/10.5555/19931464200"
 ingestion_depth: abstract
@@ -82,7 +82,7 @@ discussion or conclusion.
   consistent with hypoglycemia, alongside this page's existing
   presenting-feature material.
 - [GSD III](GSD-III) · [Theme — Hepatic Manifestations](Theme-Hepatic)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Amin, Kasturi, Kulkarni & Ajmera 2000](Amin-2000-Type-III-Predominant-Liver-Involvement-Case).
 
 ## Ontology terms
 
