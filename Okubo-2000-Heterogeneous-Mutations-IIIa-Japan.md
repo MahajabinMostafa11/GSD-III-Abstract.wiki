@@ -150,7 +150,7 @@ IIIa in Japan."
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL) ·
   [Theme — Enzyme and Mechanisms](Theme-Enzyme-And-Mechanisms) ·
   [Theme — Epidemiology and Natural History](Theme-Epidemiology-And-Natural-History)
-- Later papers in this wiki: [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) (different Japanese group; two further novel homozygous IIIa mutations, including the C-terminal 4234delA); [Uotani, Yamasaki, Takino, Kawasaki, Matsuo, Yamasaki, Jinno, Niikawa, Ito, Sugie, Yamaguchi & Eguchi 2000](Uotani-2000-5-Splice-Junction-Mutation-IIIa-Japanese) (another Japanese IIIa patient with a 5' splice junction mutation, notation not given in the truncated abstract).
+- Later papers in this wiki: [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) (different Japanese group; two further novel homozygous IIIa mutations, including the C-terminal 4234delA); [Uotani, Yamasaki, Takino, Kawasaki, Matsuo, Yamasaki, Jinno, Niikawa, Ito, Sugie, Yamaguchi & Eguchi 2000](Uotani-2000-5-Splice-Junction-Mutation-IIIa-Japanese) (another Japanese IIIa patient with a 5' splice junction mutation, notation not given in the truncated abstract); [Okubo, Horinishi, Suzuki, Murase & Hayasaka 2000](Okubo-2000-Compound-Heterozygote-Chinese-Japanese-Alleles) (same group; two further novel mutations in a Japanese-Chinese compound heterozygote).
 
 ## Ontology terms
 

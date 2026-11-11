@@ -7,7 +7,7 @@ tags: [theme/genetics, theme/diagnosis, population/pediatric, subtype/unspecifie
 evidence: C
 lifecycle: active
 sources: ["Generalized glycogenosis and associated endocardial fibroelastosis: Report of 3 cases with biochemical studies (The Journal of Pediatrics 67(5):728-740, 1965)", "10.1016/0006-291x(70)90576-0", "PMID:5270292", "10.1002/pd.1970030104", "PMID:6221240"]
-updated: 2026-11-09
+updated: 2026-11-11
 ---
 
 # Prenatal and newborn diagnosis
@@ -244,4 +244,5 @@ at all. See [Cultured cell systems](Cultured-Cell-Systems).
 - [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
 
 - [Glycogenosis classification](Glycogenosis-Classification)
-- Further papers (passing mentions, no distinct claim): [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Veath, Paa, O'Brien & Bernett 1975](Veath-1975-Lysosomal-Storage-Skin-Biopsy-Ultrastructure), [Nadjari et al. 1989](Nadjari-1989-Hepatomegaly-In-Utero-Type-III).
+- [Genotype-phenotype correlation in GSD III](Genotype-Phenotype-Correlation-In-GSD-III)
+- Further papers (passing mentions, no distinct claim): [Huijing 1970](Huijing-1970-Rapid-Enzymic-Glycogen-Estimation), [Veath, Paa, O'Brien & Bernett 1975](Veath-1975-Lysosomal-Storage-Skin-Biopsy-Ultrastructure), [Nadjari et al. 1989](Nadjari-1989-Hepatomegaly-In-Utero-Type-III), [Shaiu, Kishnani, Shen, Liu & Chen 2000](Shaiu-2000-Two-Frequent-Mutations-Genotype-Phenotype) (says its mutations, with earlier reports, give the tools for a DNA-based diagnostic test).

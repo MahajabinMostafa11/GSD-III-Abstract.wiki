@@ -7,7 +7,7 @@ tags: [theme/genetics, evidence/review, population/unspecified, subtype/iiib, st
 evidence: D
 lifecycle: active
 sources: ["10.1007/s004390050920", "PMID:10071203"]
-updated: 2026-11-10
+updated: 2026-11-11
 record_key: pmid:10071203
 source: "https://doi.org/10.1007/s004390050920"
 ingestion_depth: metadata-only
@@ -107,7 +107,7 @@ title and MeSH alone.
   — the same investigator's (Chen) earlier paper proposing the
   exon-3/IIIb association this comment likely addresses.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Shaiu, Kishnani, Shen, Liu & Chen 2000](Shaiu-2000-Two-Frequent-Mutations-Genotype-Phenotype) (same author, Chen; reports the IVS32-12A>G lesion in a confirmed IIIa patient).
 
 ## Ontology terms
 

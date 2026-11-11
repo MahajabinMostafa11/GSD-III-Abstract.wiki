@@ -26,6 +26,10 @@ Growth and endocrine changes; bone and dental findings; renal involvement; repro
 - [Hyperlipidemia in the glycogenoses](Hyperlipidemia-In-Glycogenoses) — Raised blood lipids reported in glycogen storage disease, and what the corpus does and does not establish about them in GSD III.
 - [Hyperuricemia and renal involvement](Hyperuricemia-And-Renal-Involvement) — Raised serum uric acid, uric acid calculi and other renal findings reported in the glycogenoses.
 
+### Treatments
+
+- [Alpha-glucosidase inhibitors](Alpha-Glucosidase-Inhibitors) — Alpha-glucosidase inhibitors (voglibose) used to treat diabetes mellitus arising in a patient with GSD III; one case report in the corpus.
+
 ### Source summaries
 
 - [Briggs & Haworth 1964 — Liver glycogen disease with hyperuricemia, renal calculi and no demonstrable enzyme defect](Briggs-1964-Liver-Glycogen-Disease-No-Enzyme-Defect) — A newborn girl with a severe hepatic glycogenosis clinically indistinguishable from type I, in whom liver biopsy showed no enzyme defect, and who later passed uric acid calculi.
@@ -51,6 +55,9 @@ Growth and endocrine changes; bone and dental findings; renal involvement; repro
 - [Dinari, Nitzan & Garty 1987 — Transient acute cortical blindness associated with hypoglycemia](Dinari-1987-Transient-Cortical-Blindness-Hypoglycemia) — A 7-year-old boy with type III glycogen storage disease had two episodes of transient cortical blindness during hypoglycemia, with transient high-voltage EEG slowing over both occipital areas; the second such case the authors' pediatric department had seen in five years.
 - [Kiyokawa, Yamada, Kono, Tarui et al. 1987 — Myogenic hyperuricemia: a common pathophysiologic feature of glycogenosis types III, V, and VII](Kiyokawa-1987-Myogenic-Hyperuricemia-Types-III-V-VII) — Exercise and bed-rest study of purine metabolism in 2 type III, 1 type V and 1 type VII patients: exertion caused marked rises in plasma ammonia, inosine and hypoxanthine (then urate, delayed) from accelerated muscle purine nucleotide degradation, reversed by bed rest; one of the two type III patients did not have hyperuricemia at all.
 - [Shimizu, Mineo, Tarui et al. 1987 — Myogenic hyperuricemia (Scholar record)](Shimizu-1987-Myogenic-Hyperuricemia-Scholar-Record) — The same 1987 NEJM paper as the Kiyokawa 1987 PubMed record, entered a second time from Google Scholar under a shorter title and different author order; this record's abstract carries the journal citation line the PubMed record lacks.
+- [Oki, Okubo, Tanaka, Nakanishi, Kobayashi & Murase 2000 — Diabetes mellitus secondary to glycogen storage disease type III](Oki-2000-Diabetes-Mellitus-Secondary-To-GSD-III) — Case report: a 47-year-old Japanese man with GSD III, normal glucose tolerance at diagnosis aged 18, developed diabetes mellitus at 45; the alpha-glucosidase inhibitor voglibose improved glycaemic control without adverse effects.
+- [Saraiva 2000 — Anticipation in progressive diaphyseal dysplasia](Saraiva-2000-Anticipation-Progressive-Diaphyseal-Dysplasia) — Not a GSD III record: a Journal of Medical Genetics 2000 letter on anticipation in progressive diaphyseal dysplasia. The abstract text attached to it in the corpus belongs to a different letter (liver phosphorylase kinase deficiency), so only bibliographic information about this paper is available.
+- [Walter 2000 — Inborn errors of metabolism and pregnancy](Walter-2000-Inborn-Errors-Metabolism-Pregnancy) — Narrative review of maternal and fetal risks of pregnancy in women with inborn errors of metabolism; GSD III appears only as an example, cardiomyopathy as a system already compromised by disease and stressed by pregnancy.
 
 ## See also
 

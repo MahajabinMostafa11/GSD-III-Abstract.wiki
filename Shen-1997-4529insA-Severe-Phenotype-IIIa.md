@@ -7,7 +7,7 @@ tags: [theme/genetics, theme/cardiac, theme/hepatic, evidence/case-report, popul
 evidence: C
 lifecycle: active
 sources: ["10.1002/(SICI)1098-1004(1997)9:1<37::AID-HUMU6>3.0.CO;2-M", "PMID:8990006", "WOS:A1997WA48900006"]
-updated: 2026-11-10
+updated: 2026-11-11
 record_key: pmid:8990006
 source: "https://doi.org/10.1002/(SICI)1098-1004(1997)9:1<37::AID-HUMU6>3.0.CO;2-M"
 ingestion_depth: abstract
@@ -153,8 +153,9 @@ the same authors).
   [Bao, Dawson & Chen 1996](Bao-1996-AGL-Gene-Structure-Promoters),
   [Wu, Van Hove, Huang & Chen 1996](Wu-1996-Recombinant-GDE-GAA-Insect-Cells)
   — the same investigator's (Chen) other corpus records.
+- [Genotype-phenotype correlation in GSD III](Genotype-Phenotype-Correlation-In-GSD-III) — supports C3 (3' frameshifts and severe phenotype).
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Shen, Liu, Bao & Chen 1997](Shen-1997-Polymorphic-Markers-Linkage-Analysis) (same two authors, Shen and Bao); [Bao, Yang, Dawson & Chen 1997](Bao-1997-Liver-AGL-cDNA-Tissue-Specific-Isoforms).
+- Later papers in this wiki: [Shen, Liu, Bao & Chen 1997](Shen-1997-Polymorphic-Markers-Linkage-Analysis) (same two authors, Shen and Bao); [Bao, Yang, Dawson & Chen 1997](Bao-1997-Liver-AGL-cDNA-Tissue-Specific-Isoforms); [Shaiu, Kishnani, Shen, Liu & Chen 2000](Shaiu-2000-Two-Frequent-Mutations-Genotype-Phenotype) (same group; a second 3' frameshift, 3964delT, with a severe, early-onset phenotype).
 
 ## Ontology terms
 

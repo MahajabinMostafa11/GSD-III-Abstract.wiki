@@ -7,7 +7,7 @@ tags: [theme/genetics, evidence/case-report, population/mixed, subtype/iiib]
 evidence: C
 lifecycle: active
 sources: ["10.1007/s004390050646", "PMID:9490286", "WOS:000071807300001"]
-updated: 2026-11-10
+updated: 2026-11-11
 record_key: pmid:9490286
 source: "https://doi.org/10.1007/s004390050646"
 ingestion_depth: abstract
@@ -142,8 +142,9 @@ a single exon.
 - [Okubo, Aoyama & Murase 1996](Okubo-1996-Donor-Splice-Site-Mutation-GDE)
   — the same investigators' (Okubo, Aoyama, Murase) earlier splice-
   site mutation study, in an unsubtyped patient.
+- [Genotype-phenotype correlation in GSD III](Genotype-Phenotype-Correlation-In-GSD-III) — this record is the IIIb side of C2 and the complication on C1.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Hashimoto, Watanabe, Yokoyama, Tsutsumi, Dohi, Matsuda, Okubo, Nakamura & Tsurumaru 1998](Hashimoto-1998-Gastric-Varix-Rupture-Liver-Cirrhosis-Type-III) (same investigators, Okubo, Hashimoto, and Nakamura; same Toranomon Hospital group); [Chen 1999](Chen-1999-Comment-Intron-32-Splice-Mutation-IIIb) (a Comment/Letter sharing this record's exact title, almost certainly Chen's published reply); [Okubo, Kanda, Horinishi, Takahashi, Okuda, Chihara & Murase 1999](Okubo-1999-G1448R-Missense-Mutation-IIIa) (same investigator, Okubo); [Okubo, Horinishi, Takeuchi, Suzuki, Sakura, Hasegawa, Igarashi, Goto, Tahara, Uchimoto, Omichi, Kanno, Hayasaka & Murase 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) (same group; Japanese IIIa mutation series); [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) (its review restates the exon 3/IIIb proposal without mentioning this record).
+- Later papers in this wiki: [Hashimoto, Watanabe, Yokoyama, Tsutsumi, Dohi, Matsuda, Okubo, Nakamura & Tsurumaru 1998](Hashimoto-1998-Gastric-Varix-Rupture-Liver-Cirrhosis-Type-III) (same investigators, Okubo, Hashimoto, and Nakamura; same Toranomon Hospital group); [Chen 1999](Chen-1999-Comment-Intron-32-Splice-Mutation-IIIb) (a Comment/Letter sharing this record's exact title, almost certainly Chen's published reply); [Okubo, Kanda, Horinishi, Takahashi, Okuda, Chihara & Murase 1999](Okubo-1999-G1448R-Missense-Mutation-IIIa) (same investigator, Okubo); [Okubo, Horinishi, Takeuchi, Suzuki, Sakura, Hasegawa, Igarashi, Goto, Tahara, Uchimoto, Omichi, Kanno, Hayasaka & Murase 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) (same group; Japanese IIIa mutation series); [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) (its review restates the exon 3/IIIb proposal without mentioning this record); [Shaiu, Kishnani, Shen, Liu & Chen 2000](Shaiu-2000-Two-Frequent-Mutations-Genotype-Phenotype) (finds this same IVS32-12A>G lesion in a confirmed IIIa Caucasian patient with mild symptoms); [Okubo, Horinishi, Suzuki, Murase & Hayasaka 2000](Okubo-2000-Compound-Heterozygote-Chinese-Japanese-Alleles) (same group; a splice mutation in the adjacent intron 33 donor site).
 
 ## Ontology terms
 

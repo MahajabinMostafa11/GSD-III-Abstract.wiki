@@ -113,7 +113,7 @@ morphologically and biochemically, by endomyocardial biopsy.
 - [GSD III](GSD-III) · [Theme — Cardiac Manifestations](Theme-Cardiac)
 
 - [Natural history and adult outcome](Natural-History-And-Adult-Outcome)
-- Later papers in this wiki: [Yedwab, Lidor, Confino, David & Pauzner 1984](Yedwab-1984-Pregnancy-Amylo-16-Glucosidase-Deficiency).
+- Later papers in this wiki: [Yedwab, Lidor, Confino, David & Pauzner 1984](Yedwab-1984-Pregnancy-Amylo-16-Glucosidase-Deficiency); [Walter 2000](Walter-2000-Inborn-Errors-Metabolism-Pregnancy) (a review naming cardiomyopathy in GSD III as a maternal pregnancy risk).
 
 ## Ontology terms
 

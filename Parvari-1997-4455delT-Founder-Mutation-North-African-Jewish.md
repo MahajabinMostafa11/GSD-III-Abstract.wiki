@@ -7,7 +7,7 @@ tags: [theme/genetics, theme/epidemiology, evidence/cohort, population/israel, s
 evidence: B
 lifecycle: active
 sources: ["PMID:9412782", "WOS:A1997YK43800002"]
-updated: 2026-11-10
+updated: 2026-11-11
 record_key: pmid:9412782
 source: "https://pubmed.ncbi.nlm.nih.gov/9412782/"
 ingestion_depth: abstract
@@ -138,8 +138,9 @@ defined patient population.
   RFLP linkage analysis was working toward, by the same senior
   investigator (Moses) and overlapping co-authors (Parvari,
   Hershkovitz, Chen) ([*related*](Edge-Types#related)).
+- [Genotype-phenotype correlation in GSD III](Genotype-Phenotype-Correlation-In-GSD-III) — complicates C3: a 3' truncation with muscle impairment varying from minimal to severe.
 - [GSD III](GSD-III) · [Theme — Genetics and AGL](Theme-Genetics-And-AGL)
-- Later papers in this wiki: [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) (same investigators, in an Ashkenazi rather than North African Jewish patient); [Okubo, Horinishi, Takeuchi, Suzuki, Sakura, Hasegawa, Igarashi, Goto, Tahara, Uchimoto, Omichi, Kanno, Hayasaka & Murase 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) (asks whether prevalent mutations such as this one occur in other ethnic groups; finds heterogeneous mutations in Japan).
+- Later papers in this wiki: [Parvari, Shen, Hershkovitz, Chen & Moses 1998](Parvari-1998-Two-New-Mutations-3-Coding-Region-Ashkenazi) (same investigators, in an Ashkenazi rather than North African Jewish patient); [Okubo, Horinishi, Takeuchi, Suzuki, Sakura, Hasegawa, Igarashi, Goto, Tahara, Uchimoto, Omichi, Kanno, Hayasaka & Murase 2000](Okubo-2000-Heterogeneous-Mutations-IIIa-Japan) (asks whether prevalent mutations such as this one occur in other ethnic groups; finds heterogeneous mutations in Japan); [Shaiu, Kishnani, Shen, Liu & Chen 2000](Shaiu-2000-Two-Frequent-Mutations-Genotype-Phenotype) (same investigators, Shen and Chen; cites this allele as background and reports two further recurring mutations).
 
 ## Ontology terms
 

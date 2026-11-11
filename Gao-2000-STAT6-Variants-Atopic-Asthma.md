@@ -98,7 +98,7 @@ Not stated in the abstract.
   misattached text.
 - [Theme — Genetics and AGL](Theme-Genetics-And-AGL) (filed here only as a
   genetic-variant paper; it bears on no AGL topic).
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Patuzzo, Trabetti, Malerba et al. 2000](Patuzzo-2000-IL4RA-Q576R-Atopic-Asthma-Italian-Families), [Saraiva 2000](Saraiva-2000-Anticipation-Progressive-Diaphyseal-Dysplasia), [Bessant, Payne, Snow et al. 2000](Bessant-2000-RP12-Locus-RGS16-Mutation-Analysis)
 
 ## Ontology terms
 

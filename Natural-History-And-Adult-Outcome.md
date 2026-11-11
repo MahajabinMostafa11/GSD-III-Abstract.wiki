@@ -6,7 +6,7 @@ up: "[[Theme-Epidemiology-And-Natural-History]]"
 tags: [theme/epidemiology, theme/hepatic, population/adult, subtype/unspecified]
 evidence: C
 lifecycle: active
-sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811", "10.1002/ana.410050504", "PMID:288318", "10.1111/j.1651-2227.1979.tb18448.x", "PMID:294125", "10.1007/BF00441207", "PMID:6749505", "PMID:6300490", "10.1136/jcp.36.4.431", "PMID:6572629", "10.1136/adc.59.7.657", "PMID:6589977", "10.1111/j.1471-0528.1984.tb04790.x", "PMID:6372854", "10.1097/00004836-200007000-00020"]
+sources: ["10.1111/j.0954-6820.1964.tb00934.x", "PMID:14208919", "Metabolic myopathies: the glycogenoses affecting muscle, and hypo-and hyperkalemic periodic paralysis (The American Journal of Medicine 35(5):661-672, 1963)", "Differential diagnosis of the type of glycogen disease in two adult patients with long history of glycogenosis (Metabolism 13(2):191-194, 1964)", "The glycogen storage diseases (Disease-a-Month 17(10):1-40, 1971)", "PMID:5271188", "10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "10.1007/BF00445157", "PMID:1057811", "10.1002/ana.410050504", "PMID:288318", "10.1111/j.1651-2227.1979.tb18448.x", "PMID:294125", "10.1007/BF00441207", "PMID:6749505", "PMID:6300490", "10.1136/jcp.36.4.431", "PMID:6572629", "10.1136/adc.59.7.657", "PMID:6589977", "10.1111/j.1471-0528.1984.tb04790.x", "PMID:6372854", "10.1097/00004836-200007000-00020", "10.1046/j.1464-5491.2000.00378.x", "PMID:11131107", "PMID:10863939"]
 updated: 2026-11-11
 ---
 
@@ -320,6 +320,37 @@ complicated by fetal distress and growth retardation.
   outcome measure or gestational detail is recoverable.
 - Later papers in this wiki: [Lee 1999](Lee-1999-Comment-Successful-Pregnancy-Cornstarch) (a Comment/Letter sharing this record's exact title, almost certainly a follow-up by co-author Lee, P J; content not recoverable); [McKiernan, Green, Elias & Fisher 1999](McKiernan-1999-Reply-Successful-Pregnancy-Cornstarch) (the original authors' reply closing the exchange).
 
+**C23.** An adult man with GSD III, whose glucose tolerance was normal at
+diagnosis aged 18, developed diabetes mellitus at age 45, after liver
+dysfunction and muscle atrophy had gradually progressed; the authors call
+diabetes a rare complication of GSD III and recommend serial evaluation for
+complications.
+- Subtype scope: unspecified (subtype not stated in the abstract)
+- Supported by: [Oki, Okubo, Tanaka, Nakanishi, Kobayashi & Murase 2000](Oki-2000-Diabetes-Mellitus-Secondary-To-GSD-III)
+- Contradicted or complicated by: none ingested. [Moe 1972](Moe-1972-GSD-Type-3-And-Diabetes-Mellitus)
+  proposed GSD III as an aetiology of (type 1) diabetes in its title and
+  MeSH, but is metadata-only and cannot support or contradict this claim.
+- Evidence: D — a single case report. The temporal association between
+  progressive GSD III and later diabetes is not shown to be causal.
+
+**C24.** A review of pregnancy in inborn errors of metabolism names
+cardiomyopathy in GSD III as a source of maternal risk in pregnancy, through
+increased stress to a system already compromised by disease.
+- Subtype scope: unspecified (no subtype named in the abstract)
+- Supported by: [Walter 2000](Walter-2000-Inborn-Errors-Metabolism-Pregnancy)
+  — a narrative review in which GSD III is one illustrative example
+- Contradicted or complicated by: none ingested. The corpus's individual
+  pregnancy records point both ways:
+  [Howell 1984](Howell-1984-Cardiac-Involvement-Endomyocardial-Biopsy)
+  reports an adult woman with type III cardiac involvement and a pregnancy
+  with cardiovascular complications (metadata-only), while
+  [Mendoza et al. 1998](Mendoza-1998-Successful-Pregnancy-Cornstarch-Type-III)
+  (C22) reports a successful pregnancy; neither gives a cardiac outcome
+  measure.
+- Evidence: D — a review statement of plausible risk, with no case,
+  frequency or outcome data given in the abstract; not a measured
+  association.
+
 ## Evidence by subtype
 
 **IIIa, IIIb, IIIc, IIId:** nothing ingested. No record on this page
@@ -390,7 +421,10 @@ apply to any of them.
   outcome
 - [Vuust 1970](Vuust-1970-Glycogenosis-Type-3-Forbes-Disease) — a type III paper
   indexed for **Prognosis**, whose content the corpus does not carry
-- [Diabetes mellitus](Diabetes-Mellitus) — the pregnant patient of C8
+- [Diabetes mellitus](Diabetes-Mellitus) — the pregnant patient of C8, and
+  the adult-onset diabetes of C23
+- [Alpha-glucosidase inhibitors](Alpha-Glucosidase-Inhibitors) — the drug
+  class used for the diabetes of C23
 - [Cohn 1975](Cohn-1975-Faroe-Islands-Amylo-16-Glucosidase-Deficiency) — a
   multi-generational family sample spanning preschool to adult, with type III
   incidence reported **high**; contrast with C9

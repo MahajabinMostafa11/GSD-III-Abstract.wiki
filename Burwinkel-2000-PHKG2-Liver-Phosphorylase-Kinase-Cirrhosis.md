@@ -135,7 +135,7 @@ benign; the recovered text stops before any conclusion is drawn.
   largely resolve with age, matching this letter's "usually mild" background.
 - [Theme — Hepatic Manifestations](Theme-Hepatic) ·
   [Theme — Diagnosis and Biomarkers](Theme-Diagnosis-And-Biomarkers)
-- Later papers in this wiki: [Gao, Mao, Roberts et al. 2000](Gao-2000-STAT6-Variants-Atopic-Asthma)
+- Later papers in this wiki: [Gao, Mao, Roberts et al. 2000](Gao-2000-STAT6-Variants-Atopic-Asthma), [Patuzzo, Trabetti, Malerba et al. 2000](Patuzzo-2000-IL4RA-Q576R-Atopic-Asthma-Italian-Families), [Saraiva 2000](Saraiva-2000-Anticipation-Progressive-Diaphyseal-Dysplasia), [Bessant, Payne, Snow et al. 2000](Bessant-2000-RP12-Locus-RGS16-Mutation-Analysis), [Saitoh, Oiso, Wada, Narazaki & Fukai 2000](Saitoh-2000-Oculocutaneous-Albinism-Type-2-Angelman-Syndrome), [Wakeling, Hitchins, Stanier, Monk, Moore & Preece 2000](Wakeling-2000-Silver-Russell-Syndrome-Ring-Chromosome-7), [Waterham, Oostheim, Romeijn, Wanders & Hennekam 2000](Waterham-2000-Smith-Lemli-Opitz-Splice-Acceptor-Mutation)
   (an unrelated STAT6/asthma record that carries this letter's abstract
   text in the corpus).
 

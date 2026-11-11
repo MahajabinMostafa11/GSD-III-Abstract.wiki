@@ -6,7 +6,7 @@ description: "The gene encoding the glycogen debranching enzyme; biallelic loss-
 up: "[[Theme-Genetics-And-AGL]]"
 tags: [theme/genetics, status/needs-ontology]
 lifecycle: seed
-sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1159/000152128", "PMID:5243393", "10.3109/00365517109080218", "PMID:5281102", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "10.1159/000152716", "PMID:1056894", "PMID:10982190", "PMID:10947213"]
+sources: ["PMID:5317552", "10.1542/peds.38.1.111", "GLYCOGEN STORAGE DISEASE (American Journal of Clinical Nutrition 9(6):683-690, 1961)", "10.1016/s0022-3476(68)80311-7", "PMID:5236009", "The Activity of the Debranching-Enzyme System in Leucocytes: A Genetic Study of Glycogen Storage Disease Type III (Acta Genetica et Statistica Medica 128-136, 1968)", "10.1159/000152128", "PMID:5243393", "10.3109/00365517109080218", "PMID:5281102", "Enzyme studies on white blood cells and their significance for genetics (The Indian Journal of Pediatrics 38(3):106-113, 1971)", "10.1159/000152716", "PMID:1056894", "PMID:10982190", "PMID:10947213", "PMID:10655153"]
 updated: 2026-11-11
 ---
 
@@ -60,6 +60,10 @@ molecularly. The first molecular variants were ingested from 1996 records:
 | IVS5{4}-2A > C (WoS abstract) / IVS54-2A > C (Abstract column); A-to-C at the intron 5 acceptor site; exon 6 skipping, predicted protein 68 aa shorter; exon 6 encodes a putative active site | IIIa (Japanese) | homozygous in 1 patient; novel | [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) |
 | 4234delA (frameshift; stop codon at amino acid 1276, 1276X; C-terminal region) | IIIa (Japanese) | homozygous in 1 patient; novel | [Fukuda, Sugie & Ito 2000](Fukuda-2000-Novel-Mutations-Two-Japanese-IIIa-Review) |
 | 5' splice junction mutation (position and notation not recoverable; title only, abstract truncated) | IIIa (Japanese; 38-year-old woman, muscle enzyme 1.3% of normal) | 1 patient; zygosity not given | [Uotani, Yamasaki, Takino, Kawasaki, Matsuo, Yamasaki, Jinno, Niikawa, Ito, Sugie, Yamaguchi & Eguchi 2000](Uotani-2000-5-Splice-Junction-Mutation-IIIa-Japanese) |
+| 2399delC (single cytosine deletion at nucleotide 2399, exon 16; novel) | subtype not stated (2-year-old girl) | 1 patient, compound heterozygote; paternal allele, Japanese origin | [Okubo, Horinishi, Suzuki, Murase & Hayasaka 2000](Okubo-2000-Compound-Heterozygote-Chinese-Japanese-Alleles) |
+| IVS33+5G>A (G-to-A at +5 of the intron 33 donor splice site; mRNA shows exon 33 skipping and activation of a cryptic splice site in exon 34; novel) | subtype not stated (same patient) | 1 patient, compound heterozygote; maternal allele, Chinese origin; first mutation reported in a Chinese GSD III patient | [Okubo, Horinishi, Suzuki, Murase & Hayasaka 2000](Okubo-2000-Compound-Heterozygote-Chinese-Japanese-Alleles) |
+| 3964delT (single T deletion at cDNA position 3964; novel) | subtype not stated in abstract; severe phenotype, early onset (first found in an African American patient) | homozygous in multiple patients (number not stated); with IVS32-12A>G, more than 12% of molecular defects in the GSD-III patients tested | [Shaiu, Kishnani, Shen, Liu & Chen 2000](Shaiu-2000-Two-Frequent-Mutations-Genotype-Phenotype) |
+| IVS32-12A>G (A to G at -12 upstream of the intron 32 3' splice site; same lesion as Okubo 1998's IVS32 A(-12)→G, which this record says was "previously implicated as a IIIb mutation in a Japanese patient") | IIIa (confirmed, Caucasian patient with mild symptoms) — contrast Okubo 1998's IIIb | homozygous in multiple patients (number not stated); see 3964delT for the combined frequency | [Shaiu, Kishnani, Shen, Liu & Chen 2000](Shaiu-2000-Two-Frequent-Mutations-Genotype-Phenotype) |
 
 ## Inheritance and locus
 
@@ -281,6 +285,27 @@ domain (see [Glycogen debranching enzyme](Glycogen-Debranching-Enzyme),
 C14). The series is small and the protein effects are predicted, not
 measured.
 
+**The same intron 32 lesion in IIIa, and two recurring mutations.**
+[Shaiu, Kishnani, Shen, Liu & Chen 2000](Shaiu-2000-Two-Frequent-Mutations-Genotype-Phenotype)
+reports **3964delT** (first seen in an African American patient with a
+severe, early-onset phenotype) and **IVS32-12A>G**, each homozygous in
+multiple patients and together **more than 12%** of the molecular
+defects in the patients tested (number tested not stated). IVS32-12A>G
+is the lesion Okubo et al. 1998 reported in a IIIb patient; here it is
+in a **confirmed IIIa** Caucasian patient with mild symptoms. The
+subtype mismatch is recorded, not resolved, on
+[Genotype-phenotype correlation in GSD III](Genotype-Phenotype-Correlation-In-GSD-III)
+(C2).
+
+**A compound heterozygote across two populations.**
+[Okubo, Horinishi, Suzuki, Murase & Hayasaka 2000](Okubo-2000-Compound-Heterozygote-Chinese-Japanese-Alleles)
+reports a 2-year-old girl (subtype not stated) carrying **2399delC**
+(exon 16) from her Japanese father and **IVS33+5G>A** from her Chinese
+mother. mRNA from the splice allele showed exon 33 skipping and a
+cryptic splice site activated in exon 34. The authors describe this as
+the first mutation identified in a Chinese GSD III patient. One family
+only; no clinical or enzyme data are given in the abstract.
+
 ## See also
 
 - [GSD III](GSD-III) — the disease
@@ -292,6 +317,7 @@ measured.
 - [Triamcinolone and enzyme induction](Triamcinolone-Enzyme-Induction)
 - [GSD in Israel (cohort)](GSD-In-Israel-Cohort)
 - [Prenatal and newborn diagnosis](Prenatal-And-Newborn-Diagnosis)
+- [Genotype-phenotype correlation in GSD III](Genotype-Phenotype-Correlation-In-GSD-III)
 - [Drash & Field 1971](Drash-1971-The-Glycogen-Storage-Diseases) — "most of these
   diseases appear to be inherited as autosomal recessives"
 - [Wagner 1971](Wagner-1971-Enzyme-Studies-White-Blood-Cells) — autosomal

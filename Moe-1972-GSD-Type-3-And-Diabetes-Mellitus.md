@@ -7,7 +7,7 @@ tags: [theme/other-systems, theme/hepatic, theme/genetics, evidence/case-series,
 evidence: D
 lifecycle: active
 sources: ["10.1111/j.1651-2227.1972.tb15869.x", "PMID:4504831", "WOS:A1972M749800016"]
-updated: 2026-11-09
+updated: 2026-11-11
 record_key: pmid:4504831
 source: "https://doi.org/10.1111/j.1651-2227.1972.tb15869.x"
 ingestion_depth: metadata-only
@@ -147,7 +147,7 @@ Not stated in the record.
   · [Theme — Other Systems](Theme-Other-Systems)
 
 - [Glycogenosis classification](Glycogenosis-Classification)
-- Later papers in this wiki: none yet link to this record specifically.
+- Later papers in this wiki: [Oki, Okubo, Tanaka, Nakanishi, Kobayashi & Murase 2000](Oki-2000-Diabetes-Mellitus-Secondary-To-GSD-III) (a case report with an abstract describing diabetes mellitus developing at 45 in an adult with GSD III).
 
 ## Ontology terms
 
